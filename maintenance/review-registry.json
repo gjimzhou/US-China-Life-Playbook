@@ -44,8 +44,8 @@
         "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
         "https://www.cdc.gov/vaccines/hcp/imz-best-practices/special-situations.html"
       ],
-      "last_review_attempt": "2026-11-19",
-      "latest_review_record": "maintenance/reviews/2026-11-19-rotation-4.md",
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
       "review_status": "partial"
     },
     {
@@ -101,9 +101,9 @@
         "https://www.cms.gov/files/document/hhs-administered-ferp-deadline-extension-07-31-26.pdf",
         "https://www.cms.gov/CCIIO/Resources/Files/external_appeals"
       ],
-      "last_review_attempt": "2026-11-01",
-      "latest_review_record": "maintenance/reviews/2026-11-01-insurance-appeals.md",
-      "review_status": "complete"
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
+      "review_status": "partial"
     },
     {
       "id": "china-health-access",
@@ -123,9 +123,9 @@
         "https://www.nhsa.gov.cn/art/2022/7/26/art_104_8629.html",
         "https://ybj.sh.gov.cn/qtwj/20230117/8d897a7323044f85aaaffa16cbd08054.html"
       ],
-      "last_review_attempt": "2026-11-01",
-      "latest_review_record": "maintenance/reviews/2026-11-01-china-health-access.md",
-      "review_status": "complete"
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
+      "review_status": "partial"
     },
     {
       "id": "us-tax",
@@ -163,9 +163,9 @@
         "https://www.irs.gov/forms-pubs/about-form-8938",
         "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
       ],
-      "last_review_attempt": "2026-11-01",
-      "latest_review_record": "maintenance/reviews/2026-11-01-us-tax.md",
-      "review_status": "complete"
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
+      "review_status": "partial"
     },
     {
       "id": "medicare",
@@ -191,8 +191,8 @@
         "https://www.medicare.gov/basics/forms-publications-mailings/forms/other",
         "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
       ],
-      "last_review_attempt": "2026-11-19",
-      "latest_review_record": "maintenance/reviews/2026-11-19-rotation-4.md",
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
       "review_status": "partial",
       "review_by": "2026-11-15",
       "review_by_reason": "2027年A/B正式金额已于2026-11-19定点核对；其余参保、保障和Medicaid范围未完整续核，原到期日保留"
@@ -239,8 +239,8 @@
         "https://www.irs.gov/irb/2026-25_irb",
         "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
       ],
-      "last_review_attempt": "2026-11-07",
-      "latest_review_record": "maintenance/reviews/2026-11-07-rotation-7.md",
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
       "review_status": "partial"
     },
     {
@@ -271,8 +271,8 @@
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/china",
         "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/lost-stolen-visas.html"
       ],
-      "last_review_attempt": "2026-11-19",
-      "latest_review_record": "maintenance/reviews/2026-11-19-rotation-4.md",
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
       "review_status": "partial"
     },
     {
@@ -330,8 +330,8 @@
         "https://www.presidentsalliance.org/wp-content/uploads/2026/11/2026-11-16-District-Judge-dckt-73_0.pdf",
         "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)"
       ],
-      "last_review_attempt": "2026-11-19",
-      "latest_review_record": "maintenance/reviews/2026-11-19-rotation-4.md",
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
       "review_status": "partial"
     },
     {
@@ -382,9 +382,9 @@
         "https://www.chinatax.gov.cn/",
         "https://www.irs.gov/filing/file-an-amended-return"
       ],
-      "last_review_attempt": "2026-11-01",
-      "latest_review_record": "maintenance/reviews/2026-11-01-cross-border-tax.md",
-      "review_status": "complete"
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
+      "review_status": "partial"
     },
     {
       "id": "household-payroll",
@@ -425,9 +425,9 @@
         "https://www.nj.gov/labor/myworkrights/assets/PDFs/MW-30%20%285-25%29%20Domestic%20Workers%20Model%20Contract-English.pdf",
         "https://www.ssa.gov/OACT/COLA/CovThresh.html"
       ],
-      "last_review_attempt": "2026-11-01",
-      "latest_review_record": "maintenance/reviews/2026-11-01-household-payroll.md",
-      "review_status": "complete"
+      "last_review_attempt": "2026-12-01",
+      "latest_review_record": "maintenance/reviews/2026-12-01-rotation-5.md",
+      "review_status": "partial"
     }
   ]
 }
