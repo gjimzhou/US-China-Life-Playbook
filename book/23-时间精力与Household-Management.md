@@ -116,7 +116,7 @@
 
 医疗、财务、到场接应与信息更新可分别负责。兄弟姐妹多人不等于自然有人接手，详见[第 20 章](20-父母养老与远程照护.md)。
 
-**照护工具：** [NIH MedlinePlus：照护入门与任务分工资料](https://magazine.medlineplus.gov/article/caregiving-101-worksheets-resources-and-suggestions-from-the-national-institute-on-aging) · [老年照护服务查询（Eldercare Locator）](https://eldercare.acl.gov/)。
+**照护工具：** [NIH MedlinePlus：照护入门与任务分工资料](https://magazine.medlineplus.gov/article/caregiving-101-worksheets-resources-and-suggestions-from-the-national-institute-on-aging) · [ACL 老年照护资源入口](https://acl.gov/help)（选 Find Aging Services；查询受阻时，可请美国当地亲友拨打 800-677-1116，提供服务对象的城市或邮编）。
 
 ## 购买与委托服务
 
@@ -124,7 +124,7 @@
 
 清洁、税务、维修和照护可考虑专业服务。比较范围、能力、总费用、沟通成本和隐私，而不只是“自己能不能做”。
 
-**查资格入口：** 税务可从 [IRS：选择税务专业人士](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) 开始；装修维修看 [FTC：防范住宅改造骗局](https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam)；老人照护可从 [老年照护服务查询（Eldercare Locator）](https://eldercare.acl.gov/)寻找本地资源；其他专业人士见[第 27 章](27-律师CPA医生保险经纪怎么找.md)。
+**查资格入口：** 税务可从 [IRS：选择税务专业人士](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) 开始；装修维修看 [FTC：防范住宅改造骗局](https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam)；老人照护可从 [ACL 老年照护资源入口](https://acl.gov/help)寻找本地资源；其他专业人士见[第 27 章](27-律师CPA医生保险经纪怎么找.md)。
 
 ### 委托服务后确认办理结果
 
