@@ -70,7 +70,7 @@
 
 询问健康、日常功能和照护偏好有何变化，确认附近联系人、医疗入口和合法授权。尊重父母自主决定，不把年度复查变成未经同意的监督。见[第20章](20-父母养老与远程照护.md)。
 
-**照护入口：** [美国国家医学图书馆：家庭照护入门](https://medlineplus.gov/caregivers.html) · [老年照护服务查询（Eldercare Locator）](https://eldercare.acl.gov/)。中国侧从实际居住地社区、医院和养老服务官方入口更新。
+**照护入口：** [美国国家医学图书馆：家庭照护入门](https://medlineplus.gov/caregivers.html) · [ACL 老年照护资源入口](https://acl.gov/help)（选 Find Aging Services；查询受阻时，可请美国当地亲友拨打 800-677-1116，提供服务对象的城市或邮编）。中国侧从实际居住地社区、医院和养老服务官方入口更新。
 
 ## 12. 中国侧必要服务
 
