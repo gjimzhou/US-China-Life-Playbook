@@ -17,14 +17,24 @@ runs:
         java-version: '21'
     - shell: bash
       run: |
-        # Hosted runner mirrors have stalled while downloading CJK fonts.
-        # Keep Ubuntu's signed repositories, using its official HTTPS archive.
-        if [ -f /etc/apt/apt-mirrors.txt ]; then
-          sudo sed -i -E 's#https?://(azure\.archive\.ubuntu\.com|us-east-2\.ec2\.archive\.ubuntu\.com)/ubuntu#https://archive.ubuntu.com/ubuntu#g' /etc/apt/apt-mirrors.txt
+        install_system_packages() {
+          sudo timeout 180 apt-get update --error-on=any &&
+            sudo timeout 300 apt-get install -y --no-install-recommends fonts-noto-cjk libharfbuzz-subset0
+        }
+        use_backup_mirror() {
+          test -f /etc/apt/apt-mirrors.txt || return 1
+          # APT still verifies Ubuntu signatures and package hashes.
+          printf '%s\n' 'https://mirrors.edge.kernel.org/ubuntu/' | sudo tee /etc/apt/apt-mirrors.txt >/dev/null
+        }
+        if ! install_system_packages; then
+          use_backup_mirror
+          install_system_packages
         fi
-        sudo timeout 300 apt-get update
-        sudo timeout 300 apt-get install -y --no-install-recommends fonts-noto-cjk libharfbuzz-subset0
         python -m pip install -r requirements.txt
         npm ci
-        npx playwright install --with-deps firefox
+        if ! timeout 300 npx playwright install-deps firefox; then
+          use_backup_mirror
+          timeout 300 npx playwright install-deps firefox
+        fi
+        npx playwright install firefox
         python scripts/install_build_tools.py
