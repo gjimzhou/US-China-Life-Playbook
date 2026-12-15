@@ -34,7 +34,7 @@
 
 ## 3. 年度扣除上限不等于实际可扣数额
 
-IRS 公布的 2026 税年 FEIE 上限为每位符合条件者 132,900 美元，部分年度资格等会影响实际金额。它不是免报税，也不自动涵盖所有收入或其他税种。
+[IRS 年度调整公告](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts)列出的境外劳动所得免税额（FEIE）上限，**2026 税年每位符合条件者为 132,900 美元，2027 税年为 137,300 美元**。2027 年申报 2026 年收入时仍查 2026 栏，部分年度资格等会影响实际金额。它不是免报税，也不自动涵盖所有收入或其他税种。
 
 **计算 / 填表：** [IRS：计算境外劳动所得免税额](https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion) · [IRS：境外劳动所得申报表及说明（Form 2555）](https://www.irs.gov/forms-pubs/about-form-2555)。
 
@@ -174,6 +174,8 @@ IRS 比较表说明：FBAR 向 FinCEN 提交；Form 8938 通常随适用所得�
 ## 15. 外国赠与可能有信息申报
 
 IRS 外国赠与说明区分赠与方身份和相关报告要求。收款可能不属于普通所得，并不等于没有信息申报。保存赠与人、关系、资金性质与凭证，按年度条件核对，不将借款假写成赠与。
+
+**父母分别汇了两笔，怎样交给报税人？** 假设收款人为美国税法下的美国人士，两位父母均为非居民外国人，属于应合并计算的关联赠与人。同一税年父亲赠与 6 万美元、母亲赠与 5 万美元，合计 11 万美元，已超过此类赠与 10 万美元的一般申报门槛。按下方 IRS 说明，超过门槛后还要单列每笔超过 5,000 美元的赠与。把两笔到账日、金额、币种、亲属关系和赠与说明一起交给报税人核对 Form 3520。外国公司、合伙企业或信托给款另判。
 
 **继续看 / 表格：** [IRS：接受外国赠与的申报](https://www.irs.gov/businesses/gifts-from-foreign-person) · [IRS：外国信托交易及特定外国赠与申报表（Form 3520）](https://www.irs.gov/forms-pubs/about-form-3520)。
 

@@ -1,0 +1,2805 @@
+{
+  "date": "2026-12-15",
+  "baseline_run": 49609968275,
+  "counts": {
+    "connector_text": 211,
+    "retain_with_fallback": 19,
+    "http_ok": 2
+  },
+  "records": [
+    {
+      "url": "https://consumer.ftc.gov/articles/0211-auto-repair-basics",
+      "sources": [
+        "book/08-车祸停车维修与责任.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/vehicle-roadside-ticket-tow.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Auto Repair Basics | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md",
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Are Public Wi-Fi Networks Safe? What You Need To Know | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/auto-warranties-and-auto-service-contracts",
+      "sources": [
+        "book/08-车祸停车维修与责任.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Auto Warranties and Auto Service Contracts | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/buying-online-marketplace",
+      "sources": [
+        "checklists/subscriptions-large-purchases.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Buying From an Online Marketplace | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/buying-used-car-dealer",
+      "sources": [
+        "checklists/first-car-purchase.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Buying a Used Car From a Dealer | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/cyber-incident.md",
+        "checklists/first-30-days.md",
+        "references/source-policy.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Credit Freezes and Fraud Alerts | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Disputing Errors on Your Credit Reports | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/employer-background-checks-and-your-rights",
+      "sources": [
+        "book/39-家庭雇员Nanny家政与Payroll.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Employer Background Checks and Your Rights | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/free-credit-reports",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Free Credit Reports | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/ftc-funeral-rule",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "The FTC Funeral Rule | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/funeral-costs-pricing-checklist",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Funeral Costs and Pricing Checklist | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions",
+      "sources": [
+        "book/13-高收入家庭财务Operating-System.md",
+        "book/16-银行信用卡消费者纠纷与诈骗.md",
+        "book/23-时间精力与Household-Management.md",
+        "book/32-年度Household-Review.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/subscriptions-large-purchases.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Getting In and Out of Free Trials, Auto-Renewals, and Negative Option Subscriptions | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/hiring-lawyer",
+      "sources": [
+        "book/27-律师CPA医生保险经纪怎么找.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Hiring a Lawyer | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam",
+      "sources": [
+        "book/16-银行信用卡消费者纠纷与诈骗.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How To Avoid a Government Impersonation Scam | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam",
+      "sources": [
+        "book/09-住房物业与Contractor.md",
+        "book/23-时间精力与Household-Management.md",
+        "book/25-如何建立美国本地社会基础设施.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/32-年度Household-Review.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How To Avoid a Home Improvement Scam | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+      "sources": [
+        "book/16-银行信用卡消费者纠纷与诈骗.md",
+        "book/20-父母养老与远程照护.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How To Avoid a Scam | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-avoid-scams-after-weather-emergencies-and-natural-disasters",
+      "sources": [
+        "book/09-住房物业与Contractor.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How To Avoid Scams After Weather Emergencies and Natural Disasters | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How To Recognize and Avoid Phishing Scams | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/job-scams",
+      "sources": [
+        "checklists/starting-new-job.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Job Scams | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Lost or Stolen Credit, ATM, and Debit Cards | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/mobile-payment-apps-how-avoid-scam-when-you-use-one",
+      "sources": [
+        "book/16-银行信用卡消费者纠纷与诈骗.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Mobile Payment Apps: How To Avoid a Scam When You Use One | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/online-shopping",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Online Shopping | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Protect Your Personal Information From Hackers and Scammers | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/renting-car",
+      "sources": [
+        "book/08-车祸停车维修与责任.md",
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Renting a Car | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money",
+      "sources": [
+        "book/20-父母养老与远程照护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Scammers Use Fake Emergencies To Steal Your Money | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/shopping-funeral-services-phone-or-online",
+      "sources": [
+        "checklists/death-administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Shopping for Funeral Services by Phone or Online | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/understanding-your-credit",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md",
+        "checklists/cyber-incident.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Understanding Your Credit | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts",
+      "sources": [
+        "checklists/two-country-living.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Use Two-Factor Authentication To Protect Your Accounts | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/what-know-about-identity-theft",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What To Know About Identity Theft | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/avoiding-reporting-gift-card-scams",
+      "sources": [
+        "book/16-银行信用卡消费者纠纷与诈骗.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Avoiding and Reporting Gift Card Scams | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts",
+      "sources": [
+        "book/16-银行信用卡消费者纠纷与诈骗.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Consumer Alerts | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md",
+        "book/18-中美双栖生活基础设施.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "checklists/cyber-incident.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "SIM Swap Scams: How to Protect Yourself | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it",
+      "sources": [
+        "checklists/lost-pet.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "The Google Voice scam: How this verification code scam works and how to avoid it | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.ftc.gov/identity-theft-and-online-security/protecting-kids-online",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Protecting Kids Online | Consumer Advice"
+    },
+    {
+      "url": "https://consumer.gov/credit/improving-your-credit",
+      "sources": [
+        "checklists/accounts-credit-start.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Improving Your Credit | consumer.gov"
+    },
+    {
+      "url": "https://content.naic.org/article/consumer-insight-homeowners-and-renters-insurance",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Homeowners and Renters Insurance"
+    },
+    {
+      "url": "https://content.naic.org/article/consumer-insight-learn-how-insure-expensive-jewelry-gifts",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Learn How to Insure Expensive Jewelry & Gifts"
+    },
+    {
+      "url": "https://content.naic.org/article/consumer-insight-leaving-home-insurance-considerations-move",
+      "sources": [
+        "checklists/two-country-living.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Leaving Home: Insurance Considerations for a Move"
+    },
+    {
+      "url": "https://content.naic.org/article/consumer-insight-pet-insurance-it-could-save-your-pets-life-could-save-you-money",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/17-宠物Operating-System.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Pet Insurance: It Could Save Your Pet's Life, Could Save You Money"
+    },
+    {
+      "url": "https://content.naic.org/article/consumer-insight-taking-trip-information-about-travel-insurance-you-should-know-you-hit-road",
+      "sources": [
+        "checklists/parents-us-visit.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Taking a Trip? Information About Travel Insurance You Should Know Before You Hit the Road"
+    },
+    {
+      "url": "https://content.naic.org/article/consumer_insight_renting_your_home_protect_your_belongings_renters_insurance.htm",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/09-住房物业与Contractor.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Renting Your Home? Protect Your Belongings with Renters Insurance"
+    },
+    {
+      "url": "https://content.naic.org/article/learn-how-use-naic-life-insurance-policy-locator",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Learn How to Use the NAIC Life Insurance Policy Locator"
+    },
+    {
+      "url": "https://content.naic.org/article/should-you-get-travel-insurance-what-you-should-know-about-protecting-your-trips",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Should I Get Travel Insurance?"
+    },
+    {
+      "url": "https://content.naic.org/article/what-you-need-know-when-filing-homeowners-claim",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md",
+        "checklists/crime-victim.md",
+        "checklists/disaster-utility-outage.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What You Need to Know When Filing a Homeowners Claim"
+    },
+    {
+      "url": "https://content.naic.org/article/what-you-should-know-about-filing-auto-claim",
+      "sources": [
+        "book/03-紧急情况与急救.md",
+        "book/08-车祸停车维修与责任.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "checklists/first-30-days.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What You Should Know About Filing an Auto Claim"
+    },
+    {
+      "url": "https://content.naic.org/article/whats-umbrella-policy",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What’s an Umbrella Policy?"
+    },
+    {
+      "url": "https://content.naic.org/consumer",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Consumer"
+    },
+    {
+      "url": "https://content.naic.org/consumer/auto-insurance.htm",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/39-家庭雇员Nanny家政与Payroll.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Consumer Auto"
+    },
+    {
+      "url": "https://content.naic.org/consumer/home-inventory",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Home Inventory"
+    },
+    {
+      "url": "https://content.naic.org/consumer/homeowners-insurance.htm",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/09-住房物业与Contractor.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "book/36-买房Mortgage-Closing与HOA.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Consumer Homeowners"
+    },
+    {
+      "url": "https://content.naic.org/consumer/how-to-file-complaint",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/16-银行信用卡消费者纠纷与诈骗.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How to File a Complaint"
+    },
+    {
+      "url": "https://content.naic.org/consumer/life-insurance.htm",
+      "sources": [
+        "book/07-保险与灾难风险.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Life Insurance"
+    },
+    {
+      "url": "https://content.naic.org/insurance-topics/homeowners-insurance",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Insurance Topics | Homeowners Insurance | NAIC"
+    },
+    {
+      "url": "https://content.naic.org/state-insurance-departments",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/08-车祸停车维修与责任.md",
+        "book/09-住房物业与Contractor.md",
+        "book/17-宠物Operating-System.md",
+        "book/25-如何建立美国本地社会基础设施.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/32-年度Household-Review.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "book/36-买房Mortgage-Closing与HOA.md",
+        "book/39-家庭雇员Nanny家政与Payroll.md",
+        "book/40-高价值物品收藏与Luxury-Assets.md",
+        "checklists/annual-review.md",
+        "checklists/death-administration.md",
+        "checklists/emergency-sheet.md",
+        "checklists/home-purchase.md",
+        "checklists/move-checklist.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Insurance Departments"
+    },
+    {
+      "url": "https://cpaverify.org/",
+      "sources": [
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第27章 NASBA 州监管委员会，按执照州核对"
+    },
+    {
+      "url": "https://cpr.heart.org/en/cpr-courses-and-kits/hands-only-cpr",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/03-紧急情况与急救.md",
+        "book/30-Household-Emergency-Runbook.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Hands-Only CPR | American Heart Association CPR & First Aid"
+    },
+    {
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+      "sources": [
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation | American Heart Association CPR & First A"
+    },
+    {
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+      "sources": [
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Part 7: Adult Basic Life Support | American Heart Association CPR & First Aid"
+    },
+    {
+      "url": "https://eapps.naic.org/life-policy-locator/",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/death-administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 405,
+      "disposition": "retain_with_fallback",
+      "fallback": "按第7及35章联系州保险监管部门和原承保公司"
+    },
+    {
+      "url": "https://egov.uscis.gov/casestatus/landing.do",
+      "sources": [
+        "book/30-Household-Emergency-Runbook.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md",
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第37章案件状态与收据号"
+    },
+    {
+      "url": "https://egov.uscis.gov/e-request",
+      "sources": [
+        "book/37-移民身份与文件维护.md",
+        "checklists/immigration-notice-rfe.md",
+        "references/editorial-status.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第37章联系中心，保留原案件号"
+    },
+    {
+      "url": "https://egov.uscis.gov/e-request/ndc",
+      "sources": [
+        "checklists/lost-wallet-documents.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "未收到通知时以收据号问联系中心并核对地址"
+    },
+    {
+      "url": "https://egov.uscis.gov/processing-times/",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第37章按表格和受理机构核对处理时间"
+    },
+    {
+      "url": "https://egov.uscis.gov/processing-times/processing-times-faqs",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第37章向联系中心询问可提出查询的日期"
+    },
+    {
+      "url": "https://i94.cbp.dhs.gov/",
+      "sources": [
+        "book/37-移民身份与文件维护.md",
+        "checklists/parents-us-visit.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "父母探亲清单，入境记录疑误由 CBP 更正渠道核对"
+    },
+    {
+      "url": "https://passportstatus.state.gov/",
+      "sources": [
+        "book/11-美国政府到底找谁.md",
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "U.S. Passport Application Status"
+    },
+    {
+      "url": "https://secure.ssa.gov/ICON/main.jsp",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Field Office Locator | SSA"
+    },
+    {
+      "url": "https://sites.ed.gov/idea/",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第21章核对具体 IDEA 法规并向学区索取保障说明"
+    },
+    {
+      "url": "https://step.state.gov/",
+      "sources": [
+        "checklists/international-travel.md"
+      ],
+      "baseline": "blocked",
+      "http": "ok",
+      "status": 200,
+      "disposition": "http_ok"
+    },
+    {
+      "url": "https://telehealth.hhs.gov/licensure/getting-started-licensure",
+      "sources": [
+        "checklists/mental-health-care.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Getting started with licensure | Telehealth.HHS.gov"
+    },
+    {
+      "url": "https://travel.state.gov/",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Home"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process.html",
+      "sources": [
+        "checklists/fertility-adoption-planning.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Adoption Process"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information.html",
+      "sources": [
+        "checklists/fertility-adoption-planning.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Location Information"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information/China.html",
+      "sources": [
+        "checklists/fertility-adoption-planning.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "China Intercountry Adoption Information"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/International-Parental-Child-Abduction.html",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "International Parental Child Abduction"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/international-travel.html",
+      "sources": [
+        "checklists/international-travel.md",
+        "checklists/parents-emergency.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "International Travel"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages.html",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md",
+        "book/18-中美双栖生活基础设施.md",
+        "checklists/international-travel.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Travel Advisories"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/international-travel/before-you-go/your-health-abroad.html",
+      "sources": [
+        "book/05-中国医疗系统怎么用.md",
+        "book/07-保险与灾难风险.md",
+        "book/29-旅行长期停留与全球Mobility.md",
+        "checklists/international-travel.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Medicine and Health"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/international-travel/while-abroad/death-abroad1.html",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/death-administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Death"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/passports.html",
+      "sources": [
+        "book/11-美国政府到底找谁.md",
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/32-年度Household-Review.md",
+        "checklists/annual-review.md",
+        "checklists/first-30-days.md",
+        "checklists/international-travel.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "U.S. Passports"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html",
+      "sources": [
+        "book/30-Household-Emergency-Runbook.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Report Your Passport Lost or Stolen"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/academic-credentials.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Prepare Document for an Authentication Certificate"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/apostille-requirements.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md",
+        "checklists/cross-border-problem.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Prepare Document for an Apostille Certificate"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/authentication-services-overseas.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Notarial and Authentication Services at U.S. Embassies and Consulates"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas.html",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "U.S. Visas"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md",
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "U.S. Visa: Reciprocity and Civil Documents by Country"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/national-visa-center/nvc-contact-information.html",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "NVC Contact Information"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+      "sources": [
+        "checklists/parents-us-visit.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Visitor Visa"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/lost-stolen-visas.html",
+      "sources": [
+        "checklists/lost-wallet-documents.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Lost and Stolen Passports, Visas, and Arrival/Departure Records (Form I-94)"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date.html",
+      "sources": [
+        "book/37-移民身份与文件维护.md",
+        "checklists/parents-us-visit.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What the Visa Expiration Date Means"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wait-times.html",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Visa Appointment Wait Times"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/help-abroad/lost-stolen-passport.html",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/lost-wallet-documents.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Lost or Stolen Passport Abroad"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/help-abroad/victims-crime.html",
+      "sources": [
+        "checklists/crime-victim.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Victims of Crime"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/planning.html",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Planning Your Travel"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/planning/checklist.html",
+      "sources": [
+        "book/23-时间精力与Household-Management.md",
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "International Travel Checklist"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/planning/guidance/driving-transportation.html",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Driving and Transportation Safety Abroad"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/planning/guidance/insurance.html",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Travel Insurance"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/planning/personal-needs/minors.html",
+      "sources": [
+        "checklists/cohabitation-blended-family.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Travel with Minors"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories.html",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Travel Advisories"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/china.html",
+      "sources": [
+        "book/05-中国医疗系统怎么用.md",
+        "book/12-中国政府与办事入口.md",
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "China Travel Advisory | Travel.State.gov"
+    },
+    {
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/smart-traveler-enrollment-program.html",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Smart Traveler Enrollment Program"
+    },
+    {
+      "url": "https://travel.state.gov/en/passports/apply/child/under-16.html",
+      "sources": [
+        "checklists/pregnancy-family-preparation.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Apply for a Child's Passport Under 16"
+    },
+    {
+      "url": "https://travel.state.gov/en/passports/apply/help/processing-time.html",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Get Your Processing Time"
+    },
+    {
+      "url": "https://travel.state.gov/en/passports/apply/help/where-to-apply.html",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Where to Apply for a U.S. Passport"
+    },
+    {
+      "url": "https://travel.state.gov/en/passports/renew-replace/change-correct-passport.html",
+      "sources": [
+        "checklists/identity-change.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Change or Correct a Passport"
+    },
+    {
+      "url": "https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html",
+      "sources": [
+        "checklists/lost-wallet-documents.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Report Your Passport Lost or Stolen"
+    },
+    {
+      "url": "https://travel.state.gov/en/replace-certify/authenticate-documents.html",
+      "sources": [
+        "book/10-Estate-Planning与失能.md",
+        "book/18-中美双栖生活基础设施.md",
+        "book/19-文件公证Apostille与跨境授权.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/cross-border-problem.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Authenticate Your Document"
+    },
+    {
+      "url": "https://travel.state.gov/en/replace-certify/authenticate-documents/authentication-certification.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Prepare Document for an Authentication Certificate"
+    },
+    {
+      "url": "https://travel.state.gov/en/replace-certify/authenticate-documents/contact-authentications.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Contact Authentications"
+    },
+    {
+      "url": "https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html",
+      "sources": [
+        "book/19-文件公证Apostille与跨境授权.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Request Authentication Services"
+    },
+    {
+      "url": "https://vote.gov/",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Register to vote in your state | Vote.gov"
+    },
+    {
+      "url": "https://www.12315.cn/",
+      "sources": [
+        "book/12-中国政府与办事入口.md",
+        "book/18-中美双栖生活基础设施.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/emergency-sheet.md",
+        "checklists/first-30-days.md"
+      ],
+      "baseline": "transient",
+      "http": "transient",
+      "status": null,
+      "disposition": "retain_with_fallback",
+      "fallback": "第12章第3节，12315 热线、受理窗口或邮寄。增加三处交叉引用"
+    },
+    {
+      "url": "https://www.americanbar.org/groups/dispute_resolution/",
+      "sources": [
+        "book/28-婚姻Prenup与夫妻财务.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Update on American Bar Association website outage"
+    },
+    {
+      "url": "https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/",
+      "sources": [
+        "book/07-保险与灾难风险.md",
+        "book/08-车祸停车维修与责任.md",
+        "book/10-Estate-Planning与失能.md",
+        "book/25-如何建立美国本地社会基础设施.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/28-婚姻Prenup与夫妻财务.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "book/37-移民身份与文件维护.md",
+        "checklists/death-administration.md",
+        "checklists/emergency-sheet.md",
+        "checklists/first-30-days.md",
+        "checklists/job-loss.md",
+        "checklists/marriage-checklist.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Update on American Bar Association website outage"
+    },
+    {
+      "url": "https://www.americanbar.org/groups/legal_services/flh-home/",
+      "sources": [
+        "book/10-Estate-Planning与失能.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/28-婚姻Prenup与夫妻财务.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第27章 ABA 转介及州律师协会目录"
+    },
+    {
+      "url": "https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/",
+      "sources": [
+        "book/09-住房物业与Contractor.md",
+        "book/10-Estate-Planning与失能.md",
+        "book/19-文件公证Apostille与跨境授权.md",
+        "book/21-孩子教育Childcare与家庭规划.md",
+        "book/22-工作失业与Employee-Benefits.md",
+        "book/25-如何建立美国本地社会基础设施.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/28-婚姻Prenup与夫妻财务.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "book/36-买房Mortgage-Closing与HOA.md",
+        "book/39-家庭雇员Nanny家政与Payroll.md",
+        "checklists/move-checklist.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Update on American Bar Association website outage"
+    },
+    {
+      "url": "https://www.americorps.gov/serve/volunteer",
+      "sources": [
+        "book/24-美国社交礼仪与潜规则.md",
+        "book/25-如何建立美国本地社会基础设施.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第24、25章从实际主办机构确认志愿岗位"
+    },
+    {
+      "url": "https://www.annualcreditreport.com/index.action",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md",
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/32-年度Household-Review.md",
+        "checklists/annual-review.md",
+        "checklists/cyber-incident.md",
+        "checklists/first-30-days.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "AnnualCreditReport.com | Your Trusted Source for Free Credit Reports"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 19 CFR Part 148 -- Personal Declarations and Exemptions"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/section-148.11",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 19 CFR 148.11 -- Declaration required."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-A/section-148.1",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 19 CFR 148.1 -- Registration of effects to be taken abroad."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D/section-148.31",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 19 CFR 148.31 -- Effects taken abroad."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-552",
+      "sources": [
+        "book/39-家庭雇员Nanny家政与Payroll.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 29 CFR Part 552 -- Application of the Fair Labor Standards Act to Domestic Service"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-C/part-825/subpart-C/section-825.305",
+      "sources": [
+        "checklists/workplace-injury-leave.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 29 CFR 825.305 -- Certification, general rule."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-C/part-825/subpart-C/section-825.307",
+      "sources": [
+        "checklists/workplace-injury-leave.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 29 CFR 825.307 -- Authentication and clarification of medical certification for leave taken because of"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-A/section-104.4",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 104.4 -- Discrimination prohibited."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-D/section-104.35",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md",
+        "checklists/school-support.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 104.35 -- Evaluation and placement."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-D/section-104.36",
+      "sources": [
+        "checklists/school-support.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 104.36 -- Procedural safeguards."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.301",
+      "sources": [
+        "checklists/school-support.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 300.301 -- Initial evaluations."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/subject-group-ECFRcdd53b28839f370/section-300.301",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 300.301 -- Initial evaluations."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-E/section-300.502",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md",
+        "checklists/school-support.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 300.502 -- Independent educational evaluation."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-E/section-300.504",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md",
+        "checklists/school-support.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 34 CFR 300.504 -- Procedural safeguards notice."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 45 CFR 164.524 -- Access of individuals to protected health information."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-211/section-211.1",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 211.1 -- Visas."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.1",
+      "sources": [
+        "checklists/parents-us-visit.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 214.1 -- Requirements for admission, extension, and maintenance of status."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-223/section-223.2",
+      "sources": [
+        "book/37-移民身份与文件维护.md",
+        "checklists/international-travel.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 223.2 -- Application and processing."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-265/section-265.1",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 265.1 -- Reporting change of address."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(11)",
+      "sources": [
+        "checklists/immigration-notice-rfe.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 103.2 -- Submission and adjudication of benefit requests."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(13)",
+      "sources": [
+        "checklists/immigration-notice-rfe.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 103.2 -- Submission and adjudication of benefit requests."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(15)",
+      "sources": [
+        "checklists/immigration-notice-rfe.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 103.2 -- Submission and adjudication of benefit requests."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)",
+      "sources": [
+        "checklists/immigration-notice-rfe.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "eCFR :: 8 CFR 103.2 -- Submission and adjudication of benefit requests."
+    },
+    {
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-disability-discrimination",
+      "sources": [
+        "checklists/school-support.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "学校支持清单按 504 法规向学区核对"
+    },
+    {
+      "url": "https://www.fbi.gov/investigate/violent-crime/art-theft",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "transient",
+      "http": "ok",
+      "status": 200,
+      "disposition": "http_ok"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2025/10/30/2025-19702/removal-of-the-automatic-extension-of-employment-authorization-documents",
+      "sources": [
+        "book/37-移民身份与文件维护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 200,
+      "disposition": "connector_text",
+      "title": "Federal Register :: Removal of the Automatic Extension of Employment Authorization Documents"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/what-binding-move-estimate",
+      "sources": [
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What is a binding move estimate? | FMCSA"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/protect-your-move",
+      "sources": [
+        "checklists/move-checklist.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Protect Your Move | FMCSA"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/protect-your-move/consumer-rights",
+      "sources": [
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Consumer Rights and Responsibilities | FMCSA"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/protect-your-move/movers-vs-brokers",
+      "sources": [
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Movers vs. Brokers | FMCSA"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/protect-your-move/search-mover",
+      "sources": [
+        "book/16-银行信用卡消费者纠纷与诈骗.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/move-checklist.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Search for a Registered Mover | FMCSA"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/protect-your-move/tips-for-success",
+      "sources": [
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Tips for a Successful Move | FMCSA"
+    },
+    {
+      "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "sources": [
+        "checklists/independent-living.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "4 Steps to Food Safety | FoodSafety.gov"
+    },
+    {
+      "url": "https://www.fsmb.org/contact-a-state-medical-board/",
+      "sources": [
+        "book/04-美国医疗系统怎么用.md",
+        "book/21-孩子教育Childcare与家庭规划.md",
+        "book/25-如何建立美国本地社会基础设施.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Contact a State Medical Board | FSMB"
+    },
+    {
+      "url": "https://www.gao.gov/about/what-gao-does/fraud",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Report and Prevent Fraud | U.S. GAO"
+    },
+    {
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/03-紧急情况与急救.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Warning Signs of a Heart Attack | American Heart Association"
+    },
+    {
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+      "sources": [
+        "book/02-预防医学.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Home Blood Pressure Monitoring | American Heart Association"
+    },
+    {
+      "url": "https://www.heart.org/en/news/2025/01/22/why-cough-cpr-is-not-the-lifesaver-its-made-out-to-be",
+      "sources": [
+        "book/01-不要意外死亡.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Why 'cough CPR' doesn't work (and what to do instead) | American Heart Association"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/filing-a-complaint/complaint-process/index.html",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How to File a Health Information Privacy or Security Complaint | HHS.gov"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-individuals/guidance-materials-for-consumers/index.html",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md",
+        "book/20-父母养老与远程照护.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Your Rights Under HIPAA | HHS.gov"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html",
+      "sources": [
+        "book/04-美国医疗系统怎么用.md",
+        "book/05-中国医疗系统怎么用.md",
+        "book/06-医疗记录药物与跨境Continuity.md",
+        "book/10-Estate-Planning与失能.md",
+        "book/19-文件公证Apostille与跨境授权.md",
+        "book/20-父母养老与远程照护.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/32-年度Household-Review.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "checklists/annual-review.md",
+        "checklists/emergency-sheet.md",
+        "checklists/first-30-days.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Your Medical Records | HHS.gov"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md",
+        "book/15-网络安全与身份盗窃.md",
+        "book/20-父母养老与远程照护.md",
+        "book/23-时间精力与Household-Management.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md",
+        "checklists/adult-child-transition.md",
+        "checklists/emergency-sheet.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Personal Representatives and Your Health Information | HHS.gov"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/faq/do-individuals-have-a-right-under-hipaa-to-get-copies/index.html",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Do individuals have a right under HIPAA to get copies of their x-rays or other diagnostic images, and if so, i"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/faq/right-to-access-and-research/index.html",
+      "sources": [
+        "book/04-美国医疗系统怎么用.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Right to Access and Research FAQs | HHS.gov"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/faq/what-personal-health-information-do-individuals/index.html",
+      "sources": [
+        "book/06-医疗记录药物与跨境Continuity.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What personal health information do individuals have a right under HIPAA to access from their health care prov"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html",
+      "sources": [
+        "book/04-美国医疗系统怎么用.md",
+        "book/06-医疗记录药物与跨境Continuity.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第4、6章找病案部门并核对 HHS 其他访问权说明和法规"
+    },
+    {
+      "url": "https://www.hrsa.gov/get-health-care",
+      "sources": [
+        "checklists/medical-access-blocked.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Get Health Care | HRSA"
+    },
+    {
+      "url": "https://www.ignet.gov/content/report-government-fraud",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 406,
+      "disposition": "retain_with_fallback",
+      "fallback": "第11章按主管机构找监察长办公室"
+    },
+    {
+      "url": "https://www.investor.gov/",
+      "sources": [
+        "book/40-高价值物品收藏与Luxury-Assets.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Home | Investor.gov"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-76",
+      "sources": [
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Investor Bulletin: Structured Notes | Investor.gov"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/cash-sweep-programs-uninvested-cash-your-investment-accounts-investor-bulletin",
+      "sources": [
+        "book/13-高收入家庭财务Operating-System.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Cash Sweep Programs for Uninvested Cash in Your Investment Accounts – Investor Bulletin | Investor.gov"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-sipc-protection-part-1-sipc-basics",
+      "sources": [
+        "book/13-高收入家庭财务Operating-System.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Investor Bulletin: SIPC Protection (Part 1: SIPC Basics) | Investor.gov"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional",
+      "sources": [
+        "book/13-高收入家庭财务Operating-System.md",
+        "book/25-如何建立美国本地社会基础设施.md",
+        "book/27-律师CPA医生保险经纪怎么找.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Check Out Your Investment Professional | Investor.gov"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/securities-investor-protection-corporation-sipc",
+      "sources": [
+        "book/13-高收入家庭财务Operating-System.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Securities Investor Protection Corporation (SIPC) | Investor.gov"
+    },
+    {
+      "url": "https://www.nhtsa.gov/book/countermeasures-that-work/drowsy-driving/understanding-problem",
+      "sources": [
+        "book/01-不要意外死亡.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Understanding the Problem | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/campaign/right-seat",
+      "sources": [
+        "book/01-不要意外死亡.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Car Seat Finder Tool: Find the Right Car Seat | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/car-seats-and-booster-seats/car-seat-use-after-crash",
+      "sources": [
+        "book/08-车祸停车维修与责任.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Car Seat Use After a Crash: Replacing Car Seats | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/car-seats-and-booster-seats/keep-kids-safe-road",
+      "sources": [
+        "book/21-孩子教育Childcare与家庭规划.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Keep Kids Safe on the Road | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/node/36016",
+      "sources": [
+        "book/08-车祸停车维修与责任.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Motor Vehicle Safety Defects and Recalls: What Every Vehicle Owner Should Know"
+    },
+    {
+      "url": "https://www.nhtsa.gov/recalls",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/08-车祸停车维修与责任.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/32-年度Household-Review.md",
+        "book/33-反面清单-有钱也不要乱做的事.md",
+        "checklists/annual-review.md",
+        "checklists/first-30-days.md",
+        "checklists/first-car-purchase.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Check for Recalls: Vehicle, Car Seat, Tire, Equipment | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/report-a-safety-problem",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/08-车祸停车维修与责任.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Report a Vehicle Safety Problem, Equipment Issue | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/resources-investigations-recalls",
+      "sources": [
+        "book/08-车祸停车维修与责任.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Resources Related to Investigations and Recalls | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/risky-driving/drowsy-driving",
+      "sources": [
+        "book/01-不要意外死亡.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Drowsy Driving: Avoid Falling Asleep Behind the Wheel | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/21-孩子教育Childcare与家庭规划.md",
+        "book/39-家庭雇员Nanny家政与Payroll.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Car Seat & Booster Seat Safety, Ratings, Guidelines | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies",
+      "sources": [
+        "book/08-车祸停车维修与责任.md",
+        "book/33-反面清单-有钱也不要乱做的事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Driver Assistance Technologies | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/vehicle-safety/seat-belts",
+      "sources": [
+        "book/01-不要意外死亡.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Seat Belt Safety: Buckle Up America | NHTSA"
+    },
+    {
+      "url": "https://www.nhtsa.gov/vehicle-safety/tires",
+      "sources": [
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Tire Safety Ratings and Awareness | TireWise | NHTSA"
+    },
+    {
+      "url": "https://www.nia.nih.gov/health/caregiving/does-older-adult-your-life-need-help",
+      "sources": [
+        "book/20-父母养老与远程照护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 405,
+      "disposition": "retain_with_fallback",
+      "fallback": "第20章照护需求记录和本地服务查询"
+    },
+    {
+      "url": "https://www.nia.nih.gov/health/caregiving/frequently-asked-questions-about-caregiving",
+      "sources": [
+        "book/20-父母养老与远程照护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 405,
+      "disposition": "retain_with_fallback",
+      "fallback": "第20章家庭照护分工与 ACL 服务查询"
+    },
+    {
+      "url": "https://www.nia.nih.gov/health/caregiving/services-older-adults-living-home",
+      "sources": [
+        "book/20-父母养老与远程照护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 405,
+      "disposition": "retain_with_fallback",
+      "fallback": "第20章按实际所在地联系 ACL 老年照护服务"
+    },
+    {
+      "url": "https://www.nyc.gov/site/animalwelfare/resources/adoptions-and-foster-opportunities.page",
+      "sources": [
+        "checklists/pet-adoption-boarding.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Adoptions and Foster Opportunities - Animal Welfare"
+    },
+    {
+      "url": "https://www.nyc.gov/site/finance/vehicles/dispute-a-ticket.page",
+      "sources": [
+        "checklists/vehicle-roadside-ticket-tow.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Dispute a Ticket - NYC.gov/Finance"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/DOM/236",
+      "sources": [
+        "book/28-婚姻Prenup与夫妻财务.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "NYS Open Legislation | NYSenate.gov"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Red Cross Training | Take a Class | Red Cross"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class/first-aid",
+      "sources": [
+        "book/30-Household-Emergency-Runbook.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "First Aid | Learn How to Perform First Aid | Red Cross"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
+      "sources": [
+        "book/03-紧急情况与急救.md",
+        "book/08-车祸停车维修与责任.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "First Aid Steps | Perform First Aid | Red Cross"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking",
+      "sources": [
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Adult & Child Choking: Symptoms and First Aid | Red Cross"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/allergic-reaction-anaphylaxis",
+      "sources": [
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Allergic Reaction/Anaphylaxis: Causes, Symptoms, How To Help | Red Cross"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+      "sources": [
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Bleeding (Life-Threatening External) | Red Cross"
+    },
+    {
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/heart-attack",
+      "sources": [
+        "book/03-紧急情况与急救.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Heart Attack: Symptoms, Causes, How To Help | Red Cross"
+    },
+    {
+      "url": "https://www.samhsa.gov/find-help",
+      "sources": [
+        "book/17-宠物Operating-System.md",
+        "checklists/pet-loss.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Find Help and Treatment for Mental Health, Drug, Alcohol Issues | SAMHSA"
+    },
+    {
+      "url": "https://www.samhsa.gov/find-help/helplines/national-helpline",
+      "sources": [
+        "checklists/mental-health-care.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "National Helpline for Mental Health, Drug, Alcohol Issues | SAMHSA"
+    },
+    {
+      "url": "https://www.samhsa.gov/find-help/locators",
+      "sources": [
+        "checklists/mental-health-care.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Treatment Locators: Mental Health, Drug, Alcohol Issues | SAMHSA"
+    },
+    {
+      "url": "https://www.samhsa.gov/find-support/health-care-or-support/professional-or-program",
+      "sources": [
+        "checklists/mental-health-care.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Find a Health Care Professional or Program: Mental Health & Substance Use | SAMHSA"
+    },
+    {
+      "url": "https://www.samhsa.gov/find-support/in-crisis",
+      "sources": [
+        "checklists/mental-health-care.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Crisis Help: Suicide, Mental Health, Drug, and Alcohol Issues | SAMHSA"
+    },
+    {
+      "url": "https://www.samhsa.gov/find-support/learn-about-treatment/types-of-providers",
+      "sources": [
+        "book/04-美国医疗系统怎么用.md",
+        "checklists/mental-health-care.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Types of Health Care Providers: Mental Health, Drugs and Alcohol | SAMHSA"
+    },
+    {
+      "url": "https://www.ssa.gov/OACT/COLA/CovThresh.html",
+      "sources": [
+        "book/39-家庭雇员Nanny家政与Payroll.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Employment Coverage Thresholds"
+    },
+    {
+      "url": "https://www.ssa.gov/OP_Home/cfr20/404/404-0822.htm",
+      "sources": [
+        "book/11-美国政府到底找谁.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Code of Federal Regulations § 404.822"
+    },
+    {
+      "url": "https://www.ssa.gov/agency/contact/",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/death-administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Contact Social Security | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/bso",
+      "sources": [
+        "book/39-家庭雇员Nanny家政与Payroll.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Business Services Online (BSO) | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/faqs/en/questions/KA-02603.html",
+      "sources": [
+        "book/11-美国政府到底找谁.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/annual-review.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "How do I correct my earnings record? | Frequently Asked Questions | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/life-events/change-name",
+      "sources": [
+        "checklists/identity-change.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Change name with Social Security | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare",
+      "sources": [
+        "checklists/retirement-transition.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Plan for Medicare | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/",
+      "sources": [
+        "book/20-父母养老与远程照护.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Plan for Medicare | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/myaccount/",
+      "sources": [
+        "book/11-美国政府到底找谁.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "book/32-年度Household-Review.md",
+        "book/38-中美跨境税与Work-from-Abroad.md",
+        "checklists/annual-review.md",
+        "checklists/first-30-days.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "my Social Security | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/payee/",
+      "sources": [
+        "book/20-父母养老与远程照护.md",
+        "checklists/parents-emergency.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Representative Payee Program | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/payee/advance_designation.htm",
+      "sources": [
+        "book/10-Estate-Planning与失能.md",
+        "book/20-父母养老与远程照护.md",
+        "checklists/parents-emergency.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Advance Designation of Representative Payee | Representative Payee Program | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/payee/faqrep.htm",
+      "sources": [
+        "book/10-Estate-Planning与失能.md",
+        "book/20-父母养老与远程照护.md",
+        "checklists/parents-emergency.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Frequently Asked Questions (FAQs) for Representative Payees | Representative Payee Program | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/personal-record/update-citizenship-or-immigration-status",
+      "sources": [
+        "checklists/identity-change.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Update citizenship or immigration status | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/personal-record/when-someone-dies",
+      "sources": [
+        "book/30-Household-Emergency-Runbook.md",
+        "book/34-重大打击后的Temporary-Operating-Mode.md",
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/death-administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "What to do when someone dies | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/prepare/review-record-earnings",
+      "sources": [
+        "book/11-美国政府到底找谁.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/annual-review.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Review record of earnings | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10023.pdf",
+      "sources": [
+        "checklists/pregnancy-family-preparation.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Social Security Numbers for Children"
+    },
+    {
+      "url": "https://www.ssa.gov/survivor",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md",
+        "checklists/death-administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Survivor benefits | SSA"
+    },
+    {
+      "url": "https://www.ssa.gov/survivor/eligibility",
+      "sources": [
+        "book/35-死亡后的实际操作与Estate-Administration.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Who can get Survivor benefits | SSA"
+    },
+    {
+      "url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
+      "sources": [
+        "book/01-不要意外死亡.md",
+        "book/03-紧急情况与急救.md",
+        "book/31-美国人默认知道的100件小事.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Stroke Symptoms and Warning Signs | American Stroke Association"
+    },
+    {
+      "url": "https://www.transportation.gov/airconsumer",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "checklists/travel-disruption.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Aviation Consumer Protection | US Department of Transportation"
+    },
+    {
+      "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+      "sources": [
+        "checklists/travel-disruption.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Airline Cancellation and Delay Dashboard | US Department of Transportation"
+    },
+    {
+      "url": "https://www.transportation.gov/airconsumer/ticket-refunds",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Ticket Refunds | US Department of Transportation"
+    },
+    {
+      "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "checklists/travel-disruption.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Refunds | US Department of Transportation"
+    },
+    {
+      "url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "checklists/travel-disruption.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Lost, Delayed, or Damaged Baggage | US Department of Transportation"
+    },
+    {
+      "url": "https://www.transunion.com/credit-freeze",
+      "sources": [
+        "book/15-网络安全与身份盗窃.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/cyber-incident.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Credit Freeze | Freeze My Credit | TransUnion"
+    },
+    {
+      "url": "https://www.transunion.com/credit-freeze/",
+      "sources": [
+        "references/source-policy.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Credit Freeze | Freeze My Credit | TransUnion"
+    },
+    {
+      "url": "https://www.uscourts.gov/federal-court-finder/search",
+      "sources": [
+        "checklists/jury-court-summons.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "connector_text",
+      "title": "Find a Federal Court"
+    },
+    {
+      "url": "https://www.usembassy.gov/",
+      "sources": [
+        "book/29-旅行长期停留与全球Mobility.md",
+        "book/30-Household-Emergency-Runbook.md",
+        "book/31-美国人默认知道的100件小事.md",
+        "checklists/international-travel.md"
+      ],
+      "baseline": "blocked",
+      "http": "blocked",
+      "status": 403,
+      "disposition": "retain_with_fallback",
+      "fallback": "第29章从国务院目的地页查当地使领馆"
+    }
+  ]
+}
