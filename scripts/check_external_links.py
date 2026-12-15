@@ -79,11 +79,17 @@ def classify_status(status: int) -> str:
 
 
 def classify_destination(status: int, final_url: str) -> tuple[str, str]:
-    """Do not confuse an HTTP-successful gate/error redirect with the source."""
+    """Classify known access gates separately from the requested source."""
+    destination = urllib.parse.urlsplit(final_url)
+    # FDA may redirect unrelated articles and PDFs to the same access gate,
+    # which itself can respond with 404. Keep the actual status for audit.
+    if (destination.hostname == "www.fda.gov"
+            and destination.path == "/apology_objects/abuse-detection-apology.html"
+            and (status == 404 or 200 <= status < 300)):
+        return "blocked", "FDA access restriction page; source not read"
     category = classify_status(status)
     if category != "ok":
         return category, ""
-    destination = urllib.parse.urlsplit(final_url)
     if destination.hostname == "unblock.federalregister.gov":
         return "blocked", "Redirected to an access-verification page; source not read"
     if (destination.hostname == "cs.mfa.gov.cn" and destination.path.rstrip("/") == "/error") or (
@@ -124,12 +130,14 @@ def check_url(url: str, timeout: float) -> dict[str, object]:
             }
     except urllib.error.HTTPError as exc:
         status = int(exc.code)
+        final_url = exc.geturl() or url
+        category, detail = classify_destination(status, final_url)
         return {
             "url": url,
-            "category": classify_status(status),
+            "category": category,
             "status": status,
-            "final_url": getattr(exc, "url", url),
-            "detail": str(exc.reason or ""),
+            "final_url": final_url,
+            "detail": detail or str(exc.reason or ""),
         }
     except (urllib.error.URLError, TimeoutError, socket.timeout, OSError, http.client.HTTPException) as exc:
         reason = getattr(exc, "reason", exc)

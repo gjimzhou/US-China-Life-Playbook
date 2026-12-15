@@ -1,3 +1,4 @@
+import urllib.error
 import http.client
 import unittest
 import json
@@ -33,6 +34,21 @@ class ExternalLinks(unittest.TestCase):
         self.assertEqual(classify_destination(200, 'https://example.org/error-correction/')[0], 'ok')
         self.assertEqual(classify_destination(404, 'https://example.org/error/')[0], 'broken')
         self.assertEqual(classify_destination(403, 'https://example.org/article')[0], 'blocked')
+
+    def test_fda_gate_http_error_preserves_evidence(self):
+        source = 'https://www.fda.gov/drugs/drug-safety-and-availability/drug-shortages'
+        gate = 'https://www.fda.gov/apology_objects/abuse-detection-apology.html'
+        failure = urllib.error.HTTPError(gate, 404, 'Not Found', {}, None)
+        with patch('urllib.request.urlopen', side_effect=failure):
+            result = check_url(source, 2)
+        self.assertEqual(result['category'], 'blocked')
+        self.assertEqual((result['url'], result['status'], result['final_url']), (source, 404, gate))
+        self.assertIn('source not read', result['detail'])
+        self.assertEqual(classify_destination(200, gate)[0], 'blocked')
+        for url in [source, gate + '.other', gate.replace('www.fda.gov', 'example.org')]:
+            self.assertEqual(classify_destination(404, url)[0], 'broken')
+        self.assertEqual(classify_destination(410, source)[0], 'broken')
+        self.assertEqual(classify_destination(503, gate)[0], 'transient')
 
     def test_reports_preserve_each_blocked_url_and_all_source_references(self):
         url = 'https://example.org/private'
