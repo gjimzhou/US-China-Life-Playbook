@@ -11,7 +11,12 @@ const base=process.env.PLAYBOOK_TEST_URL||'http://127.0.0.1:8765';
  const open=async(hash='')=>{await p.goto(base+'/'+hash);await p.locator('article, .result, .empty, .event-suggestions').first().waitFor()};
  await open();const docs=await p.evaluate(()=>docs);
  const entries=await p.locator('.scenario-links a').evaluateAll(as=>as.map(a=>({href:a.getAttribute('href'),id:a.dataset.readerContent,section:a.dataset.readerSection,label:a.textContent})));
- assert.equal(entries.length,6);
+ assert.equal(entries.length,12);
+ assert.equal(new Set(entries.map(e=>e.id)).size,12);
+ await p.fill('#home-query','父母来美国探亲');
+ await p.press('#home-query','Enter');
+ await p.waitForURL(/q=/);
+ await p.locator('.event-suggestions a[href*="parents-us-visit"]').first().waitFor();
  // The direct entry reaches the same stable chapter/section in both readers.
  for(const e of entries){
   const d=docs.find(d=>d.contentId===e.id);assert(d,e.label);
@@ -64,6 +69,18 @@ const base=process.env.PLAYBOOK_TEST_URL||'http://127.0.0.1:8765';
   await p.locator('.review-scope summary').click();
   assert.equal((await p.locator('.review-scope').innerText()).replace(/\s/g,''),(await np.locator('.review-scope').innerText()).replace(/\s/g,''));
  }
+ const legacy=await ctx.newPage();
+ await legacy.addInitScript(()=>Object.defineProperty(AbortSignal,'timeout',{value:undefined}));
+ await legacy.goto(base+'/#content');
+ await legacy.locator('article').first().waitFor();
+ await legacy.route('**/data.*.json',r=>r.abort());
+ await legacy.goto(base+'/?test=recovery#q=test');
+ await legacy.getByRole('button',{name:'重新加载本页'}).waitFor();
+ assert.equal(await legacy.locator('#reading a[href="read/index.html"]').count(),1);
+ await legacy.unroute('**/data.*.json');
+ await legacy.getByRole('button',{name:'重新加载本页'}).click();
+ await legacy.locator('.result,.empty').first().waitFor();
+ assert.equal(await legacy.inputValue('#search'),'test');
  assert.deepEqual(errors,[]);await browser.close();
- console.log(`PASS: ${cases.length} search cases, ambiguous/filtered/empty results, six direct and no-JS entries, review scope parity, keyboard and responsive layouts`);
+ console.log(`PASS: ${cases.length} search cases, ambiguous/filtered/empty results, twelve direct and no-JS entries, review scope parity, keyboard and responsive layouts`);
 })().catch(e=>{console.error(e);process.exit(1)});

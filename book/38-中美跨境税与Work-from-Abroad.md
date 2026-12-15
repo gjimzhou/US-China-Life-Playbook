@@ -271,7 +271,7 @@ IRS 外国赠与说明区分赠与方身份和相关报告要求。收款可能�
 - [ ] 雇主批准与个人税务分析分别完成。
 - [ ] 税款入账、申报与抵免可对账，未决事项有负责人。
 
-**核验入口汇总：** [IRS：跨境纳税人资料](https://www.irs.gov/individuals/international-taxpayers) · [境外金融账户申报（FinCEN FBAR）](https://www.fincen.gov/report-foreign-bank-and-financial-accounts) · [IRS：特定境外金融资产申报表（Form 8938）](https://www.irs.gov/forms-pubs/about-form-8938) · [国家税务总局](https://www.chinatax.gov.cn/) · [自然人电子税务局入口：从税务总局“纳税服务”进入](https://www.chinatax.gov.cn/)。
+**核验入口汇总：** [IRS：跨境纳税人资料](https://www.irs.gov/individuals/international-taxpayers) · [境外金融账户申报（FinCEN FBAR）](https://www.fincen.gov/report-foreign-bank-and-financial-accounts) · [IRS：特定境外金融资产申报表（Form 8938）](https://www.irs.gov/forms-pubs/about-form-8938) · [国家税务总局（从“纳税服务”查找自然人电子税务局）](https://www.chinatax.gov.cn/)。
 
 ## 30. 把结论写成有条件的结论
 

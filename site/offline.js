@@ -1,4 +1,9 @@
 'use strict';
+function readerSignal(ms){
+ const controller=new AbortController();
+ setTimeout(()=>controller.abort(),ms);
+ return controller.signal;
+}
 (async()=>{
  const prefix='playbook-offline-v1-',base=new URL(document.querySelector('#offline-choices')?'./':'../',location.href),status=document.getElementById('offline-status');
  const say=text=>{if(status)status.textContent=text},node=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n};
@@ -17,7 +22,7 @@
    await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.pathname});
    await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('Timeout')),10000))]);
    const files=[d.url,'style.css','offline.js','offline.html','favicon.svg'];const responses=[];
-   for(const file of files){const url=new URL(file,base).href,r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error();responses.push([url,r])}
+   for(const file of files){const url=new URL(file,base).href,r=await fetch(url,{cache:'no-store',signal:readerSignal(15000)});if(!r.ok)throw Error();responses.push([url,r])}
    cacheName=prefix+d.contentId+'-'+Date.now();const cache=await caches.open(cacheName);
    for(const [url,r] of responses)await cache.put(url,r);
    await cache.put(meta,new Response(JSON.stringify({...d,savedAt:new Date().toISOString()}),{headers:{'Content-Type':'application/json'}}));
@@ -31,5 +36,5 @@
   const current=catalog.find(x=>x.contentId===d.contentId);if(!isSaved||current){const b=node('button',isSaved?'更新副本':'保存离线副本');b.onclick=()=>save(current||d,b);box.append(b);if(isSaved&&current.revision!==d.revision)box.append(node('small','线上正文已修订，可更新副本。'))}return box}
  function render(){savedBox.replaceChildren();if(!saved.length)savedBox.append(node('p','尚未保存章节。'));saved.forEach(d=>savedBox.append(row(d,true)));choices.replaceChildren();const q=document.getElementById('offline-filter').value.trim().toLowerCase();catalog.filter(d=>d.title.toLowerCase().includes(q)&&!saved.some(s=>s.contentId===d.contentId)).forEach(d=>choices.append(row(d,false)))}
  document.getElementById('offline-filter').oninput=render;render();
- try{const r=await fetch(new URL('offline-catalog.json',base),{cache:'no-store',signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error();catalog=await r.json();render();say('已载入线上章节列表；保存后可离线阅读。')}catch{say('线上目录暂时无法载入；已有副本仍可打开。')}
+ try{const r=await fetch(new URL('offline-catalog.json',base),{cache:'no-store',signal:readerSignal(8000)});if(!r.ok)throw Error();catalog=await r.json();render();say('已载入线上章节列表；保存后可离线阅读。')}catch{say('线上目录暂时无法载入；已有副本仍可打开。')}
 })();

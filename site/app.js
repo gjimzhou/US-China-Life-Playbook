@@ -114,6 +114,35 @@ function directory(){
  }
 }
 const eventQueries=[
+ {"phrases": ["年底怎么查税款有没有交重"], "path": "checklists/annual-review.md", "section": "缴款与申报对账表", "label": "缴款与申报对账表"},
+ {"phrases": ["回国时美国住处被撬了"], "path": "checklists/crime-victim.md", "section": "入室盗窃或住宅被闯入", "label": "入室盗窃或住宅被闯入"},
+ {"phrases": ["主邮箱被人登录了"], "path": "checklists/cyber-incident.md", "section": "主要邮箱被入侵", "label": "主要邮箱被入侵"},
+ {"phrases": ["收到煮沸饮水通知"], "path": "checklists/disaster-utility-outage.md", "section": "停水煮沸饮水通知或水质问题", "label": "停水、煮沸饮水通知或水质问题"},
+ {"phrases": ["国内家人出事谁能到场"], "path": "checklists/emergency-sheet.md", "section": "中国现场支援", "label": "中国现场支援"},
+ {"phrases": ["移民局来信要补材料"], "path": "checklists/immigration-notice-rfe.md", "section": "补件通知rfe--request-for-evidence", "label": "补件通知（RFE / Request for Evidence）"},
+ {"phrases": ["寄养的猫丢了怎么查芯片"], "path": "checklists/lost-pet.md", "section": "芯片状态立即确认", "label": "芯片状态立即确认"},
+ {"phrases": ["结婚后先办哪些手续"], "path": "checklists/marriage-checklist.md", "section": "婚后按实际期限办理", "label": "婚后按实际期限办理"},
+ {"phrases": ["第一次约心理咨询问什么"], "path": "checklists/mental-health-care.md", "section": "第一次联系时直接问这些", "label": "第一次联系时直接问这些"},
+ {"phrases": ["宠物在家去世怎么办"], "path": "checklists/pet-loss.md", "section": "如果宠物刚刚在家里去世", "label": "如果宠物刚刚在家里去世"},
+ {"phrases": ["刚验出怀孕怎么找产科"], "path": "checklists/pregnancy-birth-loss.md", "section": "验孕阳性后先建立产科入口", "label": "验孕阳性后，先建立产科入口"},
+ {"phrases": ["分居前问律师什么"], "path": "checklists/separation-family-safety.md", "section": "尽早问家庭法律师的问题", "label": "尽早问家庭法律师的问题"},
+ {"phrases": ["在国内总错过美国客服回电"], "path": "checklists/service-follow-up.md", "section": "三个可改写的问法", "label": "三个可改写的问法"},
+ {"phrases": ["工伤后医生怎么写工作限制"], "path": "checklists/workplace-injury-leave.md", "section": "医生的工作限制要具体", "label": "医生的工作限制要具体"},
+ {"phrases": ["离职邮箱失效怎么跟进投诉"], "path": "checklists/workplace-rights.md", "section": "没有回应或出现新问题", "label": "没有回应或出现新问题"},
+
+ {"phrases": ["人在国内怎么退租", "回国后押金支票收不到"], "path": "checklists/rental-lifecycle.md", "section": "押金和最终账单", "label": "人已回国，押金支票寄到了美国旧址"},
+ {"phrases": ["回国后美国号码收不到验证码", "旧号停了怎么登录银行"], "path": "checklists/device-number-transition.md", "section": "卡住时按责任方分流", "label": "在中国能收到普通短信，银行验证码却没来"},
+ {"phrases": ["父母回国后检查结果还没出", "出院后病理报告没出来"], "path": "checklists/hospital-discharge-major-diagnosis.md", "section": "出院后的第一个复盘点", "label": "父母已回国，美国医院还有报告没出"},
+ {"phrases": ["人在中国赶不上美国入职", "回美航班取消怎么入职"], "path": "checklists/starting-new-job.md", "section": "入职前分别找对负责人", "label": "回美航班取消，赶不上入职第一天"},
+ {"phrases": ["海运家具比人先到", "回美国行李没人签收"], "path": "checklists/move-checklist.md", "section": "中美迁居或长期停留", "label": "海运家具先到，人还在另一边"},
+ {"phrases": ["人在国内怎么参加宝宝派对", "跨国单身派对怎么分摊"], "path": "checklists/celebrations-social-support.md", "section": "主办一次活动的顺序", "label": "人在中国，受邀参加美国宝宝派对或单身派对"},
+ {"phrases": ["我在国内谁接孩子放学", "回国期间伴侣接孩子"], "path": "checklists/cohabitation-blended-family.md", "section": "重组家庭先确认谁能为孩子办理什么", "label": "家长在国内，伴侣第一次去美国学校接孩子"},
+ {"phrases": ["回国养老第一笔退休金没到", "退休金没到账找谁"], "path": "checklists/retirement-transition.md", "section": "收入与账户逐个确认", "label": "回国养老，第一笔退休金没到账"},
+ {"phrases": ["改姓后银行不认新护照", "中英文姓名对不上怎么办"], "path": "checklists/identity-change.md", "section": "更新被退回时", "label": "改姓后，银行说新护照姓名对不上"},
+ {"phrases": ["人在国内美国退货快过期", "回国后退货标签过期"], "path": "checklists/subscriptions-large-purchases.md", "section": "收货异常与退款分工", "label": "在国内发现美国退货期限快到了"},
+ {"phrases": ["行李没到明天就回国", "转机行李晚到人已离境"], "path": "checklists/travel-disruption.md", "section": "行李没有到", "label": "行李没到，明天就离开这座城市"},
+ {"phrases": ["人在国内怎么验房交割", "回国赶不上最终走查"], "path": "checklists/home-purchase.md", "section": "最终走查", "label": "买家在中国，交割前的维修还没完成"},
+
  {"phrases": ["在中国和美国同事约会议"], "path": "checklists/workplace-collaboration.md", "section": "先确认在哪里工作再约跨时区协作"},
  {"phrases": ["两个经理都要我先做"], "path": "checklists/workplace-collaboration.md", "section": "任务说不清时先确认交付和优先级"},
  {"phrases": ["老板说我不够主动怎么办"], "path": "checklists/workplace-collaboration.md", "section": "求助和反馈要带着具体问题"},
@@ -215,15 +244,21 @@ const eventQueries=[
  {phrases:['被裁员','失业了'],path:'checklists/job-loss.md'}
 ];
 const aliases=[['医保','医疗保险','health insurance','health plan'],['信用冻结','credit freeze'],['遗嘱','will'],['家庭雇员','保姆','nanny','household employee'],['附加证明书','apostille'],['失业','裁员','layoff','job loss'],['搬家','迁居','move'],['保险理赔说明','eob','explanation of benefits'],['网络内','in-network','in network'],['预缴税','预估税','estimated tax'],['通行密钥','passkey']];
+const normalizeSearch=value=>value.normalize('NFKC').toLowerCase().replace(/[?？。，,！!]+$/u,'').trim();
+const searchIndex=new WeakMap();
+function searchable(d,s){
+ if(!searchIndex.has(s))searchIndex.set(s,normalizeSearch(d.title+' '+s.markdown));
+ return searchIndex.get(s);
+}
 function searchTerms(query){const exact=aliases.find(g=>g.includes(query));return exact?[exact]:query.split(/\s+/).filter(Boolean).map(t=>aliases.find(g=>g.includes(t))||[t])}
 function syncSearch(){
  const params=new URLSearchParams({doc:current});
  for(const [id,key] of [['search','q'],['priority','priority'],['evidence','evidence']])if($(id).value.trim())params.set(key,$(id).value.trim());
- history.replaceState(null,'','#'+params);render();
+ history.replaceState(null,'','#'+params);if(docs.length)render();
 }
 function render(){
  Reader.beforeRender();
- const query=$('search').value.trim().toLowerCase(), priority=$('priority').value,evidence=$('evidence').value;
+ const query=normalizeSearch($('search').value), priority=$('priority').value,evidence=$('evidence').value;
  const out=$('reading');out.replaceChildren();
  document.querySelectorAll('#directory a').forEach(a=>{const active=a.dataset.path===current;a.classList.toggle('active',active);if(active){let parent=a.parentElement;while(parent&&parent!==$('directory')){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}}});
  const view=new URLSearchParams(location.hash.slice(1)).get('view');const savedView=view==='bookmarks';
@@ -233,16 +268,16 @@ function render(){
  if(savedView){Reader.trackView('bookmarks');renderBookmarks(out);return}
  if(query||priority||evidence){
   Reader.trackView('search');lastSearch=location.hash;const terms=searchTerms(query),results=[];
-  const suggested=eventQueries.filter(e=>query&&e.phrases.some(p=>e.exact?query===p:query.includes(p))).filter(e=>docs.some(d=>d.path===e.path&&(!e.section||d.sections.some(s=>s.id===e.section))));
+  const suggested=eventQueries.filter(e=>query&&e.phrases.some(p=>e.exact?query===normalizeSearch(p):query.includes(normalizeSearch(p)))).filter(e=>docs.some(d=>d.path===e.path&&(!e.section||d.sections.some(s=>s.id===e.section))));
   if(suggested.length){const box=el('nav',undefined,'event-suggestions');box.setAttribute('aria-label','相关事件入口');box.append(el('p','先看相关处理入口（不受高级筛选限制）'));for(const e of suggested){const d=docs.find(d=>d.path===e.path);const a=el('a',e.label||d.title);a.href=route(e.path,e.section);box.append(a)}out.append(box)}
   let unfiltered=0;
-  for(const d of docs)for(const s of d.sections){const hay=(d.title+' '+s.markdown).toLowerCase();const matched=terms.every(group=>group.some(t=>hay.includes(t)));if(matched)unfiltered++;if(matched&&(!(priority||evidence)||s.tags.some(t=>(!priority||t.priorities.includes(priority))&&(!evidence||t.evidence.includes(evidence)))))results.push([d,s])}
+  for(const d of docs)for(const s of d.sections){const hay=searchable(d,s);const matched=terms.every(group=>group.some(t=>hay.includes(t)));if(matched)unfiltered++;if(matched&&(!(priority||evidence)||s.tags.some(t=>(!priority||t.priorities.includes(priority))&&(!evidence||t.evidence.includes(evidence)))))results.push([d,s])}
   results.sort((a,b)=>{const score=([d,s])=>(query&&s.title.toLowerCase().includes(query)?4:0)+(query&&d.title.toLowerCase().includes(query)?2:0);return score(b)-score(a)});
   $('status').textContent=`全书搜索 · ${suggested.length} 个相关入口 · ${results.length} 个匹配段落`;document.title='搜索 · 中美双栖人生指南';
   if(priority||evidence)out.append(el('p',`高级筛选隐藏了 ${unfiltered-results.length} 个关键词匹配段落，可能只是没有相应标注。准备顺序不是紧急程度；法定期限另看正文。`,'hint'));
   if(!results.length)out.append(el('p',suggested.length?'可从上方相关入口继续阅读；下方暂无符合当前关键词和筛选条件的段落。':'没有匹配结果。试试其他关键词，或清除优先级与证据筛选。',suggested.length?'hint':'empty'));
   if(!results.length&&!suggested.length){const help=el('nav',undefined,'search-help');help.setAttribute('aria-label','搜索无结果时的阅读入口');for(const [label,path] of [['按生活事件查找','checklists/life-events-index.md'],['浏览全部章节与清单','CONTENTS.md']]){const a=el('a',label);a.href=route(path);help.append(a)}out.append(help)}
-  for(const [d,s] of results){const card=el('section',undefined,'result');card.append(el('span',d.kind+' · '+d.title,'source'));if(d.readingMode)card.append(el('span','阅读定位：'+d.readingMode,'reading-mode'));const h=el('h2');const a=el('a',s.title==='概览'?d.title:s.title);a.href=route(d.path,s.id);h.append(a);card.append(h);for(const b of [...s.priorities,...s.evidence.map(e=>'证据 '+e)])card.append(el('span',b,'badge'));const text=plain(s.markdown);const at=query?text.toLowerCase().indexOf(query):-1;card.append(el('p',(at>50?'…':'')+text.slice(Math.max(0,at-45),Math.max(0,at-45)+210)+'…'));card.append(bookmarkButton(d,s));out.append(card)}updateBookmarkButtons();return;
+  for(const [d,s] of results){const card=el('section',undefined,'result');card.append(el('span',d.kind+' · '+d.title,'source'));if(d.readingMode)card.append(el('span','阅读定位：'+d.readingMode,'reading-mode'));const h=el('h2');const a=el('a',s.title==='概览'?d.title:s.title);a.href=route(d.path,s.id);h.append(a);card.append(h);for(const b of [...s.priorities,...s.evidence.map(e=>'证据 '+e)])card.append(el('span',b,'badge'));const text=plain(s.markdown);const snippet=normalizeSearch(text);let at=query?snippet.indexOf(query):-1;if(at<0&&query){const hits=terms.flat().map(t=>snippet.indexOf(t)).filter(i=>i>=0);if(hits.length)at=Math.min(...hits)}card.append(el('p',(at>50?'…':'')+text.slice(Math.max(0,at-45),Math.max(0,at-45)+210)+'…'));card.append(bookmarkButton(d,s));out.append(card)}updateBookmarkButtons();return;
  }
  const doc=docs.find(d=>d.path===current);if(!doc){$('status').textContent='未找到章节';out.append(el('p','链接中的章节不存在，请从目录重新选择。','empty'));return}
  $('status').textContent=doc.kind+' · '+doc.title;document.title=doc.title+' · 中美双栖人生指南';
@@ -252,14 +287,54 @@ function render(){
  const article=el('article');for(const s of doc.sections){const section=el('section');section.id='section-'+s.id;section.append(safeMarkdown(s.markdown,doc.path));ReadingTools.bindTasks(doc,s,section);ReadingTools.share(doc,s,section);const heading=section.querySelector('h1,h2,h3,h4,h5,h6');const save=bookmarkButton(doc,s);if(heading)heading.after(save);else section.prepend(save);article.append(section)}out.append(article);ReadingTools.mount(doc,out);updateBookmarkButtons();const a=el('a','查看本章原文与修改记录 ↗','source');a.href=repo+doc.path;out.append(a);
  const section=new URLSearchParams(location.hash.slice(1)).get('section');Reader.mount(doc,out,doc.sections.find(s=>s.id===section||s.aliases.includes(section)));if(section){const target=doc.sections.find(s=>s.id===section||s.aliases.includes(section));if(target)requestAnimationFrame(()=>$('section-'+target.id)?.scrollIntoView());else{const note=el('p','未找到此段落，已打开对应章节。请使用本章目录选择。','hint');out.prepend(note)}}
 }
-function navigate(){if(location.hash==='#content'){$('content').focus();return}const params=new URLSearchParams(location.hash.slice(1));const stable=params.get('content');const d=stable?docs.find(d=>d.contentId===stable):docs.find(d=>d.path===params.get('doc')||d.previousPaths.includes(params.get('doc')));current=d?.path||(stable?'__missing__':params.get('doc')||'HOME.md');if(stable&&d){params.set('doc',d.path);const at=params.get('at');if(at){const target=d.sections.find(s=>s.contentId===at);params.set('section',target?.id||'__missing__')}history.replaceState(null,'','#'+params)}$('search').value=params.get('q')||'';$('priority').value=params.get('priority')||'';$('evidence').value=params.get('evidence')||'';render();$('sidebar').classList.remove('open');$('search-menu').setAttribute('aria-expanded','false');$('menu').setAttribute('aria-expanded','false');if(!params.get('section'))window.scrollTo(0,0)}
+function navigate(){if(!docs.length)return;if(location.hash==='#content'){render();$('content').focus();return}const params=new URLSearchParams(location.hash.slice(1));const stable=params.get('content');const d=stable?docs.find(d=>d.contentId===stable):docs.find(d=>d.path===params.get('doc')||d.previousPaths.includes(params.get('doc')));current=d?.path||(stable?'__missing__':params.get('doc')||'HOME.md');if(stable&&d){params.set('doc',d.path);const at=params.get('at');if(at){const target=d.sections.find(s=>s.contentId===at);params.set('section',target?.id||'__missing__')}history.replaceState(null,'','#'+params)}$('search').value=params.get('q')||'';$('priority').value=params.get('priority')||'';$('evidence').value=params.get('evidence')||'';render();$('sidebar').classList.remove('open');$('search-menu').setAttribute('aria-expanded','false');$('menu').setAttribute('aria-expanded','false');if(!params.get('section'))window.scrollTo(0,0)}
 for(const id of ['search','priority','evidence'])$(id).addEventListener('input',syncSearch);
 $('reset').onclick=()=>{for(const id of ['search','priority','evidence'])$(id).value='';lastSearch='';syncSearch()};
 $('menu').onclick=()=>ReadingTools.directory();
 $('search-menu').onclick=()=>{$('sidebar').classList.add('open');$('search-menu').setAttribute('aria-expanded','true');$('sidebar').scrollIntoView({block:'start'});$('search').focus({preventScroll:true})};
 $('print').onclick=()=>window.print();window.addEventListener('hashchange',navigate);
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('sidebar').classList.add('open');$('menu').setAttribute('aria-expanded','true');$('search').focus()}});
-fetch('data.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(async data=>{docs=data;await Reader.init(docs);await ReadingTools.init(docs);const all=docs.flatMap(d=>d.sections);$('filter-coverage').textContent=`${all.length} 个段落中，${all.filter(s=>s.tags.length).length} 个有筛选标注。这不是事实审定率。`;directory();navigate()}).catch(()=>{$('status').textContent='正文暂时无法载入';const a=el('a','打开 GitHub 完整目录');a.href='https://github.com/gjimzhou/US-China-Life-Playbook#readme';$('reading').append(a)});
+function readerSignal(ms){
+ const controller=new AbortController();
+ setTimeout(()=>controller.abort(),ms);
+ return controller.signal;
+}
+async function startReading(){
+ let timer;
+ try{
+  const data=await Promise.race([
+   fetch('data.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}),
+   new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('timeout')),20000)})
+  ]);
+  if(!Array.isArray(data)||!data.some(d=>d.path==='HOME.md'))throw Error('missing home');
+  await Promise.all([Reader.init(data),ReadingTools.init(data)]);
+  docs=data;
+  const all=docs.flatMap(d=>d.sections);
+  $('filter-coverage').textContent=`${all.length} 个段落中，${all.filter(s=>s.tags.length).length} 个有筛选标注。这不是事实审定率。`;
+  directory();
+  navigate();
+  $('home-search').hidden=false;
+ }catch{
+  docs=[];
+  $('status').textContent='正文暂时无法载入';
+  const retry=el('button','重新加载本页');
+  retry.onclick=()=>location.reload();
+  const links=el('nav',undefined,'event-suggestions');
+  links.setAttribute('aria-label','其他阅读方式');
+  for(const [name,url] of [['按章节直接阅读','read/index.html'],['打开已保存的章节','offline.html'],['打开 GitHub 完整目录','https://github.com/gjimzhou/US-China-Life-Playbook#readme']]){
+   const a=el('a',name);a.href=url;links.append(a);
+  }
+  $('reading').replaceChildren(el('p','请检查网络后重试。重新加载会保留地址里的章节或搜索词。'),retry,links);
+ }finally{clearTimeout(timer)}
+}
+startReading();
+$('home-search').onsubmit=e=>{
+ e.preventDefault();
+ const q=$('home-query').value.trim();
+ if(!q)return;
+ location.hash=new URLSearchParams({q}).toString();
+ $('content').focus();
+};
 document.addEventListener('click',e=>{const a=e.target.closest('a');if(a?.classList.contains('skip')){e.preventDefault();$('content').focus();return}if(a&&a.hash===location.hash&&a.hash.startsWith('#doc=')){e.preventDefault();navigate()}});
 
 // Static links remain usable without JavaScript; enhance ordinary clicks only.

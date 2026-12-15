@@ -23,6 +23,12 @@
 
 ## 入职前分别找对负责人
 
+**回美航班取消，赶不上入职第一天**
+
+把原到岗日、当前所在城市、最早可到岗日和设备收件情况同时发给招聘联系人和直属经理。请人事书面确认是否顺延、需要改哪些材料，另请 IT 暂缓向无人签收的地址寄电脑。不要仅凭经理发来的会议链接就从境外开始工作。
+
+可直接写 “I’m currently in China and my return flight was canceled. Can we confirm my new start date, approved work location and equipment delivery before I begin?” 收到新日期后，核对工资系统、福利起算日与登记截止日是否同步。
+
 先请人事提供一份入职安排，包括入口、负责人、截止日和安全提交方式。不要把护照、社会安全号码或银行账号发进普通群聊。
 
 | 对象 | 本轮应取得的答复 |
