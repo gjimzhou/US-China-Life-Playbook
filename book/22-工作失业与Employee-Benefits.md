@@ -60,6 +60,8 @@ FMLA 本身通常为无薪假，可与雇主带薪假同时使用；适用时有
 
 费用可能包括原先雇主承担的份额，常规 COBRA 保费最高通常可达同类在职覆盖总成本的 102%；特定失能延长期有另外规则。不要用原工资单上自己支付的金额估算续保预算，也不要假定停止 COBRA 就随时获得其他计划的特别参保机会。
 
+**拿到新工作邀请后先别停旧保障。** 请新单位写明本人及每位家属实际起保日，再向 COBRA 管理方确认最后一个保障日与最后一期应付款。若人在国内、新工作延期，先向医保市场问还有哪个特别参保事由。主动提前停掉 COBRA 通常不能单凭这件事在开放期外转入市场计划。参见 [HealthCare.gov 的 COBRA 转保说明](https://www.healthcare.gov/unemployed/cobra-coverage/)。
+
 **期限核对：** [DOL：COBRA选择、期限及保费规则](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/an-employers-guide-to-group-health-continuation-coverage-under-cobra) ·  [DOL：雇员医保延续保障常见问题](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers) · [HealthCare.gov：特别参保期](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)。
 
 ## 8. 换工作要迁移福利记录

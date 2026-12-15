@@ -64,6 +64,8 @@
 
 **中国官方入口：** [国家政务服务平台](https://gjzwfw.www.gov.cn/) · [国家医保服务平台](https://fuwu.nhsa.gov.cn/) · [国家政务服务平台：医疗机构执业登记查询](https://app.gjzwfw.gov.cn/jmopen/webapp/html5/zwfwunitsearch/) · [卫健委：医师、护士及专项机构查询](https://zwfw.nhc.gov.cn/cxx/) · [全国 12315 平台](https://www.12315.cn/)。
 
+人在美国打不开 12315 平台时，用[电话、邮寄或窗口办理步骤](../book/12-中国政府与办事入口.md#3-消费投诉与违法举报要分清)核对受理部门及委托材料。先确认原投诉有无编号，避免重复提交。
+
 ## 只记文件位置
 
 - 护照、出生及结婚证明：______

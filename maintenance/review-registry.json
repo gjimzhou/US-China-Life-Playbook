@@ -45,7 +45,7 @@
         "https://www.cdc.gov/vaccines/hcp/imz-best-practices/special-situations.html"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
       "review_status": "partial"
     },
     {
@@ -77,8 +77,8 @@
       "scope": "拒赔期限、外部复核与账单保护",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-insurance-appeals.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.cms.gov/medical-bill-rights",
         "https://www.cms.gov/nosurprises/consumer-protections/what-are-the-new-protections",
@@ -102,8 +102,8 @@
         "https://www.cms.gov/CCIIO/Resources/Files/external_appeals"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "china-health-access",
@@ -111,8 +111,8 @@
       "scope": "异地医保备案、结算与地方执行",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-china-health-access.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.nhsa.gov.cn/",
         "https://fuwu.nhsa.gov.cn/",
@@ -124,8 +124,8 @@
         "https://ybj.sh.gov.cn/qtwj/20230117/8d897a7323044f85aaaffa16cbd08054.html"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "us-tax",
@@ -133,8 +133,8 @@
       "scope": "预缴税、申报付款期限、州居民身份",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-us-tax.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes",
         "https://www.irs.gov/publications/p505",
@@ -164,8 +164,8 @@
         "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "medicare",
@@ -173,8 +173,8 @@
       "scope": "Medicare参保窗口、保障边界与照护权限",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-medicare.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.ssa.gov/payee/",
         "https://www.ssa.gov/payee/faqrep.htm",
@@ -192,10 +192,8 @@
         "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial",
-      "review_by": "2026-11-15",
-      "review_by_reason": "2027年A/B正式金额已于2026-11-19定点核对；其余参保、保障和Medicaid范围未完整续核，原到期日保留"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "employee-benefits",
@@ -203,8 +201,8 @@
       "scope": "COBRA、特殊参保与HSA/FSA年度限额",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-employee-benefits.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla",
         "https://www.dol.gov/agencies/whd/fmla/am-i-eligible-FMLA-leave",
@@ -237,11 +235,12 @@
         "https://www.dol.gov/agencies/whd/fmla",
         "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/an-employers-guide-to-group-health-continuation-coverage-under-cobra",
         "https://www.irs.gov/irb/2026-25_irb",
-        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+        "https://www.healthcare.gov/unemployed/cobra-coverage/"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "travel-entry",
@@ -249,8 +248,8 @@
       "scope": "入境证件、过境、药品携带及旅行动态",
       "interval_days": 14,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-travel-entry.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://travel.state.gov/en/international-travel/planning/checklist.html",
         "https://travel.state.gov/en/international-travel/planning.html",
@@ -272,8 +271,8 @@
         "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/lost-stolen-visas.html"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "immigration",
@@ -281,8 +280,8 @@
       "scope": "表格版本、费用、地址变更与更新窗口",
       "interval_days": 14,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-immigration.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://my.uscis.gov/",
         "https://www.uscis.gov/forms",
@@ -331,8 +330,8 @@
         "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "cross-border-tax",
@@ -340,8 +339,8 @@
       "scope": "年度排除额、账户报告与中国税收居民规则",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-cross-border-tax.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.irs.gov/individuals/international-taxpayers",
         "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-residents-abroad-filing-requirements",
@@ -380,11 +379,12 @@
         "https://www.irs.gov/publications/p519",
         "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping",
         "https://www.chinatax.gov.cn/",
-        "https://www.irs.gov/filing/file-an-amended-return"
+        "https://www.irs.gov/filing/file-an-amended-return",
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     },
     {
       "id": "household-payroll",
@@ -392,8 +392,8 @@
       "scope": "年度工资税门槛、州劳动规则与工作资格",
       "interval_days": 30,
       "initial_review_by": "2026-10-01",
-      "last_verified": "2026-11-01",
-      "review_record": "maintenance/reviews/2026-11-01-household-payroll.md",
+      "last_verified": "2026-12-15",
+      "review_record": "maintenance/reviews/2026-12-15-facts.md",
       "sources": [
         "https://www.irs.gov/publications/p926",
         "https://www.irs.gov/taxtopics/tc756",
@@ -426,8 +426,8 @@
         "https://www.ssa.gov/OACT/COLA/CovThresh.html"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-full-audit.md",
-      "review_status": "partial"
+      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "review_status": "complete"
     }
   ]
 }
