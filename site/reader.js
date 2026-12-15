@@ -82,7 +82,7 @@ window.Reader = (() => {
    try{
     // Explicit activation avoids third-party requests until the reader asks for them.
     const url=config.comments.serverUrl.replace(/\/$/,'');
-    const check=await fetch(url+'/api/comment?'+new URLSearchParams({path:'/playbook/'+doc.contentId,page:'1',pageSize:'1'}),{signal:AbortSignal.timeout(10000)});
+    const check=await fetch(url+'/api/comment?'+new URLSearchParams({path:'/playbook/'+doc.contentId,page:'1',pageSize:'1'}),{signal:readerSignal(10000)});
     if(!check.ok)throw Error('Service unavailable');const result=await check.json();if(result.errno)throw Error('Service error');
     if(token!==generation)return;
     if(!document.getElementById('waline-style')){const css=node('link');css.id='waline-style';css.rel='stylesheet';css.href='https://cdn.jsdelivr.net/npm/@waline/client@3.15.2/dist/waline.css';document.head.append(css)}
@@ -122,5 +122,5 @@ window.Reader = (() => {
  window.addEventListener('scroll',()=>{clearTimeout(scrollTimer);scrollTimer=setTimeout(capture,200)},{passive:true});
  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){storageOK=true;readProgress();resume()}});
  function restoreProgress(p){if(!storageOK){message('进度数据不可读，原数据未覆盖。');return false}try{if(localStorage.getItem(key)!==progressRaw){readProgress();resume();message('进度已发生变化，请检查后重试。');return false}const raw=p?JSON.stringify(p):null;if(raw)localStorage.setItem(key,raw);else localStorage.removeItem(key);progressRaw=raw;progress=p;resume();message('阅读位置已恢复。');return true}catch{message('阅读位置恢复失败，原数据未更改。');return false}}
- return {restoreProgress,stableRoute,event,beforeRender,mount,updates,privacy,trackView,async init(ds){documents=ds;readProgress();resume();try{const r=await fetch('services.json',{signal:AbortSignal.timeout(3000)});if(r.ok){const next=await r.json();if(next.analytics&&next.comments&&next.newsletter)config=next}}catch{}initAnalytics()}};
+ return {restoreProgress,stableRoute,event,beforeRender,mount,updates,privacy,trackView,async init(ds){documents=ds;readProgress();resume();try{const r=await fetch('services.json',{signal:readerSignal(3000)});if(r.ok){const next=await r.json();if(next.analytics&&next.comments&&next.newsletter)config=next}}catch{}initAnalytics()}};
 })();
