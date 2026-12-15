@@ -42,10 +42,12 @@
         "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
         "https://www.cdc.gov/shingles/hcp/vaccine-considerations/index.html",
         "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
-        "https://www.cdc.gov/vaccines/hcp/imz-best-practices/special-situations.html"
+        "https://www.cdc.gov/vaccines/hcp/imz-best-practices/special-situations.html",
+        "https://www.cdc.gov/cdc-info/forms/contact-us.html",
+        "https://www.cdc.gov/iis/contacts-locate-records/"
       ],
       "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
+      "latest_review_record": "maintenance/reviews/2026-12-15-access19.md",
       "review_status": "partial"
     },
     {

@@ -1,0 +1,306 @@
+[
+  {
+    "url": "https://cpaverify.org/",
+    "baseline_sources": [
+      "book/27-律师CPA医生保险经纪怎么找.md",
+      "book/33-反面清单-有钱也不要乱做的事.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://nasba.org/stateboards/",
+    "action": "向发证州核对姓名、执照号和处分记录；第33章加直达步骤。",
+    "query": "查不到会计师执照",
+    "path": "book/27-律师CPA医生保险经纪怎么找.md",
+    "section": "税务资格分别核验"
+  },
+  {
+    "url": "https://eapps.naic.org/life-policy-locator/",
+    "baseline_sources": [
+      "book/07-保险与灾难风险.md",
+      "book/35-死亡后的实际操作与Estate-Administration.md",
+      "checklists/death-administration.md"
+    ],
+    "http": "blocked",
+    "status": 405,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://content.naic.org/consumer/insurance-department-help",
+    "action": "区分团险与个人保单，按旧扣款查公司，分开记查找号和理赔号。",
+    "query": "家人去世不知道保单在哪",
+    "path": "book/35-死亡后的实际操作与Estate-Administration.md",
+    "section": "10-个人购买的寿险另行追踪"
+  },
+  {
+    "url": "https://egov.uscis.gov/casestatus/landing.do",
+    "baseline_sources": [
+      "book/30-Household-Emergency-Runbook.md",
+      "book/34-重大打击后的Temporary-Operating-Mode.md",
+      "book/37-移民身份与文件维护.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.usa.gov/immigration-case-status",
+    "action": "境内外分流，确认案件最近动作、通知日期及下一步责任方。",
+    "query": "人在国内怎么查移民案件",
+    "path": "book/37-移民身份与文件维护.md",
+    "section": "21-收到补件或面试通知立即安排处理"
+  },
+  {
+    "url": "https://egov.uscis.gov/e-request",
+    "baseline_sources": [
+      "book/37-移民身份与文件维护.md",
+      "checklists/immigration-notice-rfe.md",
+      "references/editorial-status.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.uscis.gov/contactcenter",
+    "action": "提交报错先确认是否已有请求编号，再问补交方式。",
+    "query": "移民局在线请求报错",
+    "path": "book/37-移民身份与文件维护.md",
+    "section": "21-收到补件或面试通知立即安排处理"
+  },
+  {
+    "url": "https://egov.uscis.gov/e-request/ndc",
+    "baseline_sources": [
+      "checklists/lost-wallet-documents.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.uscis.gov/contactcenter",
+    "action": "卡片未到问制卡、寄出日、追踪与退件，改址不等于重寄。",
+    "query": "工卡寄到旧地址",
+    "path": "checklists/lost-wallet-documents.md",
+    "section": "工卡遗失与尚未收到的卡片"
+  },
+  {
+    "url": "https://egov.uscis.gov/processing-times/",
+    "baseline_sources": [
+      "book/37-移民身份与文件维护.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.usa.gov/immigration-case-status",
+    "action": "询问申请类别、受理机构、收件日和查询开放日。",
+    "query": "移民申请处理时间打不开",
+    "path": "book/37-移民身份与文件维护.md",
+    "section": "21-收到补件或面试通知立即安排处理"
+  },
+  {
+    "url": "https://egov.uscis.gov/processing-times/processing-times-faqs",
+    "baseline_sources": [
+      "book/37-移民身份与文件维护.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.uscis.gov/contactcenter",
+    "action": "请联系中心确认何时可申请查询；不自行推算审结日。",
+    "query": "移民案件多久能催",
+    "path": "book/37-移民身份与文件维护.md",
+    "section": "21-收到补件或面试通知立即安排处理"
+  },
+  {
+    "url": "https://i94.cbp.dhs.gov/",
+    "baseline_sources": [
+      "book/37-移民身份与文件维护.md",
+      "checklists/parents-us-visit.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.usa.gov/agencies/u-s-customs-and-border-protection",
+    "action": "从 CBP 官方联系方式询问受理口岸；区分后续 USCIS 批准文件。",
+    "query": "父母入境记录网页打不开",
+    "path": "book/37-移民身份与文件维护.md",
+    "section": "3-入境后核对i-94及相关批准"
+  },
+  {
+    "url": "https://sites.ed.gov/idea/",
+    "baseline_sources": [
+      "book/21-孩子教育Childcare与家庭规划.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.parentcenterhub.org/find-your-center/",
+    "action": "通过学区和家长中心索取书面程序，先确认翻译范围。",
+    "query": "孩子从国内转学需要特殊教育",
+    "path": "book/21-孩子教育Childcare与家庭规划.md",
+    "section": "孩子入学后出现问题要从事实书面请求复盘进入"
+  },
+  {
+    "url": "https://www.12315.cn/",
+    "baseline_sources": [
+      "book/12-中国政府与办事入口.md",
+      "book/18-中美双栖生活基础设施.md",
+      "book/31-美国人默认知道的100件小事.md",
+      "checklists/emergency-sheet.md",
+      "checklists/first-30-days.md"
+    ],
+    "http": "transient",
+    "status": null,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_e4d03a20c0fd49769e408c7bf3791ff5.html",
+    "action": "市场监管总局令第121号第十一条，委托书原件、受托人身份证明及授权范围。",
+    "query": "人在美国怎么委托家人投诉商家",
+    "path": "book/12-中国政府与办事入口.md",
+    "section": "3-消费投诉与违法举报要分清"
+  },
+  {
+    "url": "https://www.americanbar.org/groups/legal_services/flh-home/",
+    "baseline_sources": [
+      "book/10-Estate-Planning与失能.md",
+      "book/27-律师CPA医生保险经纪怎么找.md",
+      "book/28-婚姻Prenup与夫妻财务.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "outage_notice",
+    "disposition": "replace",
+    "reference": "https://www.usa.gov/legal-aid",
+    "action": "五处改用 USA.gov 的 LSC、LawHelp 等入口，提示收入和地区限制。",
+    "query": "在国内怎么找美国法律援助",
+    "path": "book/27-律师CPA医生保险经纪怎么找.md",
+    "section": "律师转介目录是起点"
+  },
+  {
+    "url": "https://www.americorps.gov/serve/volunteer",
+    "baseline_sources": [
+      "book/24-美国社交礼仪与潜规则.md",
+      "book/25-如何建立美国本地社会基础设施.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.usa.gov/agencies/americorps",
+    "action": "已有申请按编号找 AmeriCorps，另找岗位才使用公园目录。",
+    "query": "志愿项目没收到申请",
+    "path": "book/25-如何建立美国本地社会基础设施.md",
+    "section": "志愿服务先考虑服务对象"
+  },
+  {
+    "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-disability-discrimination",
+    "baseline_sources": [
+      "checklists/school-support.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-D/section-104.35",
+    "action": "用书面请求索取学区评估流程、联系人和收件日期。法规是依据，学校实际受理。",
+    "query": "学校发的504链接打不开",
+    "path": "checklists/school-support.md",
+    "section": "第504节section-504不等于轻量版个别化教育计划iep"
+  },
+  {
+    "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html",
+    "baseline_sources": [
+      "book/04-美国医疗系统怎么用.md",
+      "book/06-医疗记录药物与跨境Continuity.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html",
+    "action": "向病案部门区分复制费与诊疗欠费，拒绝时索取书面理由。",
+    "query": "医院说欠费不给病历",
+    "path": "book/06-医疗记录药物与跨境Continuity.md",
+    "section": "3-不要只依赖医院患者平台"
+  },
+  {
+    "url": "https://www.ignet.gov/content/report-government-fraud",
+    "baseline_sources": [
+      "book/11-美国政府到底找谁.md"
+    ],
+    "http": "blocked",
+    "status": 406,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://www.gao.gov/about/what-gao-does/fraud",
+    "action": "联邦资金线索与个人福利进度分两件处理，区分编号及原期限。",
+    "query": "举报联邦项目骗款",
+    "path": "book/11-美国政府到底找谁.md",
+    "section": "14-问题未解决时区分三种求助方式"
+  },
+  {
+    "url": "https://www.nia.nih.gov/health/caregiving/does-older-adult-your-life-need-help",
+    "baseline_sources": [
+      "book/20-父母养老与远程照护.md"
+    ],
+    "http": "blocked",
+    "status": 405,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://acl.gov/help",
+    "action": "从具体生活变化开始核对，确认当天联系人和回访时间。",
+    "query": "美国父母最近常漏餐",
+    "path": "book/20-父母养老与远程照护.md",
+    "section": "2-海外子女不应成为唯一联系点"
+  },
+  {
+    "url": "https://www.nia.nih.gov/health/caregiving/frequently-asked-questions-about-caregiving",
+    "baseline_sources": [
+      "book/20-父母养老与远程照护.md"
+    ],
+    "http": "blocked",
+    "status": 405,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://acl.gov/help",
+    "action": "原照护人缺席先确认替班与到场时间，未落实启动备用人选。",
+    "query": "下周照护人不能来",
+    "path": "book/20-父母养老与远程照护.md",
+    "section": "2-海外子女不应成为唯一联系点"
+  },
+  {
+    "url": "https://www.nia.nih.gov/health/caregiving/services-older-adults-living-home",
+    "baseline_sources": [
+      "book/20-父母养老与远程照护.md"
+    ],
+    "http": "blocked",
+    "status": 405,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://acl.gov/help",
+    "action": "按邮编询问服务资格、收费与候补，核实首次服务已经完成。",
+    "query": "给美国父母找送餐服务",
+    "path": "book/20-父母养老与远程照护.md",
+    "section": "2-海外子女不应成为唯一联系点"
+  },
+  {
+    "url": "https://www.usembassy.gov/",
+    "baseline_sources": [
+      "book/29-旅行长期停留与全球Mobility.md",
+      "book/30-Household-Emergency-Runbook.md",
+      "book/31-美国人默认知道的100件小事.md",
+      "checklists/international-travel.md"
+    ],
+    "http": "blocked",
+    "status": 403,
+    "connector": "unavailable",
+    "disposition": "retain_with_fallback",
+    "reference": "https://travel.state.gov/en/international-travel/help-abroad.html",
+    "action": "美国公民境外遇紧急情况又无法联络当地使领馆时，按拨出地分流至国务院。",
+    "query": "在中国联系不上美国使馆",
+    "path": "book/29-旅行长期停留与全球Mobility.md",
+    "section": "20-护照遗失按签发国流程补办"
+  }
+]

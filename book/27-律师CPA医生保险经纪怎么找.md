@@ -34,11 +34,13 @@
 
 准备事件摘要与材料目录，先询问初次咨询是否收费、能否接案及利益冲突核查所需信息。FTC 聘请律师指引建议询问经验、实际经办人员、费用与时间，并取得书面约定。
 
-**继续看：** [FTC：聘请律师](https://consumer.ftc.gov/articles/hiring-lawyer) · [ABA：寻找法律帮助](https://www.americanbar.org/groups/legal_services/flh-home/)。
+**继续看：** [FTC：聘请律师](https://consumer.ftc.gov/articles/hiring-lawyer) · [USA.gov：按地区找法律援助和低收费服务](https://www.usa.gov/legal-aid)。
 
 请律师说明会办理哪些事项、提供哪些文件，以及哪些结果取决于法院、对方或其他机构。不要依赖“保证胜诉”的承诺作出决定。
 
 ### 律师转介目录是起点
+
+**人在中国，想为美国的事约第一次咨询。** 从上方 USA.gov 选择 LSC 或 LawHelp，按案件发生地或受理法院所在州找服务。先问是否接此类事项、是否限制收入或居住地、能否远程核验身份。若不符合援助条件，请对方提供当地律师转介服务的名称。约到人后再核对执业州和委托范围，单独记录法院原期限。
 
 从 ABA 州与地方律师转介目录找到所在地区入口，再向该州负责律师执业管理的机构核对姓名、执业状态及可公开的纪律记录。律师协会会员身份、搜索广告和执照有效都不能单独证明该律师擅长你的问题。
 
@@ -77,6 +79,8 @@ IRS 上述入口链接的名录收录持特定资质或完成指定项目的报�
 **继续看：** [IRS：报税人员识别号码要求](https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers) · [IRS：报税人员名录常见问题](https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications)。
 
 **CPAverify 打不开或查不到时：** 先向候选人索取执照姓名、发证州和执照号码，再从上面的 NASBA 州委员会目录进入对应的 **委员会网站（Board Website）**，查执照状态及公开处分记录。查询结果要与经办人本人核对；没有结果时，使用该州委员会公布的联系方式询问，并保存查询日期或书面答复，不能直接断言无证。NASBA 的[数据库说明](https://nasba.org/blog/2026/03/12/all-about-cpaverify/)说明数据由参与的州监管委员会提供；有执照仍不等于熟悉你的跨境税务事项。
+
+若州委员会也没有精确匹配，核对英文姓名中的中间名、曾用姓及执照类型。可以向发证州问 “Could you confirm the current status of license number ____ and where public disciplinary orders are posted?” 在答复前先不把整套税表寄给尚未核实身份的联系人。
 
 ### 确认谁编制、谁复核、谁答疑
 
@@ -172,7 +176,7 @@ IRS 上述入口链接的名录收录持特定资质或完成指定项目的报�
 
 约定常规回复时间和紧急联系方式。期限临近而联系不上经办人时，可向该机构负责人反映，请其协调处理，并同时寻找其他专业人士咨询。已发邮件不代表期限暂停。更换服务前确认资料、费用和未完成事项如何交接；法律程序中的退出或替换要求需另查。
 
-更换律师须遵守适用的法院或律师协会规则；税务、医疗和保险服务按相关机构流程交接。需要另找人员时，可从 [ABA：寻找法律帮助](https://www.americanbar.org/groups/legal_services/flh-home/) / [IRS：选择税务专业人士](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) / [FSMB：联系州医学委员会](https://www.fsmb.org/contact-a-state-medical-board/) / [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)重新寻找。
+更换律师须遵守适用的法院或律师协会规则；税务、医疗和保险服务按相关机构流程交接。需要另找人员时，可从 [USA.gov：按地区找法律援助和低收费服务](https://www.usa.gov/legal-aid) / [IRS：选择税务专业人士](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) / [FSMB：联系州医学委员会](https://www.fsmb.org/contact-a-state-medical-board/) / [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)重新寻找。
 
 ### 私人专业联系人表
 

@@ -21,6 +21,8 @@
 
 **官方入口：** [移民案件在线查询请求入口](https://egov.uscis.gov/e-request) · [移民局联系中心](https://www.uscis.gov/contactcenter) · [通知或证件未收到时如何查询](https://www.uscis.gov/forms/filing-guidance/how-to-track-delivery-of-your-notice-or-secure-identity-document-or-card)。通知信与安全身份证件的投递查询方式可能不同。
 
+[在线请求报错时的电话问法与记录表](../book/37-移民身份与文件维护.md#21-收到补件或面试通知立即安排处理)。若原通知已有答复期限，继续按通知准备答复，不等待查询工单结案。
+
 ## 补件通知（RFE / Request for Evidence）
 
 不要只看“缺什么文件”的标题。逐段标出：
