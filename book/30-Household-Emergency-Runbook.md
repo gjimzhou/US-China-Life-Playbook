@@ -118,6 +118,8 @@
 
 **核验入口：** [IRS：理解国税局通知与信件](https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter) · [移民案件状态查询](https://egov.uscis.gov/casestatus/landing.do) · [国家政务服务平台](https://gjzwfw.www.gov.cn/)。
 
+[USCIS 网页受限时，按查状态、超时或未收到文件分别处理](37-移民身份与文件维护.md#21-收到补件或面试通知立即安排处理)。
+
 ## 13. 境外遗失护照
 
 确保人身和其他证件安全，通过签发国使领馆正式渠道询问补办或紧急证件。按当地要求办理相关报告，另核对签证、出境和航空公司要求，及时调整住宿与行程。
@@ -127,6 +129,8 @@
 总目录打不开时，使用[目的地页面与领区联系方式后备路径](29-旅行长期停留与全球Mobility.md#20-护照遗失按签发国流程补办)。
 
 **美国护照遗失：** [U.S. State Department：护照丢失或被盗](https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html) · [美国使领馆目录](https://www.usembassy.gov/)。其他国籍使用相应签发国使领馆。
+
+[使领馆目录打不开时，查目的地联系方式和国务院紧急电话](29-旅行长期停留与全球Mobility.md#20-护照遗失按签发国流程补办)。
 
 ## 14. 中国手机号或银行访问失败
 

@@ -114,6 +114,27 @@ function directory(){
  }
 }
 const eventQueries=[
+ {"phrases": ["疫苗表日期不一致"], "path": "book/02-预防医学.md", "section": "3-疫苗计划需要连同注释一起看", "label": "疫苗表日期不一致"},
+ {"phrases": ["查不到会计师执照"], "path": "book/27-律师CPA医生保险经纪怎么找.md", "section": "税务资格分别核验", "label": "查不到会计师执照"},
+ {"phrases": ["家人去世不知道保单在哪"], "path": "book/35-死亡后的实际操作与Estate-Administration.md", "section": "10-个人购买的寿险另行追踪", "label": "家人去世不知道保单在哪"},
+ {"phrases": ["人在国内怎么查移民案件"], "path": "book/37-移民身份与文件维护.md", "section": "21-收到补件或面试通知立即安排处理", "label": "人在国内怎么查移民案件"},
+ {"phrases": ["移民局在线请求报错"], "path": "book/37-移民身份与文件维护.md", "section": "21-收到补件或面试通知立即安排处理", "label": "移民局在线请求报错"},
+ {"phrases": ["工卡寄到旧地址"], "path": "checklists/lost-wallet-documents.md", "section": "工卡遗失与尚未收到的卡片", "label": "工卡寄到旧地址"},
+ {"phrases": ["移民申请处理时间打不开"], "path": "book/37-移民身份与文件维护.md", "section": "21-收到补件或面试通知立即安排处理", "label": "移民申请处理时间打不开"},
+ {"phrases": ["移民案件多久能催"], "path": "book/37-移民身份与文件维护.md", "section": "21-收到补件或面试通知立即安排处理", "label": "移民案件多久能催"},
+ {"phrases": ["父母入境记录网页打不开"], "path": "book/37-移民身份与文件维护.md", "section": "3-入境后核对i-94及相关批准", "label": "父母入境记录网页打不开"},
+ {"phrases": ["孩子从国内转学需要特殊教育"], "path": "book/21-孩子教育Childcare与家庭规划.md", "section": "孩子入学后出现问题要从事实书面请求复盘进入", "label": "孩子从国内转学需要特殊教育"},
+ {"phrases": ["人在美国怎么委托家人投诉商家"], "path": "book/12-中国政府与办事入口.md", "section": "3-消费投诉与违法举报要分清", "label": "人在美国怎么委托家人投诉商家"},
+ {"phrases": ["在国内怎么找美国法律援助"], "path": "book/27-律师CPA医生保险经纪怎么找.md", "section": "律师转介目录是起点", "label": "在国内怎么找美国法律援助"},
+ {"phrases": ["志愿项目没收到申请"], "path": "book/25-如何建立美国本地社会基础设施.md", "section": "志愿服务先考虑服务对象", "label": "志愿项目没收到申请"},
+ {"phrases": ["学校发的504链接打不开"], "path": "checklists/school-support.md", "section": "第504节section-504不等于轻量版个别化教育计划iep", "label": "学校发的504链接打不开"},
+ {"phrases": ["医院说欠费不给病历"], "path": "book/06-医疗记录药物与跨境Continuity.md", "section": "3-不要只依赖医院患者平台", "label": "医院说欠费不给病历"},
+ {"phrases": ["举报联邦项目骗款"], "path": "book/11-美国政府到底找谁.md", "section": "14-问题未解决时区分三种求助方式", "label": "举报联邦项目骗款"},
+ {"phrases": ["美国父母最近常漏餐"], "path": "book/20-父母养老与远程照护.md", "section": "2-海外子女不应成为唯一联系点", "label": "美国父母最近常漏餐"},
+ {"phrases": ["下周照护人不能来"], "path": "book/20-父母养老与远程照护.md", "section": "2-海外子女不应成为唯一联系点", "label": "下周照护人不能来"},
+ {"phrases": ["给美国父母找送餐服务"], "path": "book/20-父母养老与远程照护.md", "section": "2-海外子女不应成为唯一联系点", "label": "给美国父母找送餐服务"},
+ {"phrases": ["在中国联系不上美国使馆"], "path": "book/29-旅行长期停留与全球Mobility.md", "section": "20-护照遗失按签发国流程补办", "label": "在中国联系不上美国使馆"},
+
  {"phrases": ["年底怎么查税款有没有交重"], "path": "checklists/annual-review.md", "section": "缴款与申报对账表", "label": "缴款与申报对账表"},
  {"phrases": ["回国时美国住处被撬了"], "path": "checklists/crime-victim.md", "section": "入室盗窃或住宅被闯入", "label": "入室盗窃或住宅被闯入"},
  {"phrases": ["主邮箱被人登录了"], "path": "checklists/cyber-incident.md", "section": "主要邮箱被入侵", "label": "主要邮箱被入侵"},

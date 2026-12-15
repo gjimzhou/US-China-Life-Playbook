@@ -17,7 +17,7 @@
 
 表格仅解释分工，不能替代各州定义，也不表示每个人都必须建立信托。
 
-**入门：** [NIH MedlinePlus：重要事务整理清单](https://magazine.medlineplus.gov/multimedia/getting-your-affairs-in-order-checklist) · [ABA：寻找法律帮助](https://www.americanbar.org/groups/legal_services/flh-home/)。州法决定遗嘱、POA、见证、公证和遗产认证程序的具体要求。
+**入门：** [NIH MedlinePlus：重要事务整理清单](https://magazine.medlineplus.gov/multimedia/getting-your-affairs-in-order-checklist) · [USA.gov：按地区找法律援助和低收费服务](https://www.usa.gov/legal-aid)。州法决定遗嘱、POA、见证、公证和遗产认证程序的具体要求。
 
 ## 2. 医疗代理先选人，再讨论文件
 
@@ -68,7 +68,7 @@
 
 不要假设更新遗嘱自动更新每个金融机构记录。死亡后代理、执行人和受托人的权限也需要分别确认，见[第 35 章](35-死亡后的实际操作与Estate-Administration.md)。
 
-**实务入口：** 退休计划受益人先查雇主 / 计划管理人；保险受益人查保险公司；银行 / 券商的 POD、TOD、共同持有规则查对应机构正式文件。无法确认州法效果时，从 [ABA：寻找法律帮助](https://www.americanbar.org/groups/legal_services/flh-home/)找本州遗产规划律师。
+**实务入口：** 退休计划受益人先查雇主 / 计划管理人；保险受益人查保险公司；银行 / 券商的 POD、TOD、共同持有规则查对应机构正式文件。无法确认州法效果时，从 [USA.gov：按地区找法律援助和低收费服务](https://www.usa.gov/legal-aid)找本州遗产规划律师。
 
 ## 7. 受益人记录直接向机构核实
 

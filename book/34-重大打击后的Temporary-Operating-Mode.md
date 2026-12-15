@@ -119,6 +119,8 @@
 
 **核验入口：** [IRS：理解国税局通知与信件](https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter) · [移民案件状态查询](https://egov.uscis.gov/casestatus/landing.do) · [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments) · [ABA：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)。
 
+[USCIS 网页受限时，按查状态、超时或未收到文件分别处理](37-移民身份与文件维护.md#21-收到补件或面试通知立即安排处理)。
+
 ## 按实际情况安排复盘
 
 急迫事项有人接手后，再找一个合适的时间看看：还有什么没办，哪些答复需要追问，暂缓的决定是否到了该处理的时候，照护的人是否需要换班。时间可以再调整，不要求在一至四周内恢复正常；事情还在持续，就继续保留简化后的安排。

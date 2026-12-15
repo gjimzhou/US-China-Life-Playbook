@@ -41,6 +41,8 @@
 
 **网站打不开时，先把请求写清楚：** 说明观察到的学习或活动困难、出现日期、教师反馈、已尝试的支持，以及希望学校评估什么；向学区询问负责评估和第504条程序的联系人、如何提交材料及何时回复。不要为补齐某个医学标签就无限期搁置书面沟通，也不要把已提出请求当作当然取得计划。
 
+可直接写 “I couldn’t open the district link. Please send the evaluation request procedure and the contact for Section 504. Could you confirm when you received my request?” 若还涉及 IDEA，请另问特殊教育团队的评估渠道。回信只确认收到时，再问由谁审阅、何时告知下一步。
+
 [教育部2016年家长与教师指南（GovInfo归档PDF）](https://www.govinfo.gov/content/pkg/GOVPUB-ED-PURL-gpo246199/pdf/GOVPUB-ED-PURL-gpo246199.pdf#page=18)纸面第13页脚注50、18—19页可作历史解释参考；它不是现行FAQ的替代全文。当前评估程序查上面的第104.35条；[第104.36条程序保障](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-D/section-104.36)涉及通知、查阅相关记录、公正听证与复核。要求学区提供本地程序说明，另向[本州家长资源中心](../book/21-孩子教育Childcare与家庭规划.md#19-比较学校看适配与支持)求助；不要把IDEA的60天直接套到504程序。
 
 ## 对学校评估不同意时

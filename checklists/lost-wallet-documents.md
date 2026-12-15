@@ -96,6 +96,8 @@ I-90补卡不适用于所有“需要新卡”的情形；例如有条件居民�
 
 未收到移民文件的请求页打不开时，使用[移民联系中心后备步骤](../book/37-移民身份与文件维护.md#21-收到补件或面试通知立即安排处理)，不要把技术工单当作补发已经批准。
 
+联络时可问 “Was my card produced and mailed? If so, can you confirm the mailing date and tracking information?” 保存寄送记录和服务请求编号。若寄往旧址，另问如何更正地址及处理退件，不要把已改地址当作已经重寄。
+
 **官方入口：** [移民局：工作许可卡及补卡说明](https://www.uscis.gov/green-card/green-card-processes-and-procedures/employment-authorization-document) · [USCIS：工作许可申请（Form I-765）](https://www.uscis.gov/i-765) · [卡片未收到的查询入口](https://egov.uscis.gov/e-request/ndc)。本轮取得官方搜索摘要；未把当前费用、版本、全部补卡或雇佣核验条件视为已核实。
 
 最后编辑与来源核验：2026-09-23。国务院报失失效规则已重新核对；移民局页面本轮取得官方索引／摘要，未把承运文件的所有资格条件视为已核验。美国护照和境外补办路径依据国务院当前页面；绿卡补办依据美国公民及移民服务局（USCIS） I-90 / I-131A 当前路径。州车辆管理部门（DMV）和外国护照规则按实际签发机关办理。

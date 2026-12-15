@@ -54,7 +54,7 @@
 
 双方各自的律师应解释条款对自己客户的影响，并识别潜在利益冲突。即使某地允许不同安排，也先问清谁代表谁、谁不代表谁。独立咨询有助于理解，但不保证任何协议都能执行。
 
-**找律师：** [ABA：寻找法律帮助](https://www.americanbar.org/groups/legal_services/flh-home/) · [ABA：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)。真正的签署形式、披露义务和可执行性必须按适用州法判断。
+**找律师：** [USA.gov：按地区找法律援助和低收费服务](https://www.usa.gov/legal-aid) · [ABA：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)。真正的签署形式、披露义务和可执行性必须按适用州法判断。
 
 ## 7. 未来收入与家庭贡献都要讨论
 
