@@ -70,7 +70,9 @@
 
 发票、鉴定证书、来源记录（Provenance）、原配附件和进出口文件有助于解释物品历史。记录缺失情况，不为提高售价编造完整来源。
 
-**本项目实务建议：** 记录来源与流转历史，是为了在理赔、真伪核验、转售与继承时能说明来源；涉及艺术品或疑似赃物可参考 [FBI：艺术品犯罪调查组](https://www.fbi.gov/investigate/violent-crime/art-theft) 与 [美国被盗艺术品数据库](https://artcrimes.fbi.gov/)。
+**在美国发现艺术品被盗。** 按[美国联邦调查局（FBI）的艺术品失窃指引](https://www.fbi.gov/investigate/transnational-organized-crime/art-crime)，立即联系当地警方，保护现场，别让人挪动物件。记录最后一次见到作品的时间和此后现场发生的事，把作品照片、特征描述和相关文件交给警方。
+
+在[美国被盗艺术品数据库（National Stolen Art File）](https://artcrimes.fbi.gov/)可以查找执法机构报送的失窃记录。查询无结果时，仍要核对来源和流转凭证。
 
 ---
 
