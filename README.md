@@ -11,6 +11,7 @@
 
 | 你想做什么 | 从这里开始 |
 | --- | --- |
+| 需要第一步和交接话术 | [六条跨境办事路线](checklists/action-plans.md) · [v2.0 使用与升级说明](docs/releases/v2.0.md) |
 | 处理两地的急事 | [父母在中国住院](checklists/parents-emergency.md#今天住院时如何分工) · [账户受限](checklists/bank-account-restriction.md) · [旅行中断](checklists/travel-disruption.md) |
 | 准备长期往返 | [两地生活](checklists/two-country-living.md) · [父母赴美探亲](checklists/parents-us-visit.md) · [换手机或号码](checklists/device-number-transition.md) |
 | 报告错误或修订正文 | [反馈入口](https://github.com/gjimzhou/US-China-Life-Playbook/issues/new/choose) · [贡献指南](CONTRIBUTING.md) · [来源规范](references/source-policy.md) |
@@ -102,7 +103,7 @@
 
 ## 项目状态
 
-当前目录有 40 章正文、61 页清单与事件导航。网站和个人下载随主分支更新，引用固定快照请选[正式版本](https://github.com/gjimzhou/US-China-Life-Playbook/releases/latest)。[复核记录入口](maintenance/reviews/README.md)解释最近尝试、完整核验和未决问题的区别。
+当前目录有 40 章正文、62 页清单与事件导航。网站和个人下载随主分支更新，引用固定快照请选[正式版本](https://github.com/gjimzhou/US-China-Life-Playbook/releases/latest)。[复核记录入口](maintenance/reviews/README.md)解释最近尝试、完整核验和未决问题的区别。
 
 [变更日志](CHANGELOG.md) · [读者更新](https://gjimzhou.github.io/US-China-Life-Playbook/#view=updates) · [维护队列](https://github.com/gjimzhou/US-China-Life-Playbook/issues/7) · [构建与部署](https://github.com/gjimzhou/US-China-Life-Playbook/actions/workflows/pages.yml)
 

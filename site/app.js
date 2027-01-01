@@ -107,7 +107,7 @@ function directory(){
   const group=el('details');group.open=true;group.append(el('summary',kind));
   if(kind==='正文')for(const [name,start,end] of topics){const topic=el('details');topic.className='topic';topic.append(el('summary',name));appendLinks(topic,docs.filter(d=>d.kind===kind&&Number(d.path.slice(5,7))>=start&&Number(d.path.slice(5,7))<=end));group.append(topic)}
   else if(kind==='清单'){
-   const categories=[['日常准备与资料',['accounts-credit-start','subscriptions-large-purchases','device-number-transition','community-participation','independent-living','practical-life-map','service-booking','first-30-days','annual-review','emergency-sheet','life-events-index']],['医疗与照护',['fertility-adoption-planning','compound-life-disruption','routine-medical-appointment','pregnancy-family-preparation','medical-access-blocked','mental-health-care','pregnancy-birth-loss','hospital-discharge-major-diagnosis','medication-access-problem','parents-emergency','care-needs-change']],['住房、工作与身份',['first-car-purchase','workplace-collaboration','starting-new-job','move-checklist','home-purchase','rental-lifecycle','job-loss','workplace-rights','workplace-injury-leave','identity-change','immigration-notice-rfe','jury-court-summons']],['家庭与宠物',['pet-adoption-boarding','cohabitation-blended-family','school-activity-enrollment','engagement-wedding','celebrations-social-support','marriage-checklist','separation-family-safety','adult-child-transition','school-support','death-administration','pet-loss','lost-pet']],['旅行、跨境与突发事件',['international-travel','parents-us-visit','two-country-living','travel-disruption','long-term-relocation','cross-border-problem','cyber-incident','lost-wallet-documents','vehicle-roadside-ticket-tow','crime-victim','disaster-utility-outage','retirement-transition']]];
+   const categories=[['日常准备与资料',['action-plans','accounts-credit-start','subscriptions-large-purchases','device-number-transition','community-participation','independent-living','practical-life-map','service-booking','first-30-days','annual-review','emergency-sheet','life-events-index']],['医疗与照护',['fertility-adoption-planning','compound-life-disruption','routine-medical-appointment','pregnancy-family-preparation','medical-access-blocked','bill-payment-difficulty','mental-health-care','pregnancy-birth-loss','hospital-discharge-major-diagnosis','medication-access-problem','parents-emergency','care-needs-change']],['住房、工作与身份',['first-car-purchase','workplace-collaboration','starting-new-job','move-checklist','home-purchase','rental-lifecycle','job-loss','workplace-rights','workplace-injury-leave','identity-change','immigration-notice-rfe','jury-court-summons']],['家庭与宠物',['pet-adoption-boarding','cohabitation-blended-family','school-activity-enrollment','engagement-wedding','celebrations-social-support','marriage-checklist','separation-family-safety','adult-child-transition','school-support','death-administration','pet-loss','lost-pet']],['旅行、跨境与突发事件',['bank-account-restriction','international-travel','parents-us-visit','two-country-living','travel-disruption','long-term-relocation','cross-border-problem','cyber-incident','lost-wallet-documents','vehicle-roadside-ticket-tow','crime-victim','disaster-utility-outage','retirement-transition']]];
    const assigned=new Set();for(const [name,slugs] of categories){const items=docs.filter(d=>d.kind===kind&&slugs.some(s=>d.path==='checklists/'+s+'.md'));items.forEach(d=>assigned.add(d.path));if(items.length){const topic=el('details');topic.className='topic';topic.append(el('summary',name));appendLinks(topic,items);group.append(topic)}}
    const remaining=docs.filter(d=>d.kind===kind&&!assigned.has(d.path));if(remaining.length){const topic=el('details');topic.append(el('summary','其他场景'));appendLinks(topic,remaining);group.append(topic)}
   }else appendLinks(group,docs.filter(d=>d.kind===kind));container.append(group);
@@ -290,6 +290,72 @@ function searchable(d,s){
  return searchIndex.get(s);
 }
 function searchTerms(query){const exact=aliases.find(g=>g.includes(query));return exact?[exact]:query.split(/\s+/).filter(Boolean).map(t=>aliases.find(g=>g.includes(t))||[t])}
+// Each row describes one intent. Terms in a group are alternatives. All groups must match.
+// No query text leaves this reader. Explicit editorial mappings still take precedence.
+const intents=[
+ ['separation-family-safety','如果存在暴力','设备监控、威胁与安全支持',/家暴|家庭暴力|伴侣暴力|被监控|被跟踪|强制控制|跟踪软件|监视我/],
+ ['separation-family-safety','如果存在暴力','亲密关系中的安全风险',/老公|老婆|伴侣|前任|对象|配偶|丈夫|妻子|家人/,/跟踪|打我|监控|监视|威胁|定位|动手/],
+ ['parents-emergency','今天住院','父母住院时的现场与远程分工',/父母|爸爸|妈妈|爸|妈|母亲|父亲|家人|老人|国内|中国/,/住院|进了?医院|送医|急诊|进了?icu|送到医院|在医院/],
+ ['hospital-discharge-major-diagnosis','出院前逐项','出院前要拿到什么',/出院|离院|discharge/],
+ ['care-needs-change','先区分','照护安排如何调整',/护工|陪护|照护者|看护|护理员/,/请假|换人|不来|缺|离职|辞职|找|请/],
+ ['parents-us-visit','随身资料','探亲抵达后核对入境与停留记录',/妈妈|爸爸|父母|长辈|老人|探亲|爸妈|父亲|母亲/,/探亲|停留|待多久|能待|能住|逗留|哪天走|哪天得走|何时走|几时走|来美国/],
+ ['37','3-入境后','查询获准停留时间与入境记录',/i94|入境记录|能待多久|最晚离境|合法停留/],
+ ['job-loss','医保衔接','离职或裁员后的保障衔接',/被裁|裁了|裁掉|辞退|失业|裁员|丢工作|没工作|离职|layoff|下岗|开除|cobra/],
+ ['04','5-理赔说明','先核对账单与保险理赔说明',/医院|保险|医疗|医保|eob|看病|急诊/,/账单|收费|付了|交钱|要钱|付钱|催款|缴费|bill|还要付|扣款/],
+ ['bill-payment-difficulty','医疗账单','医疗费用暂时无力支付',/医院|医疗|看病/,/没钱|没法付|不起|付不了|困难|没保险/],
+ ['medication-access-problem','先判断','续药受阻或药物将用完',/药|处方|refill/,/用完|吃完|没了|不够|续|断药|买不到|开不到|配不到|没货|快没|refill/],
+ ['two-country-living','医疗交接','两地用药与诊所交接',/药|处方|病历/,/回国|回美|跨境|美国|中国|国内/],
+ ['device-number-transition','今天先列','更换手机、号码前的账户清点',/换手机|换号|换机|转网|转号|旧号|换了手机|携号|手机换|迁移号码|换了号码|转运营商|手机号变/],
+ ['two-country-living','手机丢了','在境外恢复登录与付款',/验证码|收不到短信|短信收不到|手机丢|手机不见|短信验证|收不到码|登不上|无法登录/],
+ ['bank-account-restriction','先确认','银行账户或银行卡无法使用',/银行|账户|账号|信用卡|借记卡|卡片/,/冻结|受限|锁|用不了|拒付|封|不能用|刷不了|限制|被停|无法使用/],
+ ['lost-wallet-documents','','证件遗失、被盗与补办',/护照|钱包|证件|绿卡|驾照|passport/,/丢|遗失|找不到|补办|不见|被偷|被盗|lost/],
+ ['rental-lifecycle','押金和','退租、押金与最后一笔账单',/押金|securitydeposit|退租|搬走退钱/],
+ ['38','12-海外账户','跨境账户申报与资料准备',/fbar|fin(cen)?114|海外账户|境外账户|中国银行|国内银行|国外银行|国内存款|中国存款/,/fbar|fin(cen)?114|账户|申报|报税|报给|要报|用报|税局|irs/],
+ ['school-support','入学或','孩子初次入学与转学',/转学|入学|上学|学区|学校报名|读小学|读初中|读高中|enrollment/],
+ ['school-support','','校内学习支持与评估',/iep|504计划|特殊教育|学校评估|学习障碍/],
+ ['pet-loss','如果宠物刚刚','宠物离世后的安排',/宠物|狗狗|小狗|小猫|猫咪|爱犬|爱猫/,/死亡|过世|去世|离世|死了|走了/],
+ ['07','15-出险后','保险理赔与争议渠道',/保险|保单|理赔|车险/,/补件|补材料|补交材料|补资料/],
+ ['school-support','','学校要求补材料',/学校|校方|学区/,/补件|补材料|补交材料|补资料/],
+ ['subscriptions-large-purchases','先找到','核对扣费方与收费记录',/酒店|宾馆|旅馆/,/押金|扣钱|扣款/],
+ ['death-administration','','家人去世后的办理顺序',/死亡证明|身故|过世|去世|离世|走了怎么办|丧事|葬礼|丧葬|丧亲/],
+ ['35','18-区分','遗产管理与相关税务',/probate|遗产管理|遗产申报|遗产税|form706/],
+ ['39','3-按年度','雇人照护、发薪与工资税',/保姆|阿姨|月嫂|家政|家庭雇员|nanny|雇人带娃/],
+ ['travel-disruption','先选择','航班中断、改签与退款',/航班|航空|飞机|机票|航司|flight/,/停飞|取消|不飞|延误|退款|退钱|拿回|改签|延迟|退票|cancel/],
+ ['immigration-notice-rfe','补件通知','核对补件通知与送达',/rfe|补件|补材料|补交材料|补充材料|补资料|补交文件|补充证据|补文件/],
+ ['13','9-每个账户','按供款年度核对 401(k) 和 IRA',/401k|403b|退休供款|退休金上限|ira供款|供款限额/],
+ ['10','17-税务','按赠与年度查相应规则',/赠与税|赠与额度|免税赠与|赠与限额|gift(tax|exclusion)/],
+ ['12','3-消费投诉','网购投诉、受理地与备用渠道',/12315|网购投诉|投诉商家|投诉店铺/],
+ ['cross-border-problem','对方说','核对文件认证与接收条件',/apostille|海牙认证|附加证明书/],
+ ['03','0-先报告','紧急情况先说明地点与当前危险',/失去意识|不省人事|没有呼吸|昏迷|急救|叫救护车/]
+];
+function conceptResults(query,docs){
+ const q=query.replace(/[\s,，。、？?()（）.·_\-]/gu,'').replace(/[護來幾進轉臺灣國電機號銀賬戶證藥補辦領媽親學轉學險醫費錢凍結遺產歸飛繳養賃]/g,c=>({
+  護:'护',來:'来',幾:'几',進:'进',臺:'台',灣:'湾',國:'国',電:'电',機:'机',號:'号',銀:'银',賬:'账',戶:'户',證:'证',藥:'药',補:'补',辦:'办',領:'领',媽:'妈',親:'亲',學:'学',轉:'转',險:'险',醫:'医',費:'费',錢:'钱',凍:'冻',結:'结',遺:'遗',產:'产',歸:'归',飛:'飞',繳:'缴',養:'养',賃:'赁'
+ })[c]||c);
+ if(!q)return [];
+ const matched=[];
+ for(const [key,start,label,...groups] of intents){
+  if(!groups.every(rx=>rx.test(q)))continue;
+  if(key==='death-administration'&&/宠物|狗狗|小狗|小猫|猫咪|爱犬|爱猫/.test(q))continue;
+  if(key==='immigration-notice-rfe'&&!/移民|rfe|uscis|绿卡|入籍|签证/.test(q)&&!/^补件(信|通知)?$/.test(q))continue;
+  if(key==='rental-lifecycle'&&/酒店|宾馆|旅馆|租车|诈骗/.test(q))continue;
+  const d=docs.find(d=>key.length===2?d.path.startsWith('book/'+key+'-'):d.path==='checklists/'+key+'.md');
+  if(!d||matched.some(m=>m.path===d.path))continue;
+  const section=start?d.sections.find(s=>s.id.startsWith(start))?.id:undefined;
+  matched.push({path:d.path,section,label});
+  if(matched.length===3)break;
+ }
+ return matched;
+}
+function suggestions(query,docs){
+ const explicit=eventQueries.filter(e=>query&&e.phrases.some(p=>e.exact?query===normalizeSearch(p):query.includes(normalizeSearch(p)))).filter(e=>docs.some(d=>d.path===e.path&&(!e.section||d.sections.some(s=>s.id===e.section))));
+ const concepts=conceptResults(query,docs);
+ const urgent=concepts.filter(x=>x.path.includes('separation-family-safety')||x.path.startsWith('book/03-'));
+ if(explicit.length&&!urgent.length)return explicit;
+ const combined=[...urgent,...explicit,...concepts];
+ return combined.filter((x,i)=>combined.findIndex(y=>y.path===x.path&&y.section===x.section)===i).slice(0,4);
+}
+
 function syncSearch(){
  const params=new URLSearchParams({doc:current});
  for(const [id,key] of [['search','q'],['priority','priority'],['evidence','evidence']])if($(id).value.trim())params.set(key,$(id).value.trim());
@@ -300,14 +366,17 @@ function render(){
  const query=normalizeSearch($('search').value), priority=$('priority').value,evidence=$('evidence').value;
  const out=$('reading');out.replaceChildren();
  document.querySelectorAll('#directory a').forEach(a=>{const active=a.dataset.path===current;a.classList.toggle('active',active);if(active){let parent=a.parentElement;while(parent&&parent!==$('directory')){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}}});
- const view=new URLSearchParams(location.hash.slice(1)).get('view');const savedView=view==='bookmarks';
- if(['tools','paths'].includes(view)){document.querySelector('.intro').hidden=true;$('status').textContent=view==='tools'?'阅读工具':'场景阅读路线';document.title=$('status').textContent+' · 中美双栖人生指南';ReadingTools[view](out);return}
+ const view=new URLSearchParams(location.hash.slice(1)).get('view');
+ document.body.classList.toggle('utility-view',Boolean(view||query||priority||evidence));
+ if(['已在本浏览器标记完成。','已取消完成标记。'].includes($('reader-message').textContent))$('reader-message').hidden=true;
+ const savedView=view==='bookmarks';
+ if(['tools','paths','desk'].includes(view)){document.querySelector('.intro').hidden=true;$('status').textContent=view==='desk'?'我的待办':view==='tools'?'阅读工具':'场景阅读路线';document.title=$('status').textContent+' · 中美双栖人生指南';ReadingTools[view](out);return}
  if(['updates','privacy'].includes(view)){document.querySelector('.intro').hidden=true;$('status').textContent=view==='updates'?'订阅更新':'隐私与阅读数据';document.title=$('status').textContent+' · 中美双栖人生指南';Reader[view](out);return}
  document.querySelector('.intro').hidden=savedView||current!=='HOME.md'||Boolean(query||priority||evidence);
  if(savedView){Reader.trackView('bookmarks');renderBookmarks(out);return}
  if(query||priority||evidence){
   Reader.trackView('search');lastSearch=location.hash;const terms=searchTerms(query),results=[];
-  const suggested=eventQueries.filter(e=>query&&e.phrases.some(p=>e.exact?query===normalizeSearch(p):query.includes(normalizeSearch(p)))).filter(e=>docs.some(d=>d.path===e.path&&(!e.section||d.sections.some(s=>s.id===e.section))));
+  const suggested=suggestions(query,docs);
   if(suggested.length){const box=el('nav',undefined,'event-suggestions');box.setAttribute('aria-label','相关事件入口');box.append(el('p','先看相关处理入口（不受高级筛选限制）'));for(const e of suggested){const d=docs.find(d=>d.path===e.path);const a=el('a',e.label||d.title);a.href=route(e.path,e.section);box.append(a)}out.append(box)}
   let unfiltered=0;
   for(const d of docs)for(const s of d.sections){const hay=searchable(d,s);const matched=terms.every(group=>group.some(t=>hay.includes(t)));if(matched)unfiltered++;if(matched&&(!(priority||evidence)||s.tags.some(t=>(!priority||t.priorities.includes(priority))&&(!evidence||t.evidence.includes(evidence)))))results.push([d,s])}

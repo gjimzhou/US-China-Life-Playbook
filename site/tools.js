@@ -17,7 +17,7 @@ window.ReadingTools=(()=>{
   if(inputs.length!==s.taskIds.length){message('此小节清单暂不能保存，仍可阅读。');return}
   inputs.forEach((input,i)=>{const id=s.taskIds[i];input.disabled=!available;input.checked=state.tasks[id]===true;input.dataset.taskId=id;input.id='task-'+id;const label=n('label');label.htmlFor=input.id;const parent=input.parentNode;for(const sibling of [...parent.childNodes])if(sibling!==input&&!(sibling.nodeType===1&&['UL','OL'].includes(sibling.tagName)))label.append(sibling);input.after(label);input.setAttribute('aria-label',input.closest('li').textContent.trim());input.onchange=()=>{const checked=input.checked;if(!write({...state,tasks:{...state.tasks,[id]:checked}})){input.checked=!checked;return}updateTaskCount(doc);message(checked?'已在本浏览器标记完成。':'已取消完成标记。')}});
  }
- function updateTaskCount(doc){const ids=doc.sections.flatMap(s=>s.taskIds||[]),done=ids.filter(id=>state.tasks[id]).length;const p=document.getElementById('task-count');if(p)p.textContent=`已勾选 ${done} / ${ids.length} 项 · 尚未勾选 ${ids.length-done} 项。只处理适用事项，勾选不代表资格或安全认证。`}
+ function updateTaskCount(doc){document.querySelector('.reading-metrics')?.dispatchEvent(new Event('task-sync'));const ids=doc.sections.flatMap(s=>s.taskIds||[]),done=ids.filter(id=>state.tasks[id]).length;const p=document.getElementById('task-count');if(p)p.textContent=`已勾选 ${done} / ${ids.length} 项 · 尚未勾选 ${ids.length-done} 项。只处理适用事项，勾选不代表资格或安全认证。`}
  function share(doc,s,section){
   const box=n('details');box.className='section-actions';box.append(n('summary','分享 / 引用 / 报错'));
   const url=new URL('read/'+doc.contentId+'.html',location.href.split('#')[0]);url.hash=s.contentId;
@@ -33,11 +33,108 @@ window.ReadingTools=(()=>{
   const change=()=>{report.href='https://github.com/gjimzhou/US-China-Life-Playbook/issues/new?'+new URLSearchParams({title:'['+select.value+'] '+doc.title,body:'问题类型：'+select.value+'\n章节：'+doc.title+'\n小节：'+s.title+'\n稳定位置：'+url.href+'\n\n具体问题：\n\n支持修订的公开来源：\n\n请勿填写个人证件、病历或账户信息。'})};select.onchange=change;change();
   box.append(label,report,hint('提交问题需要 GitHub 账号；这里只打开填写页面，不会自动发送。请勿公开私人资料。'),status);section.append(box);
  }
- function mount(doc,out){activeDoc=doc;
+ function mount(doc,out){activeDoc=doc;actions(doc,out);
   const ids=doc.sections.flatMap(s=>s.taskIds||[]);
   if(ids.length){const box=n('div');box.className='reader-tools';const p=n('p');p.id='task-count';box.append(p,hint('仅保存在当前浏览器，可在“阅读工具”备份。清除网站数据可能丢失。'),button('重置本页勾选',()=>{if(!confirm('取消本页所有勾选？其他页面保持不变。'))return;const tasks={...state.tasks};ids.forEach(id=>delete tasks[id]);if(write({...state,tasks})){out.querySelectorAll('[data-task-id]').forEach(i=>i.checked=false);updateTaskCount(doc);message('已重置本页勾选。')}}));out.querySelector('article').before(box);updateTaskCount(doc)}
   const row=n('div');row.className='reader-tools';row.append(link('阅读设置 / 备份 / 离线阅读','#view=tools'),document.createTextNode(' · '),link('独立章节页',new URL('read/'+doc.contentId+'.html',location.href.split('#')[0]).href));out.querySelector('article').before(row);
   if(doc.path==='HOME.md'){const a=link('按我的处境选择阅读路线','#view=paths');a.className='home-path-entry';out.prepend(a)}
+ }
+ const bundles=/*ACTION_BUNDLES*/[];
+ function bundleOf(s){return bundles.find(b=>b.section===s.contentId)}
+ function pending(doc,section){
+  return (section?[section]:doc.sections).flatMap(s=>s.taskIds.filter(id=>!state.tasks[id]));
+ }
+ function desk(out){
+  Reader.trackView('desk');
+  out.append(n('h1','我的待办'),hint('仅汇总这个浏览器里已开始勾选的清单。共用设备时请留意屏幕和备份文件。请勿在站内记录个人资料。'));
+  const controls=n('div');controls.className='desk-tools';
+  const list=n('div');list.setAttribute('aria-live','polite');
+  const show=n('input');show.type='checkbox';show.id='desk-all';
+  const label=n('label',' 列出尚未开始的清单');label.htmlFor=show.id;label.prepend(show);
+  controls.append(label,link('离线保存路线','offline.html'),link('备份与恢复','#view=tools'));
+  out.append(controls,list);
+  function refresh(){
+   list.replaceChildren();
+   if(!available){list.append(hint('无法读取本地勾选，已有资料不会被覆盖。'));return}
+   const rows=[];
+   for(const doc of docs){
+    if(doc.kind!=='清单')continue;
+    const units=doc.path==='checklists/action-plans.md'?doc.sections.slice(1):[null];
+    for(const unit of units){
+     const sections=unit?[unit]:doc.sections;
+     const ids=sections.flatMap(s=>s.taskIds),left=pending(doc,unit);
+     const done=ids.length-left.length;
+     if(!ids.length||(!done&&!show.checked))continue;
+     const first=sections.find(s=>s.taskIds.includes(left[0]))||sections.find(s=>s.taskIds.length);
+     rows.push({doc,unit,first,done,total:ids.length});
+    }
+   }
+   rows.sort((a,b)=>Number(b.done>0&&b.done<b.total)-Number(a.done>0&&a.done<a.total));
+   if(!rows.length)list.append(n('p','还没有已开始的任务。可以从六条路线中选一条，也能在现有清单中直接勾选。'));
+   for(const {doc,unit,first,done,total} of rows){
+    const row=n('section');row.className='desk-row';
+    const title=unit?.title||doc.title;
+    const meter=n('progress');meter.max=total;meter.value=done;meter.setAttribute('aria-label',title);
+    const dest='#'+new URLSearchParams({doc:doc.path,section:first.id,...(done===total?{}:{pending:'1'})});
+    row.append(link(title,dest),meter,n('small','已勾选 '+done+' / '+total+(done===total?' · 可回看':' · 定位到下一项')));
+    list.append(row);
+   }
+   list.append(link('浏览六条跨境办事路线','#doc=checklists%2Faction-plans.md'));
+  }
+  show.onchange=refresh;refresh();
+ }
+ function actions(doc,out){
+  const article=out.querySelector('article');
+  if(!article)return;
+  const total=doc.sections.reduce((sum,s)=>sum+s.taskIds.length,0);
+  if(total){
+   const bar=n('div');bar.className='reading-metrics';
+   const progress=n('progress');progress.max=total;progress.className='meter';progress.setAttribute('aria-label','当前清单进度');
+   const jump=button('下一项待办',()=>{
+    const target=document.getElementById('task-'+pending(doc)[0]);
+    if(target){target.scrollIntoView({block:'center'});target.focus({preventScroll:true})}
+   });
+   function sync(){
+    const count=total-pending(doc).length;
+    progress.value=count;jump.disabled=!available||count===total;
+    jump.textContent=count===total?'已全部勾选':'下一项待办';
+    for(const s of doc.sections){
+     const label=document.getElementById('count-'+s.contentId);
+     if(label)label.textContent='本路线已勾选 '+(s.taskIds.length-pending(doc,s).length)+' / '+s.taskIds.length;
+    }
+   }
+   bar.append(progress,jump,link('查看我的待办','#view=desk'));
+   article.before(bar);
+   if(doc.path==='checklists/action-plans.md'){
+    article.classList.add('routes-book');
+    for(const s of doc.sections){
+     const b=bundleOf(s);if(!b)continue;
+     const block=document.getElementById('section-'+s.id);
+     const row=n('div');row.className='route-action';
+     const count=n('strong');count.id='count-'+s.contentId;
+     row.append(count,link('我的待办','#view=desk'),link('离线保存这组页面','offline.html#'+b.key),button('打印这条路线',()=>{
+      document.body.classList.add('print-route');block.classList.add('print-this');
+      try{window.print()}finally{document.body.classList.remove('print-route');block.classList.remove('print-this')}
+     }));
+     block.querySelector('h2').after(row);
+    }
+   }
+   bar.addEventListener('task-sync',sync);sync();
+   const params=new URLSearchParams(location.hash.slice(1));
+   if(params.get('pending')==='1'){
+    const selected=doc.sections.find(s=>s.id===params.get('section'));
+    const id=pending(doc,selected)[0];
+    if(id)requestAnimationFrame(()=>requestAnimationFrame(()=>{
+     const target=document.getElementById('task-'+id);
+     if(target){target.scrollIntoView({block:'center'});target.focus({preventScroll:true})}
+    }));
+   }
+  }
+  if(doc.reviewSummary?.includes('部分核验')){
+   const review=out.querySelector('.review-scope');
+   review.classList.add('needs-review');
+   review.before(hint('最近仅部分核验，请展开查看适用范围与待确认事项。'));
+  }
  }
  function directory(){
   const menu=document.getElementById('menu'),toc=document.querySelector('#reading .toc');
@@ -68,5 +165,5 @@ window.ReadingTools=(()=>{
   out.append(n('h2','离线阅读'),hint('选择章节保存静态副本；离线副本没有互动功能。需要联网更新后才能看到修订。浏览器可能自动清理缓存，重要资料另存 PDF。'),link('打开离线阅读中心','offline.html'));
  }
  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){read();applySettings();document.querySelectorAll('[data-task-id]').forEach(i=>{i.checked=state.tasks[i.dataset.taskId]===true;i.disabled=!available});if(activeDoc)updateTaskCount(activeDoc)}});
- return{directory,bindTasks,share,mount,revision,tools,paths:readingPaths,async init(ds){docs=ds;read();applySettings();await Promise.all([fetch('reading-paths.json',{signal:readerSignal(3000)}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>paths=x).catch(()=>{}),fetch('updates.json',{signal:readerSignal(3000)}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>updates=x).catch(()=>{})])}};
+ return{directory,desk,bindTasks,share,mount,revision,tools,paths:readingPaths,async init(ds){docs=ds;read();applySettings();await Promise.all([fetch('reading-paths.json',{signal:readerSignal(3000)}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>paths=x).catch(()=>{}),fetch('updates.json',{signal:readerSignal(3000)}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>updates=x).catch(()=>{})])}};
 })();

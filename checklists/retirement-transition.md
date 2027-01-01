@@ -33,6 +33,8 @@
 
 ## 收入与账户逐个确认
 
+跨年核对时，按供款年度查[退休供款对照](../book/13-高收入家庭财务Operating-System.md#9-每个账户说明用途)，按赠与或死亡年份查[赠与与遗产年度对照](../book/10-Estate-Planning与失能.md#17-税务是其中一部分)。
+
 **回国养老，第一笔退休金没到账**
 
 按付款方拆开查。先看批准信上的起算月和首次付款日，再核对收款账户尾号、币种及是否仍有待签文件。通过计划方正式渠道询问 “Was the payment issued, held or returned? Can I get the payment reference and next action in writing?”
