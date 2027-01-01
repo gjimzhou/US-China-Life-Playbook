@@ -114,6 +114,20 @@ function directory(){
  }
 }
 const eventQueries=[
+ {"phrases": ["有提前回美许可就能出境吗"], "path": "book/37-移民身份与文件维护.md", "section": "12-不能按朋友经历推断离境后果", "label": "提前回美许可与离境风险"},
+ {"phrases": ["新冠疫苗表怎么看", "两地接种记录对不上"], "path": "book/02-预防医学.md", "section": "3-疫苗计划需要连同注释一起看", "label": "接种表的版本、脚注与两地记录"},
+ {"phrases": ["宫颈癌筛查多久一次"], "path": "book/02-预防医学.md", "section": "14-几个最容易被旧攻略写错的筛查年龄按当前-uspstf-版本核对", "label": "筛查年龄、间隔与适用条件"},
+ {"phrases": ["成人倒地只有喘气"], "path": "book/03-紧急情况与急救.md", "section": "1-突然倒下无反应没有正常呼吸", "label": "无反应、呼吸异常，立即呼救并开始心肺复苏"},
+ {"phrases": ["伤口有异物怎么止血"], "path": "book/03-紧急情况与急救.md", "section": "4-危及生命的外出血", "label": "危及生命的外出血与伤口异物"},
+ {"phrases": ["一个人遇到严重过敏"], "path": "book/03-紧急情况与急救.md", "section": "5-严重过敏反应", "label": "严重过敏时呼救和用药的顺序"},
+ {"phrases": ["成人噎住怎么办", "噎住还能咳嗽"], "path": "book/03-紧急情况与急救.md", "section": "6-成人严重气道异物梗阻噎住", "label": "成人噎住时看咳嗽、说话和呼吸"},
+ {"phrases": ["父母换护照要重新登记EVUS吗"], "path": "book/29-旅行长期停留与全球Mobility.md", "section": "2-入境要求看对应身份的官方信息", "label": "父母访美前核对 EVUS"},
+ {"phrases": ["美国护照上海转机", "240小时过境免签", "转机要取行李"], "path": "book/29-旅行长期停留与全球Mobility.md", "section": "4-转机地也要检查", "label": "过境看下一站、口岸和边检"},
+ {"phrases": ["改签后药能带吗", "转机能带处方药吗"], "path": "checklists/international-travel.md", "section": "医疗与药物", "label": "改线后逐段查携药许可和安检"},
+ {"phrases": ["I-765寄到哪里", "工卡续期地址"], "path": "book/37-移民身份与文件维护.md", "section": "9-能停留与能工作分别问", "label": "按资格类别查 I-765 寄件地址"},
+ {"phrases": ["绿卡离美刚好一年", "回美证寄到哪里", "I-131旧地址"], "path": "book/37-移民身份与文件维护.md", "section": "13-永久居民长期出境前把三套规则分开", "label": "返美旅行证件及回美证寄件地址"},
+ {"phrases": ["I-751网页打不开", "婚姻绿卡解除条件"], "path": "book/37-移民身份与文件维护.md", "section": "15-有条件居留有自己的办理事项", "label": "婚姻类解除条件的窗口与寄件入口"},
+ {"phrases": ["N-400换版", "入籍旧表还能用吗"], "path": "book/37-移民身份与文件维护.md", "section": "16-入籍资格不只取决于绿卡年数", "label": "入籍申请的版次、递交日和邮戳"},
  {"phrases": ["疫苗表日期不一致"], "path": "book/02-预防医学.md", "section": "3-疫苗计划需要连同注释一起看", "label": "疫苗表日期不一致"},
  {"phrases": ["查不到会计师执照"], "path": "book/27-律师CPA医生保险经纪怎么找.md", "section": "税务资格分别核验", "label": "查不到会计师执照"},
  {"phrases": ["家人去世不知道保单在哪"], "path": "book/35-死亡后的实际操作与Estate-Administration.md", "section": "10-个人购买的寿险另行追踪", "label": "家人去世不知道保单在哪"},

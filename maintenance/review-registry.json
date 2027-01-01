@@ -44,10 +44,14 @@
         "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
         "https://www.cdc.gov/vaccines/hcp/imz-best-practices/special-situations.html",
         "https://www.cdc.gov/cdc-info/forms/contact-us.html",
-        "https://www.cdc.gov/iis/contacts-locate-records/"
+        "https://www.cdc.gov/iis/contacts-locate-records/",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-b-virus-infection-screening",
+        "https://www.fda.gov/vaccines-blood-biologics/spikevax"
       ],
-      "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-access19.md",
+      "last_review_attempt": "2027-01-01",
+      "latest_review_record": "maintenance/reviews/2027-01-01-review.md",
       "review_status": "partial"
     },
     {
@@ -67,11 +71,12 @@
         "https://guidelines.redcross.org/guidelines-database/foreign-body-airway-obstruction/",
         "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
         "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
-        "https://www.redcross.org/take-a-class"
+        "https://www.redcross.org/take-a-class",
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking"
       ],
-      "last_review_attempt": "2026-09-24",
-      "latest_review_record": "maintenance/reviews/2026-09-24-first-aid.md",
-      "review_status": "complete"
+      "last_review_attempt": "2027-01-01",
+      "latest_review_record": "maintenance/reviews/2027-01-01-review.md",
+      "review_status": "partial"
     },
     {
       "id": "insurance-appeals",
@@ -270,11 +275,18 @@
         "https://www.gov.uk/transit-visa",
         "https://travel.state.gov/en/international-travel/travel-advisories/china.html",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/china",
-        "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/lost-stolen-visas.html"
+        "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/lost-stolen-visas.html",
+        "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html",
+        "https://us.china-embassy.gov.cn/lsfw/zj/qz/202505/t20250528_11635662.htm",
+        "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+        "https://www.usa.gov/agencies/transportation-security-administration",
+        "https://www.tsa.gov/travel/security-screening/whatcanibring/medical",
+        "https://www.nia.gov.cn/n1439376/c1439348/content.html",
+        "https://en.nia.gov.cn/n147413/c194788/content.html"
       ],
-      "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
-      "review_status": "complete"
+      "last_review_attempt": "2027-01-01",
+      "latest_review_record": "maintenance/reviews/2027-01-01-review.md",
+      "review_status": "partial"
     },
     {
       "id": "immigration",
@@ -329,11 +341,25 @@
         "https://www.federalregister.gov/documents/2026/10/01/2026-20187/fiscal-year-2027-inflation-adjustment-to-hr-1-immigration-fees",
         "https://www.govinfo.gov/content/pkg/FR-2026-10-01/pdf/2026-20187.pdf",
         "https://www.presidentsalliance.org/wp-content/uploads/2026/11/2026-11-16-District-Judge-dckt-73_0.pdf",
-        "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)"
+        "https://www.ecfr.gov/current/title-8/section-103.2#p-103.2(b)(3)",
+        "https://www.uscis.gov/i-131-addresses",
+        "https://www.uscis.gov/i-765-addresses",
+        "https://www.uscis.gov/uscis-lockbox-filing-locations-chart",
+        "https://www.uscis.gov/i-751-direct-filing-addresses",
+        "https://www.uscis.gov/forms/when-to-file-your-petition-to-remove-conditions",
+        "https://www.uscis.gov/forms/all-forms/direct-filing-addresses-for-form-n-400-application-for-naturalization",
+        "https://www.uscis.gov/file-online/forms-available-to-file-online",
+        "https://www.justice.gov/eoir/media/1457741/dl?inline",
+        "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-211/section-211.1",
+        "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-223/section-223.2",
+        "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-C/part-316/section-316.5",
+        "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-213a/section-213a.3"
       ],
-      "last_review_attempt": "2026-12-15",
-      "latest_review_record": "maintenance/reviews/2026-12-15-facts.md",
-      "review_status": "complete"
+      "last_review_attempt": "2027-01-01",
+      "latest_review_record": "maintenance/reviews/2027-01-01-review.md",
+      "review_status": "partial",
+      "review_by": "2027-01-04",
+      "review_by_reason": "1 月 4 日复查 I-131 两页旧址年份冲突及 I-765 旧址公告，再于 1 月 15 日复查难民旅行证件、1 月 19 日复查 N-400 版次。"
     },
     {
       "id": "cross-border-tax",

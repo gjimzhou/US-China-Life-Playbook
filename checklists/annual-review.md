@@ -75,6 +75,8 @@
 - [ ] 确认附近急诊与紧急门诊入口；危急时不等待网络核验。
 - [ ] 家庭成员接近65岁时，提前检查Medicare首次参保期、现有雇主保障与是否可用特别参保期；不要等生日后才第一次研究。
 
+如果只记得“在国内打过”，先请原接种点补开产品和日期记录。把凭证交给下一家诊所或药房，问清可采信的剂次、还缺的材料和下次复查时间。遇到[当季接种表日期不一致](../book/02-预防医学.md#3-疫苗计划需要连同注释一起看)时，请接种方核对适用的表和脚注，别凭表头自行安排补种。
+
 **一键核验：** [USPSTF：A与B等级的预防服务建议](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations) · [CDC：成人疫苗接种安排](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html) · [HHS：获取个人病历](https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html) · [Medicare：医保保障何时生效](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start)。
 
 ## 房屋与车辆
