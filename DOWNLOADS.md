@@ -1,16 +1,16 @@
 # 下载与离线阅读
 
-想放进 Kindle、平板、手机或本地文档软件慢慢读，可以直接下载整本离线版。**这些文件由 GitHub Actions 随网站一起重新生成**，与当前发布版本使用同一套 Markdown 正文。
+可以下载整本指南，在电子书阅读器、平板、手机或电脑上阅读。**这些文件由 GitHub Actions 随网站一起重新生成**，与当前发布版本使用同一套 Markdown 正文。
 
-> 离线阅读版以读者真正需要的内容为主：主页与免责声明、40章正文、全部执行清单、术语表、方法论和来源原则。仓库维护记录、编辑日志等不塞进电子书正文；需要完整 Markdown 源文件时下载 源文件压缩包。
+> 离线阅读版收录主页、免责声明、版权与授权说明、40章正文、全部执行清单、术语表、方法论和来源原则。电子书不含仓库维护记录和编辑日志。需要按章节保存原文时，可下载读者版源文件压缩包。
 
 ## Kindle：优先下载 EPUB
 
 [下载 EPUB（Kindle 推荐）](downloads/US-China-Life-Playbook.epub)
 
-亚马逊电子书发送服务（Send to Kindle）当前 支持 EPUB、PDF、DOCX、HTML 等个人文档格式。对于这本以长篇文字、标题、表格和链接为主的指南，**EPUB 是最适合 Kindle 的可重排版本**：字号、行距和页面会跟随设备调整。
+亚马逊电子书发送服务（Send to Kindle）支持 EPUB、PDF、DOCX、HTML 等个人文档格式。对于这本以长篇文字、标题、表格和链接为主的指南，**建议先试用可重排的 EPUB 版**：字号、行距和页面会跟随设备调整。
 
-下载 EPUB 后可使用 [亚马逊电子书发送服务（Send to Kindle）](https://www.amazon.com/sendtokindle) 发送到自己的 Kindle书库。
+下载 EPUB 后可使用 [亚马逊电子书发送服务（Send to Kindle）](https://www.amazon.com/sendtokindle) 发送到自己的 Kindle 书库。
 
 **亚马逊格式说明：** [Send to Kindle 页面列出的支持格式](https://www.amazon.com/sendtokindle)。
 
@@ -27,7 +27,7 @@
 
 ## 为什么不单独提供 MOBI / AZW3
 
-Kindle 的个人文档工作流现在可以直接接收 EPUB，没有必要把 MOBI 当作默认格式。EPUB 也更容易保持目录、可重排文本和跨设备兼容性。需要为特殊旧设备手动导入 的读者，可以从 EPUB 自行转换。
+Kindle 的个人文档工作流现在可以直接接收 EPUB，没有必要把 MOBI 当作默认格式。EPUB 也更容易保持目录、可重排文本和跨设备兼容性。需要向旧设备手动导入文件的读者，可以从 EPUB 自行转换。
 
 ## 版本与完整性
 

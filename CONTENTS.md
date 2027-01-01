@@ -1,6 +1,6 @@
 # 全书目录与场景清单
 
-第一次办事先看[生活筹备与办事地图](checklists/practical-life-map.md)，每个场景都有第一动作、完成标准与详细入口。
+第一次办事先看[生活筹备与办事地图](checklists/practical-life-map.md)，查找第一步要做什么、怎样确认办妥，以及详细说明在哪里。
 
 [阅读网站](https://gjimzhou.github.io/US-China-Life-Playbook/) · [阅读导览](HOME.md) · [项目介绍](README.md)
 
@@ -24,21 +24,21 @@
 7. [保险与灾难风险：不要只比较保费](book/07-保险与灾难风险.md)
 8. [车祸、停车、维修与责任](book/08-车祸停车维修与责任.md)
 9. [住房、物业与承包商（Contractor）](book/09-住房物业与Contractor.md)
-10. [遗产与失能规划（Estate Planning）：重点不只是死后分钱](book/10-Estate-Planning与失能.md)
+10. [遗产与失能规划（Estate Planning）](book/10-Estate-Planning与失能.md)
 
 ### 第三部分：政府办事、财务与数字安全
 
 11. [美国政府到底找谁](book/11-美国政府到底找谁.md)
 12. [中国政府与办事入口](book/12-中国政府与办事入口.md)
 13. [高收入家庭的现金、账户与财务安排](book/13-高收入家庭财务Operating-System.md)
-14. [美国税务与州税务居民身份（State Residency）：不要把报税当成年末一次性动作](book/14-美国税务与State-Residency.md)
+14. [美国税务与州税务居民身份（State Residency）：把税务放进全年日历](book/14-美国税务与State-Residency.md)
 15. [网络安全与身份盗窃](book/15-网络安全与身份盗窃.md)
 16. [银行、信用卡、消费者纠纷与诈骗](book/16-银行信用卡消费者纠纷与诈骗.md)
 
 ### 第四部分：宠物、父母与家庭
 
 17. [宠物日常照护与应急安排](book/17-宠物Operating-System.md)
-18. [中美双栖生活基础设施](book/18-中美双栖生活基础设施.md)
+18. [往返中美两地的日常安排](book/18-中美双栖生活基础设施.md)
 19. [文件、公证、附加证明书（Apostille）与跨境授权](book/19-文件公证Apostille与跨境授权.md)
 20. [父母养老与远程照护](book/20-父母养老与远程照护.md)
 21. [孩子、托育（Childcare）与家庭规划](book/21-孩子教育Childcare与家庭规划.md)
@@ -48,7 +48,7 @@
 22. [工作、失业与员工福利（Employee Benefits）](book/22-工作失业与Employee-Benefits.md)
 23. [时间、精力与家庭事务安排](book/23-时间精力与Household-Management.md)
 24. [美国社交礼仪与潜规则](book/24-美国社交礼仪与潜规则.md)
-25. [如何建立美国本地社会基础设施](book/25-如何建立美国本地社会基础设施.md)
+25. [在美国建立日常交往与本地联系](book/25-如何建立美国本地社会基础设施.md)
 26. [如何维持中国社会关系](book/26-如何维持中国社会关系.md)
 27. [律师、注册会计师（CPA）、医生、保险经纪怎么找](book/27-律师CPA医生保险经纪怎么找.md)
 
@@ -60,7 +60,7 @@
 31. [第一代移民容易漏掉的100件生活小事](book/31-美国人默认知道的100件小事.md)
 32. [家庭年度复查（Annual Household Review）](book/32-年度Household-Review.md)
 33. [反面清单：有钱也不要乱做的事](book/33-反面清单-有钱也不要乱做的事.md)
-34. [重大打击后的临时运行模式（Temporary Operating Mode）](book/34-重大打击后的Temporary-Operating-Mode.md)
+34. [重大打击后的临时生活安排](book/34-重大打击后的Temporary-Operating-Mode.md)
 
 ### 第七部分：遗产、购房、移民与跨境事务
 
@@ -94,7 +94,7 @@
 - [接宠物回家与离境寄养：从选择到接回](checklists/pet-adoption-boarding.md)
 - [同居合住与重组家庭：两地费用、权限和交接](checklists/cohabitation-blended-family.md)
 - [辅助生殖与跨境收养：先确认路径，再安排两地事务](checklists/fertility-adoption-planning.md)
-- [换手机或号码：两地账户迁移到实际可用](checklists/device-number-transition.md)
+- [换手机或号码：两地账户如何迁移和测试](checklists/device-number-transition.md)
 - [两地往返时参与邻里、学校与志愿活动](checklists/community-participation.md)
 - [照护者退出、失业又要搬家：两地同时出事时怎样接手](checklists/compound-life-disruption.md)
 
@@ -106,20 +106,20 @@
 | 账单暂时付不起或金额有争议 | [处理清单](checklists/bill-payment-difficulty.md) |
 | 银行账户冻结、受限或被关闭 | [处理清单](checklists/bank-account-restriction.md) |
 | 航班取消、行李延误与旅行中断 | [处理清单](checklists/travel-disruption.md) |
-| 退休与减少工作：把医保、收入和生活衔接起来 | [退休与减少工作：把医保、收入和生活衔接起来](checklists/retirement-transition.md) |
-| 长期回国或迁回美国：双向迁居交接清单 | [长期回国或迁回美国：双向迁居交接清单](checklists/long-term-relocation.md) |
-| 入籍、改名与身份变化后的资料衔接 | [入籍、改名与身份变化后的资料衔接](checklists/identity-change.md) |
-| 父母逐步需要照护：从变化记录到实际接手 | [父母逐步需要照护：从变化记录到实际接手](checklists/care-needs-change.md) |
-| 孩子成年或离家上学：权限与应急交接 | [孩子成年或离家上学：权限与应急交接](checklists/adult-child-transition.md) |
-| 工作中的骚扰、歧视、报复与便利申请 | [工作中的骚扰、歧视、报复与便利申请](checklists/workplace-rights.md) |
+| 准备退休或缩短工时 | [退休与减少工作：把医保、收入和生活衔接起来](checklists/retirement-transition.md) |
+| 准备把主要住处迁到另一国 | [长期回国或迁回美国：双向迁居交接清单](checklists/long-term-relocation.md) |
+| 姓名或身份变更后更新资料 | [入籍、改名与身份变化后的资料衔接](checklists/identity-change.md) |
+| 父母日常生活开始需要帮助 | [父母逐步需要照护：从变化记录到实际接手](checklists/care-needs-change.md) |
+| 成年子女需要家人协助办事 | [孩子成年或离家上学：权限与应急交接](checklists/adult-child-transition.md) |
+| 职场投诉或申请工作调整 | [工作中的骚扰、歧视、报复与便利申请](checklists/workplace-rights.md) |
 | 不知道这件事属于哪一章 | [生活事件索引](checklists/life-events-index.md) |
 | 宠物临终或去世 | [宠物去世处理清单](checklists/pet-loss.md) |
 | 非紧急心理健康服务 | [心理健康服务清单](checklists/mental-health-care.md) |
 | 租房全流程／提前解约／押金争议 | [租房全流程清单](checklists/rental-lifecycle.md) |
-| 学龄期入学／转学／IEP／504 | [学龄期教育与支持清单](checklists/school-support.md) |
+| 入学、转学、个别化教育计划（IEP）或第504节支持 | [学龄期教育与支持清单](checklists/school-support.md) |
 | 分居／离婚／家庭安全 | [分居、离婚与家庭安全清单](checklists/separation-family-safety.md) |
 | 区域灾害／停电停水／撤离 | [灾害与公共服务中断清单](checklists/disaster-utility-outage.md) |
-| 跨境办事失败／文件退件／汇款卡住 | [跨境办事失败排查清单](checklists/cross-border-problem.md) |
+| 跨境办事失败／文件退件／汇款受阻 | [跨境办事失败排查清单](checklists/cross-border-problem.md) |
 | 怀孕／流产／生产／产后异常 | [怀孕、妊娠丢失与生产清单](checklists/pregnancy-birth-loss.md) |
 | 重大诊断／住院／出院 | [重大诊断、住院与出院清单](checklists/hospital-discharge-major-diagnosis.md) |
 | 钱包／证件丢失或被盗 | [钱包与重要证件丢失清单](checklists/lost-wallet-documents.md) |
@@ -130,7 +130,7 @@
 | 药品缺货／续配次数用完／事先授权／旅行丢药 | [药物获取失败清单](checklists/medication-access-problem.md) |
 | 陪审传唤／证人传票／法院通知 | [陪审与法院通知清单](checklists/jury-court-summons.md) |
 | 移民局补件／生物信息采集／面试／拟拒绝通知 | [移民局通知处理清单](checklists/immigration-notice-rfe.md) |
-| 建立家庭基础设施 | [前 30 天](checklists/first-30-days.md) |
+| 准备家庭安全和日常办事资料 | [前 30 天](checklists/first-30-days.md) |
 | 定期复查 | [家庭年度复查](checklists/annual-review.md) |
 | 紧急联络与资料 | [家庭紧急信息表](checklists/emergency-sheet.md) |
 | 结婚 | [婚姻准备清单](checklists/marriage-checklist.md) |

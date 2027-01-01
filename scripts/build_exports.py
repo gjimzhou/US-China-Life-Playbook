@@ -192,11 +192,11 @@ nav#TOC { font-family:"Noto Sans CJK SC",sans-serif; }
             stream.write("""
 @media print {
   ul.task-list li > label, ul.task-list li > p > label {
-    display:block; position:relative; padding-left:1.6em;
+    display:block; position:relative; padding-left:2.05em;
     break-inside:avoid; page-break-inside:avoid; margin:.3em 0;
   }
   ul.task-list li label input[type="checkbox"] {
-    position:absolute; left:0; top:.37em; width:1em; height:1em; margin:0;
+    position:absolute; left:0; top:.21em; width:1em; height:1em; margin:0;
   }
 }
 """)

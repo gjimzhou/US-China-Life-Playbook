@@ -5,7 +5,7 @@
 | 工作 | 下一步与完成标准 |
 |---|---|
 | 定期事实复核 | 按自动维护 Issue 和范围台账处理；提交逐项来源记录后更新日期。部分完成不重置期限。 |
-| 实体设备与电子书体验 | [Issue #5](https://github.com/gjimzhou/US-China-Life-Playbook/issues/5)：用真实手机、Kindle或其他实体阅读器抽查目录、字号、表格和内部跳转；记录设备与结果，不能用浏览器模拟替代。 |
+| 实体设备与电子书体验 | [Issue #5](https://github.com/gjimzhou/US-China-Life-Playbook/issues/5)：用真实手机、Kindle或其他实体阅读器逐项检查目录、字号、表格和内部跳转；记录设备与结果，不能用浏览器模拟替代。 |
 | 官方来源访问故障 | [Issue #33](https://github.com/gjimzhou/US-China-Life-Playbook/issues/33)：USCIS I-751在托管运行器连续返回403，保持人工复核，不通过移除来源或重置基线消除提示。提醒机制已完成[试行验收](../audits/source-watch-pilot-2026-10-02.md)；继续观察跨运行状态恢复与每日调度。 |
 | 仓库设置核查 | About、网站、topics 和部署展示已更新；发布后只读接口确认 main 已受保护，GitHub Actions 的 validate 对所有人强制生效。完整保护细项需登录后进一步核对；按所有者选择，本轮不再改动设置。见[本轮记录](../audits/repository-maintenance-2026-09-25.md)。 |
 

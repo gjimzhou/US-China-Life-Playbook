@@ -31,8 +31,8 @@ function readerSignal(ms){
    committed=true;
    // Only retire a previous complete copy after the new copy is fully committed.
    for(const old of saved.filter(x=>x.contentId===d.contentId))await caches.delete(old.cache).catch(()=>{});
-   saved=await entries();render();say('章节离线副本已保存。可打开验证；以后请联网手动更新。');
-  }catch{if(cacheName&&!committed)await caches.delete(cacheName).catch(()=>{});say('离线保存失败。请检查网络、浏览器权限或空间；已有副本尽量保留。')}finally{busy=false;if(!fromGroup)b.disabled=false}
+   saved=await entries();render();say('章节离线副本已保存。可以打开查看。以后请联网手动更新。');
+  }catch{if(cacheName&&!committed)await caches.delete(cacheName).catch(()=>{});say('离线保存失败。请检查网络、浏览器权限或空间；请在已保存的章节中确认原副本是否可用。')}finally{busy=false;if(!fromGroup)b.disabled=false}
  }
  function row(d,isSaved){const box=node('section');box.className='offline-row';box.append(node('h3',d.title));if(isSaved){const a=node('a','打开已保存章节');a.href=new URL(d.url,base);box.append(a,node('small','保存时间：'+new Date(d.savedAt).toLocaleString('zh-CN')+' · 正文版本 '+d.revision));const remove=node('button','删除副本');remove.onclick=async()=>{if(busy||batch)return;remove.disabled=true;try{await caches.delete(d.cache);saved=await entries();render();say('已删除此章离线副本。')}catch{say('删除失败，请稍后重试。');remove.disabled=false}};box.append(remove)}
   const current=catalog.find(x=>x.contentId===d.contentId);if(!isSaved||current){const b=node('button',isSaved?'更新副本':'保存离线副本');b.onclick=()=>save(current||d,b);box.append(b);if(isSaved&&current.revision!==d.revision)box.append(node('small','线上正文已修订，可更新副本。'))}return box}
