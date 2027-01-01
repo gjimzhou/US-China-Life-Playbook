@@ -37,7 +37,7 @@ python scripts/validate.py --quick
 
 完整构建还需 Pandoc 3.11、EPUBCheck 5.4.0、中文字体和 WeasyPrint 的系统库。Ubuntu 24.04 的安装步骤统一在 `.github/actions/setup/action.yml`；`scripts/install_build_tools.py`校验官方压缩包SHA256。GitHub托管runner先使用原配APT镜像。系统包或Firefox依赖安装失败后，可用镜像列表的runner切换至Kernel.org的Ubuntu镜像并重试一次，继续验证Ubuntu签名。索引更新限时三分钟，系统包与Firefox系统依赖每次安装限时五分钟。其他系统按上游安装对应架构的Pandoc，EPUBCheck放在`_tools/epubcheck-5.4.0/`。macOS需另装Pango等WeasyPrint依赖；系统字体和底层库尚未做到逐字节可复现。
 
-Python依赖在`requirements.txt`固定，浏览器测试依赖由`package-lock.json`锁定。Dependabot每月提出更新PR，不自动合并；工具更新须通过完整检查并抽看导出排版。
+Python依赖在`requirements.txt`固定，浏览器测试依赖由`package-lock.json`锁定。Dependabot每月提出更新PR，不自动合并；工具更新须通过完整检查并逐页核对各格式导出排版。
 
 GitHub Actions自身使用的Node运行时与项目测试的Node版本分开维护。升级setup／artifact／Pages动作时，先核对官方迁移说明、runner要求、上传下载兼容及隐藏文件默认行为；保留项目显式指定的Node 22、Java 21和Python 3.12。完整检查须验证产物上传后能被后续任务下载并通过清单校验，Pages升级还须检查main实际部署。
 

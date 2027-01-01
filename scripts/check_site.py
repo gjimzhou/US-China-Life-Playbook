@@ -129,3 +129,46 @@ text = (root/'_site/downloads/US-China-Life-Playbook.md').read_text()
 assert '© 2026 Junliang Zhou' in text and '历史有效许可继续适用' in text
 assert 'prior grants' in manifest['license']
 print('Validated copyright notices, exact canonical URLs, RSS summaries and export boundaries')
+
+# The web renderer and Pandoc differ on lists that immediately follow prose.
+# Compare the final HTML download with every article in the export, before publishing.
+from collections import Counter
+from build_exports import doc_anchor, export_paths
+
+
+class Structure(HTMLParser):
+    def __init__(self, single=False):
+        super().__init__()
+        self.single = single
+        self.counts = {}
+        self.current = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if self.single and tag == 'article':
+            self.current = 'article'
+        elif not self.single and tag == 'h1' and attrs.get('id', '').startswith('doc-'):
+            self.current = attrs['id']
+        if self.current:
+            counts = self.counts.setdefault(self.current, Counter())
+            if tag in ('li', 'table', 'th', 'td', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6'):
+                counts[tag] += 1
+            elif tag == 'input' and attrs.get('type') == 'checkbox':
+                counts['boxes'] += 1
+
+    def handle_endtag(self, tag):
+        if self.single and tag == 'article':
+            self.current = None
+
+
+combined = Structure()
+combined.feed((root / '_site/downloads/US-China-Life-Playbook.html').read_text())
+assert set(combined.counts) == {doc_anchor(path) for path in export_paths()}
+for path in export_paths():
+    standalone = Structure(single=True)
+    page = root / '_site/read' / (by_path[path]['contentId'] + '.html')
+    standalone.feed(page.read_text())
+    expected = standalone.counts['article']
+    actual = combined.counts[doc_anchor(path)]
+    assert expected == actual, f'Exported reader structure changed for {path}: {expected} vs {actual}'
+print('Checked exported headings, tables, list items and checkboxes', sum(combined.counts.values(), Counter()))

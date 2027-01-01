@@ -1,6 +1,6 @@
 # 来源原则（Source Policy）
 
-本项目优先回答：**这句话是真的吗？今天还是真的吗？** 有链接本身不足以证明结论。
+本项目优先回答：**这句话有什么依据？今天还适用吗？** 引用的资料须能直接支持所写的结论。
 
 ## 1. 来源优先级
 
@@ -15,9 +15,9 @@
 
 ### 面向读者时优先选择“能继续做事”的链接
 
-同样权威的来源中，优先链接读者容易使用的专题页、FAQ、办事入口、查询工具和计算器；技术性很强的法规、长篇 PDF 或表格填写说明 可作为第二层精确核验入口。必要时一条内容同时给出“官方原文 + 通俗解释 + 办理/计算入口”。
+同样权威的来源中，优先链接读者容易使用的专题页、常见问题解答、办事入口、查询工具和计算器；技术性很强的法规、长篇 PDF 或表格填写说明供进一步核对细节。必要时一条内容同时给出“官方原文 + 通俗解释 + 办理/计算入口”。
 
-本项目不是为了形成论文式参考文献表。链接文字应说明用途，例如“IRS 工具：Tax Withholding Estimator”“纽约州官方：居民身份 FAQ”“CFPB：提交消费者投诉”，而不是只写“来源”。详细格式见[实用参考链接规范](citation-guide.md)。
+链接文字应说明用途，例如“美国国税局预扣税估算工具（Tax Withholding Estimator）”“纽约州居民身份常见问题”“向美国消费者金融保护局提交投诉”，而不是只写“来源”。详细格式见[实用参考链接规范](citation-guide.md)。
 
 ## 2. 不应独立支撑关键结论的来源
 
@@ -37,7 +37,8 @@
 
 示例：
 
-> **规则说明：** [FTC：信用冻结与欺诈警示](https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts)  
+> **规则说明：** [美国联邦贸易委员会（FTC）：信用冻结与欺诈警示](https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts)
+>
 > **直接办理：** [Equifax：信用冻结](https://www.equifax.com/personal/credit-report-services/credit-freeze/) · [Experian：信用冻结](https://www.experian.com/freeze/center.html) · [环联信用冻结（TransUnion）](https://www.transunion.com/credit-freeze/)
 > **最后核验：** 年-月-日，注明本次检查的规则及适用范围。
 

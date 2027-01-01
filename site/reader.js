@@ -97,7 +97,7 @@ window.Reader = (() => {
  }
  function mount(doc,out,section){
   active=doc;
-  if(privatePage(doc))out.prepend(node('p','本页暂停自动保存阅读进度和发送页面统计。手动勾选、收藏、离线保存和浏览器历史仍可能留痕。','hint private-notice'));
+  if(privatePage(doc))out.prepend(node('p','本页暂停自动保存阅读进度和发送页面统计。手动勾选、收藏、离线副本和浏览历史仍可能被使用这台设备的人看到。','hint private-notice'));
   trackView('doc:'+doc.contentId,doc,section);
   const peers=documents.filter(d=>d.kind===doc.kind&&d.kind!=='参考'),i=peers.indexOf(doc);
   if(i>=0){const nav=node('nav',undefined,'chapter-navigation');nav.setAttribute('aria-label','章节翻页');
@@ -120,7 +120,7 @@ window.Reader = (() => {
  }
  function privacy(out){
   trackView('privacy');out.append(node('h1','隐私与阅读数据'));
-  const paragraphs=['家庭安全、心理健康、孕产损失和犯罪受害四份清单暂停自动保存阅读进度和发送页面统计。搜索词可留在地址和浏览历史里。手动保存、旧进度和备份仍可能在共用设备上被看到。','收藏和阅读进度只保存在本浏览器，不跨设备同步。清除网站数据可能丢失；存储失败或数据损坏时会明确提示，不覆盖损坏数据。',config.analytics.enabled?'本站使用访问统计服务记录去标识化的浏览与指定按钮事件；尊重浏览器 Do Not Track 和 Global Privacy Control。统计不包含站内搜索词、留言、昵称或邮箱。统计后台不在本站公开。':'本站尚未启用访问统计。', 'page-open 事件统计进入章节或页面的次数，刷新和离开后返回会再次计数；GoatCounter 普通页面统计按访问会话去重。同章锚点跳转不增加章节浏览次数。去重访问是服务根据技术信号估算的访问者数量，不代表真实人数，也不是一个 IP 对应一个人。', '按钮点击表示操作尝试，不保证保存、留言或订阅成功。“到达末节”仅表示末节进入视口，不证明确实读完；被拦截的统计可能漏计；独立静态页与离线页不发送统计，因此后台不代表全部阅读。',config.comments.enabled?'按章集中留言与反馈，由独立评论服务持久化存储并审核。游客昵称不是经过验证的身份，匿名反馈次数不是独立人数。邮箱（如启用）只交给评论服务处理回复，不发送给统计服务。':'评论及点赞尚未启用。', 'RSS 无需向本站提交邮箱。邮件更新仅在服务配置并完成确认订阅、退订测试后开放，由站主挑选重要更新发送；评论回复通知不会自动订阅网站更新。'];paragraphs.forEach(p=>out.append(node('p',p)));
+  const paragraphs=['家庭安全、心理健康、妊娠丢失和犯罪受害四份清单暂停自动保存阅读进度和发送页面统计。搜索词可留在地址和浏览历史里。手动保存、旧进度和备份仍可能在共用设备上被看到。','收藏和阅读进度只保存在本浏览器，不跨设备同步。清除网站数据可能丢失；存储失败或数据损坏时会明确提示，不覆盖损坏数据。',config.analytics.enabled?'本站使用访问统计服务记录去标识化的浏览与指定按钮事件；尊重浏览器 Do Not Track 和 Global Privacy Control。统计不包含站内搜索词、留言、昵称或邮箱。统计数据不在本站公开。':'本站尚未启用访问统计。', 'page-open 事件统计进入章节或页面的次数，刷新和离开后返回会再次计数；GoatCounter 普通页面统计按访问会话去重。同章锚点跳转不增加章节浏览次数。去重访问是服务根据技术信号估算的访问者数量，不代表真实人数，也不是一个 IP 对应一个人。', '按钮点击表示操作尝试，不保证保存、留言或订阅成功。“到达末节”仅表示末节出现在屏幕上，不证明确实读完；被拦截的统计可能漏计；独立静态页与离线页不发送统计，因此后台不代表全部阅读。',config.comments.enabled?'按章集中留言与反馈，由独立的评论服务保存并审核。游客昵称不是经过验证的身份，匿名反馈次数不是独立人数。邮箱（如启用）只交给评论服务处理回复，不发送给统计服务。':'评论及点赞尚未启用。', 'RSS 无需向本站提交邮箱。邮件更新仅在服务配置并完成确认订阅、退订测试后开放，由站主挑选重要更新发送；评论回复通知不会自动订阅网站更新。'];paragraphs.forEach(p=>out.append(node('p',p)));
 
  }
  window.addEventListener('scroll',()=>{clearTimeout(scrollTimer);scrollTimer=setTimeout(capture,200)},{passive:true});

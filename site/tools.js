@@ -30,7 +30,7 @@ window.ReadingTools=(()=>{
   if(navigator.share)box.append(button('系统分享',async()=>{try{await navigator.share({title:doc.title+' · '+s.title,url:url.href});status.textContent='已交给系统分享。'}catch(e){status.textContent=e.name==='AbortError'?'已取消分享。':'系统分享不可用，请复制链接。'}}));
   const label=n('label','问题类型 '),select=n('select');for(const text of ['规则可能过时','链接失效','表述不清','其他问题']){const o=n('option',text);select.append(o)}label.append(select);
   const report=link('在 GitHub 提交本节问题 ↗','');report.target='_blank';report.rel='noopener noreferrer';
-  const change=()=>{report.href='https://github.com/gjimzhou/US-China-Life-Playbook/issues/new?'+new URLSearchParams({title:'['+select.value+'] '+doc.title,body:'问题类型：'+select.value+'\n章节：'+doc.title+'\n小节：'+s.title+'\n稳定位置：'+url.href+'\n\n具体问题：\n\n支持修订的公开来源：\n\n请勿填写个人证件、病历或账户信息。'})};select.onchange=change;change();
+  const change=()=>{report.href='https://github.com/gjimzhou/US-China-Life-Playbook/issues/new?'+new URLSearchParams({title:'['+select.value+'] '+doc.title,body:'问题类型：'+select.value+'\n章节：'+doc.title+'\n小节：'+s.title+'\n小节链接：'+url.href+'\n\n具体问题：\n\n支持修订的公开来源：\n\n请勿填写个人证件、病历或账户信息。'})};select.onchange=change;change();
   box.append(label,report,hint('提交问题需要 GitHub 账号；这里只打开填写页面，不会自动发送。请勿公开私人资料。'),status);section.append(box);
  }
  function mount(doc,out){activeDoc=doc;actions(doc,out);
@@ -46,7 +46,7 @@ window.ReadingTools=(()=>{
  }
  function desk(out){
   Reader.trackView('desk');
-  out.append(n('h1','我的待办'),hint('仅汇总这个浏览器里已开始勾选的清单。共用设备时请留意屏幕和备份文件。请勿在站内记录个人资料。'));
+  out.append(n('h1','我的待办'),hint('这里列出你在这个浏览器里勾选过的清单。共用设备上的其他人也可能看到这些记录和备份。请勿填写个人资料。'));
   const controls=n('div');controls.className='desk-tools';
   const list=n('div');list.setAttribute('aria-live','polite');
   const show=n('input');show.type='checkbox';show.id='desk-all';
@@ -70,13 +70,13 @@ window.ReadingTools=(()=>{
     }
    }
    rows.sort((a,b)=>Number(b.done>0&&b.done<b.total)-Number(a.done>0&&a.done<a.total));
-   if(!rows.length)list.append(n('p','还没有已开始的任务。可以从六条路线中选一条，也能在现有清单中直接勾选。'));
+   if(!rows.length)list.append(n('p','还没有勾选过任务。可以从六条路线中选一条，也能在其他清单中勾选。'));
    for(const {doc,unit,first,done,total} of rows){
     const row=n('section');row.className='desk-row';
     const title=unit?.title||doc.title;
     const meter=n('progress');meter.max=total;meter.value=done;meter.setAttribute('aria-label',title);
     const dest='#'+new URLSearchParams({doc:doc.path,section:first.id,...(done===total?{}:{pending:'1'})});
-    row.append(link(title,dest),meter,n('small','已勾选 '+done+' / '+total+(done===total?' · 可回看':' · 定位到下一项')));
+    row.append(link(title,dest),meter,n('small','已勾选 '+done+' / '+total+(done===total?' · 可回看':' · 继续下一项')));
     list.append(row);
    }
    list.append(link('浏览六条跨境办事路线','#doc=checklists%2Faction-plans.md'));
@@ -133,7 +133,7 @@ window.ReadingTools=(()=>{
   if(doc.reviewSummary?.includes('部分核验')){
    const review=out.querySelector('.review-scope');
    review.classList.add('needs-review');
-   review.before(hint('最近仅部分核验，请展开查看适用范围与待确认事项。'));
+   review.before(hint('本次只核对了部分内容。展开可查看核验范围和待确认事项。'));
   }
  }
  function directory(){
@@ -157,7 +157,7 @@ window.ReadingTools=(()=>{
  function tools(out){Reader.trackView('tools');out.append(n('h1','阅读工具'),hint('收藏、清单与阅读进度仅在本浏览器保存，不会上传。备份文件包含你的阅读记录，请自行妥善保管。'));
   const settings=n('section');settings.append(n('h2','阅读设置'));
   for(const [prop,title,values] of [['font','正文字号',[16,18,20,22]],['line','正文行距',[1.7,1.95,2.2]]]){const label=n('label',title+' '),select=n('select');select.setAttribute('aria-label',title);for(const v of values){const o=n('option',String(v)+(prop==='font'?' px':''));o.value=v;o.selected=state[prop]===v;select.append(o)}select.onchange=()=>{if(write({...state,[prop]:Number(select.value)})){applySettings();message('阅读设置已保存。')}else select.value=state[prop]};label.append(select);settings.append(label)}out.append(settings);
-  out.append(n('h2','备份与恢复'),button('导出阅读备份',()=>{try{const bookmarks=JSON.parse(localStorage.getItem(bookmarkKey)||'{"version":1,"items":[]}'),progress=JSON.parse(localStorage.getItem(progressKey)||'null'),tools=JSON.parse(localStorage.getItem(key)||JSON.stringify(state));if(!validBookmarks(bookmarks)||!validProgress(progress)||!valid(tools))throw Error();download(JSON.stringify({format:'playbook-reader-backup',version:1,exportedAt:new Date().toISOString(),bookmarks,progress,tools},null,2),'playbook-reading-backup-'+new Date().toISOString().slice(0,10)+'.json');message('已生成备份并交给浏览器下载，请确认文件已保存。')}catch{message('无法读取或校验本地数据，未生成不完整备份；原数据保持不变。')}}));
+  out.append(n('h2','备份与恢复'),button('导出阅读备份',()=>{try{const bookmarks=JSON.parse(localStorage.getItem(bookmarkKey)||'{"version":1,"items":[]}'),progress=JSON.parse(localStorage.getItem(progressKey)||'null'),tools=JSON.parse(localStorage.getItem(key)||JSON.stringify(state));if(!validBookmarks(bookmarks)||!validProgress(progress)||!valid(tools))throw Error();download(JSON.stringify({format:'playbook-reader-backup',version:1,exportedAt:new Date().toISOString(),bookmarks,progress,tools},null,2),'playbook-reading-backup-'+new Date().toISOString().slice(0,10)+'.json');message('已生成备份并交给浏览器下载，请确认文件已保存。')}catch{message('本地数据无法读取或校验，未生成备份。原数据保持不变。')}}));
   const input=n('input');input.type='file';input.accept='.json,application/json';input.id='backup-file';const label=n('label','选择备份文件（最大 2 MB）');label.htmlFor=input.id;const preview=n('div');preview.setAttribute('aria-live','polite');out.append(label,input,preview);
   input.onchange=async()=>{preview.replaceChildren();try{const f=input.files[0];if(!f)return;if(f.size>2*1024*1024)throw Error();const b=JSON.parse(await f.text());if(b.format!=='playbook-reader-backup'||b.version!==1||!validBookmarks(b.bookmarks)||!validProgress(b.progress)||!valid(b.tools))throw Error();preview.append(n('p',`可恢复：${b.bookmarks.items.length} 条收藏、${Object.values(b.tools.tasks).filter(Boolean).length} 项勾选、${b.progress?'1':'0'} 个阅读位置。`),hint('按类别恢复，互不影响。收藏合并且去重；勾选合并（任一为完成则保留完成）；阅读位置和设置经确认后替换。无法定位的旧内容保留记录并提示。'));
    preview.append(button('合并收藏',()=>{const bs=getBookmarks();const next=[...bs];for(const item of b.bookmarks.items){const r=resolveBookmark(item);if(!next.some(x=>r?sameBookmark(x,r.doc.path,r.section.id):(x.contentId||x.path)===(item.contentId||item.path)&&(x.sectionId||x.section)===(item.sectionId||item.section)))next.push(item)}if(saveBookmarks(next)){message('收藏已合并。');preview.append(hint('收藏恢复成功。'))}}),button('合并清单勾选',()=>{const tasks={...state.tasks};for(const [id,value] of Object.entries(b.tools.tasks))tasks[id]=Boolean(tasks[id]||value);if(write({...state,tasks})){const known=new Set(docs.flatMap(d=>d.sections.flatMap(s=>s.taskIds||[])));const missing=Object.keys(tasks).filter(id=>!known.has(id)).length;message('清单勾选已合并。'+(missing?`${missing} 项已移除或变更的任务记录保留在备份中，不计入当前清单。`:''))}}),button('恢复阅读位置',()=>{if(confirm('用备份中的阅读位置替换当前位置？'))Reader.restoreProgress(b.progress)}),button('恢复阅读设置',()=>{if(confirm('用备份中的字号和行距替换当前设置？')&&write({...state,font:b.tools.font,line:b.tools.line})){applySettings();message('阅读设置已恢复。')}}));

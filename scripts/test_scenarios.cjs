@@ -10,6 +10,20 @@ const base=process.env.PLAYBOOK_TEST_URL||'http://127.0.0.1:8765';
  p.on('pageerror',e=>errors.push(e.message));
  const open=async(hash='')=>{await p.goto(base+'/'+hash);await p.locator('article, .result, .empty, .event-suggestions').first().waitFor()};
  await open();const docs=await p.evaluate(()=>docs);
+ // Check every configured destination even if another result masks a broken suggestion.
+ const invalidTargets=await p.evaluate(()=>{
+  const missing=[];
+  for(const {path,section} of eventQueries){
+   const d=docs.find(doc=>doc.path===path);
+   if(!d||(section&&!d.sections.some(s=>s.id===section)))missing.push([path,section]);
+  }
+  for(const [key,start] of intents){
+   const d=docs.find(doc=>key.length===2?doc.path.startsWith('book/'+key+'-'):doc.path==='checklists/'+key+'.md');
+   if(!d||(start&&!d.sections.some(s=>s.id.startsWith(start))))missing.push([key,start]);
+  }
+  return missing;
+ });
+ assert.deepEqual(invalidTargets,[]);
  const entries=await p.locator('.scenario-links a').evaluateAll(as=>as.map(a=>({href:a.getAttribute('href'),id:a.dataset.readerContent,section:a.dataset.readerSection,label:a.textContent})));
  assert.equal(entries.length,12);
  assert.equal(new Set(entries.map(e=>e.id)).size,12);
@@ -35,7 +49,7 @@ const base=process.env.PLAYBOOK_TEST_URL||'http://127.0.0.1:8765';
  assert.equal(await p.locator('.event-suggestions a').count(),2);
  // Suggestions remain explicitly independent of evidence/priority filters.
  await open('#'+new URLSearchParams({q:'收到通知不知道怎么办',priority:'P0',evidence:'A'}));
- assert(await p.getByText('先看相关处理入口（不受高级筛选限制）').isVisible());
+ assert(await p.getByText('建议先看这些办事步骤（不受高级筛选限制）').isVisible());
  assert.equal(await p.locator('.event-suggestions a').count(),1);
  await open('#q=zzzz-no-matching-topic');
  assert.equal(await p.locator('.event-suggestions').count(),0);
@@ -127,6 +141,50 @@ const base=process.env.PLAYBOOK_TEST_URL||'http://127.0.0.1:8765';
  await legacy.getByRole('button',{name:'重新加载本页'}).click();
  await legacy.locator('.result,.empty').first().waitFor();
  assert.equal(await legacy.inputValue('#search'),'test');
+ await open();
+ // Read every page in both renderers, including those without review flags.
+ const widths=[320,390,1440], layoutErrors=[];
+ const totals={documents:0,sections:0,tasks:0,layouts:0};
+ for(const width of widths){
+  await Promise.all([p.setViewportSize({width,height:900}),np.setViewportSize({width,height:900})]);
+  for(const d of docs){
+   const [interactive,standalone]=await Promise.all([
+    p.evaluate(id=>{
+     history.replaceState(null,'','#content='+id);
+     navigate();
+     return {
+      width:document.documentElement.scrollWidth,
+      path:current,
+      ids:Array.from(document.querySelectorAll('article>section'),s=>s.id),
+      tasks:Array.from(document.querySelectorAll('article [data-task-id]'),t=>t.dataset.taskId),
+      boxes:document.querySelectorAll('article input[type=checkbox]').length
+     };
+    },d.contentId),
+    (async()=>{
+     await np.goto(base+'/read/'+d.contentId+'.html',{waitUntil:'load'});
+     return np.evaluate(()=>({
+      width:document.documentElement.scrollWidth,
+      ids:Array.from(document.querySelectorAll('article>section'),s=>s.id),
+      boxes:document.querySelectorAll('article input[type=checkbox]:disabled').length
+     }));
+    })()
+   ]);
+   assert.equal(interactive.path,d.path);
+   assert.deepEqual(interactive.ids,d.sections.map(s=>'section-'+s.id),d.path);
+   assert.deepEqual(standalone.ids,d.sections.map(s=>s.contentId),d.path);
+   assert.deepEqual(interactive.tasks,d.sections.flatMap(s=>s.taskIds),d.path);
+   assert.equal(interactive.boxes,standalone.boxes,d.path);
+   if(standalone.width>width||interactive.width>width)layoutErrors.push([d.path,width,interactive.width,standalone.width]);
+   if(width===widths[0]){
+    totals.documents++;
+    totals.sections+=standalone.ids.length;
+    totals.tasks+=interactive.tasks.length;
+   }
+   totals.layouts+=2;
+  }
+ }
+ console.log('Full reader coverage',totals);
+ assert.deepEqual(layoutErrors,[],'Whole-page overflow (path, viewport, interactive, static): '+JSON.stringify(layoutErrors));
  assert.deepEqual(errors,[]);await browser.close();
  console.log(`PASS: ${cases.length} search cases, ambiguous/filtered/empty results, twelve direct and no-JS entries, review scope parity, keyboard and responsive layouts`);
 })().catch(e=>{console.error(e);process.exit(1)});

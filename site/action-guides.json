@@ -3,7 +3,7 @@
     "key": "care",
     "section": "s-5a7faf1d1dc1",
     "title": "父母突然住院",
-    "summary": "确认病区，安排两地分工",
+    "summary": "联系病区，安排今晚谁陪护",
     "icon": "M12 2v20M2 12h20M5 5h14v14H5z"
   },
   {
@@ -17,7 +17,7 @@
     "key": "work",
     "section": "s-6da9c8e52c8d",
     "title": "失业后的医保",
-    "summary": "核对家属保障与生效日期",
+    "summary": "逐人确认医保哪天结束",
     "icon": "M3 8h18v13H3zM8 8V4h8v4M3 13h18M10 12v3h4v-3"
   },
   {
@@ -31,14 +31,14 @@
     "key": "phone",
     "section": "s-3180b787473b",
     "title": "换手机与号码",
-    "summary": "迁移验证方式，保留恢复渠道",
+    "summary": "换号后还能登录哪些账户",
     "icon": "M6 2h12v20H6zM9 5h6m-4 14h2M9 12l2 2 4-5"
   },
   {
     "key": "notice",
     "section": "s-f66aa427578c",
     "title": "收到移民补件信",
-    "summary": "辨认通知，逐项核对送达要求",
+    "summary": "查清交给谁、何时要送达",
     "icon": "M2 5h20v15H2zM2 6l10 8L22 6M2 20l7-8m13 8-7-8"
   }
 ]

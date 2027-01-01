@@ -16,12 +16,12 @@
 
 ## 已公开授予的许可
 
-本 PR 的公开提交 [`d5112dd943a67`](https://github.com/gjimzhou/US-China-Life-Playbook/commit/d5112dd943a6721ef4a5ac39e98a9aec29119111) 曾将其覆盖的原创材料标为 CC BY-NC 4.0。对该许可已覆盖的材料，本次调整不撤销其有效许可；相同材料不能仅因换了声明就取消原有非商业分享与改编权。许可条件见 [CC BY-NC 4.0 原文](https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans)及[不可撤销性说明](https://creativecommons.org/faq/#what-if-i-change-my-mind-about-using-a-cc-license)。
+早期公开提交 [`d5112dd943a67`](https://github.com/gjimzhou/US-China-Life-Playbook/commit/d5112dd943a6721ef4a5ac39e98a9aec29119111) 曾将其覆盖的原创材料标为 CC BY-NC 4.0。对该许可已覆盖的材料，本次调整不撤销其有效许可；相同材料不能仅因换了声明就取消原有非商业分享与改编权。许可条件见 [CC BY-NC 4.0 原文](https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans)及[不可撤销性说明](https://creativecommons.org/faq/#what-if-i-change-my-mind-about-using-a-cc-license)。
 
 今后新增原创表达按本次声明处理；第三方贡献或历史版本另有有效授权的，按各自授权处理，不追溯宣称全部历史内容都禁止转载。
 
 ## 贡献授权
 
-贡献者保留自己原创贡献的权利。提交内容或代码 PR，表示有权提交，并以非独占方式允许维护者为本项目审核、修改、署名展示、存储、发布、部署及生成官方离线版本；该许可持续有效，不转移著作权，也不自动许可第三方向外转载或商用。贡献中采用其他许可的材料须明确标注，维护者确认兼容后再接收。未同意本条款的旧贡献不追溯适用。
+贡献者保留自己原创贡献的权利。提交内容或代码的合并请求（PR），表示有权提交，并以非独占方式允许维护者为本项目审核、修改、署名展示、存储、发布、部署及生成官方离线版本；该许可持续有效，不转移著作权，也不自动许可第三方向外转载或商用。贡献中采用其他许可的材料须明确标注，维护者确认兼容后再接收。未同意本条款的旧贡献不追溯适用。
 
 事实纠错与来源建议仍欢迎通过 Issue 提交。无权授权的第三方长文、私人资料和来源不明素材不得作为原创贡献。今后扩大内容或代码授权范围，应先取得相应权利人的明确同意。

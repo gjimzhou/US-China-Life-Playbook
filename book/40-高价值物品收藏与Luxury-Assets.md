@@ -4,9 +4,9 @@
 
 ## 1. 区分使用、收藏与投资目的
 
-先写下购买的主要目的：日常使用、兴趣收藏，还是预期出售获利。存在二手市场不代表随时能按标价卖出；不要为了合理化消费而假设固定升值率。
+先写下购买的主要目的：日常使用、兴趣收藏，还是预期出售获利。存在二手市场不代表随时能按标价卖出；衡量购买成本时，不宜假设物品每年都会按固定比例升值。
 
-想清用途后，再决定投多少预算、怎样投保，以及是否需要日后出售。投资风险与专业人士资格可从 [美国证券交易委员会投资者教育（Investor.gov）](https://www.investor.gov/)继续了解与核对。
+想清用途后，再决定预算、怎样投保，以及是否需要日后出售。投资风险与专业人士资格可从 [美国证券交易委员会投资者教育（Investor.gov）](https://www.investor.gov/)继续了解与核对。
 
 ---
 
@@ -14,39 +14,39 @@
 
 记录类别、制作者、型号、序列号、购买日期、卖方、价格、凭证、照片、附件、估价与保险情况。清单只放在受保护的私人位置，公开仓库只留空白模板。
 
-**清单工具：** [NAIC：家庭财物清单](https://content.naic.org/consumer/home-inventory)；其用途是帮助理赔和更新财产记录，不要求把敏感序列号公开上传。
+**清单工具：** [美国全国保险专员协会（NAIC）：家庭财物清单](https://content.naic.org/consumer/home-inventory)；其用途是帮助理赔和更新财产记录，不要求把敏感序列号公开上传。
 
 ---
 
 ## 3. 证明材料另存一份
 
-物品与唯一纸质发票不要成为同一次火灾或盗窃的共同损失。保留清晰的数字副本和必要异地备份，确认有权限的家人在需要时能找到。
+如果纸质发票只有一份，尽量与物品分开保管，以免发生火灾或盗窃时同时丢失。保留清晰的电子副本，必要时异地备份，并确认获授权的家人在需要时能找到。
 
-**准备参考：** [NAIC：家庭财物清单](https://content.naic.org/consumer/home-inventory) · [FEMA：紧急财务资料包](https://www.ready.gov/financial-preparedness)。
+**准备参考：** [NAIC：家庭财物清单](https://content.naic.org/consumer/home-inventory) · [美国联邦紧急事务管理局（FEMA）：紧急财务资料包](https://www.ready.gov/financial-preparedness)。
 
 ---
 
-## 4. 逐项问保险保障
+## 4. 逐项确认保单如何承保和赔付
 
-不要从住房保险总保额推断每件珠宝都获足额保障。请经纪按保单回答下表，并指出具体条款。
+不要从住房保险总保额推断每件珠宝都获足额保障。请经纪根据保单逐项回答表中的问题，并指出具体条款。
 
 **继续看：** [NAIC：房屋与租客保险中的贵重物品保障](https://content.naic.org/article/consumer-insight-homeowners-and-renters-insurance) · [NAIC：贵重首饰与礼物如何投保](https://content.naic.org/article/consumer-insight-learn-how-insure-expensive-jewelry-gifts) · [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)。
 
 | 要问的问题 | 需要确认的内容 |
 |---|---|
-| 如何列保 | 逐件列明（Scheduled）还是合并额度（Blanket） |
-| 如何赔付 | 约定价值（Agreed Value）、重置成本（Replacement Cost）或其他基础 |
+| 怎样投保 | 逐件列明（scheduled）还是多件共用一个限额（blanket） |
+| 如何赔付 | 约定价值（Agreed Value）、重置成本（Replacement Cost）或其他赔付依据 |
 | 什么损失受保 | 盗窃、意外损坏、原因不明的遗失及除外责任 |
 | 哪里受保 | 家中、旅行、运输、异地仓储和借出 |
-| 有哪些条件 | 自付额、估价文件、成对物品、新购物品与保管要求 |
+| 有哪些条件 | 免赔额、估价文件、成对物品、新购物品与保管要求 |
 
 ---
 
-## 5. 自担损失也应是明确决定
+## 5. 哪些损失可以自行承担
 
 评估单件损失及同一地点全部损失对现金流的影响。能够承受经济损失，不等于能补回纪念意义；可以选择少带、分散存放或投保，而不必为所有东西购买相同保障。
 
-**本项目实务建议：** 这是自行承担损失 / 集中风险的家庭判断，不存在统一保额公式。实际保险结构与州监管入口见 [NAIC：消费者保险资料](https://content.naic.org/consumer)。
+**本项目实务建议：** 保额可按家庭能承受的损失确定。保险产品与州监管资料见 [NAIC：消费者保险资料](https://content.naic.org/consumer)。
 
 ---
 
@@ -54,23 +54,23 @@
 
 保险、出售、捐赠、离婚或遗产使用的估价可能有不同标准。请估价人说明用途、日期、方法和资格，不把商家的零售重置估价直接当成可成交市价。涉及报税或诉讼时，先让相应专业人士明确报告要求。
 
-**税务估价入口：** [捐赠财产估值指南（IRS Publication 561）](https://www.irs.gov/publications/p561) · [IRS：非现金慈善捐赠表（Form 8283）](https://www.irs.gov/forms-pubs/about-form-8283) · [IRS：非现金慈善捐赠表说明（Form 8283）](https://www.irs.gov/instructions/i8283)。这些规则针对慈善捐赠，不是保险估价或离婚估价的通用标准。
+**税务估价入口：** [美国国税局（IRS）捐赠财产估值指南（Publication 561）](https://www.irs.gov/publications/p561) · [IRS：非现金慈善捐赠表（Form 8283）](https://www.irs.gov/forms-pubs/about-form-8283) · [IRS：非现金慈善捐赠表说明（Form 8283）](https://www.irs.gov/instructions/i8283)。这些规则针对慈善捐赠，不是保险估价或离婚估价的通用标准。
 
 ---
 
-## 7. 区分标价与可得金额
+## 7. 区分标价与出售净收入
 
 原价、经销商挂牌价、拍卖落槌价、出售净收入和保险估值是不同数字。清单注明价格来源与日期；调整保额前与经纪确认，不机械沿用购买价格。
 
-**本项目实务建议：** 这里是在区分估价目的，不声明某一价格一定代表“真实价值”。慈善捐赠用途另按 [捐赠财产估值指南（IRS Publication 561）](https://www.irs.gov/publications/p561)，保险用途回到实际保险公司 / 估价要求。
+**本项目实务建议：** 慈善捐赠估值可查阅[捐赠财产估值指南（IRS Publication 561）](https://www.irs.gov/publications/p561)，保险估价则要向承保公司确认要求。
 
 ---
 
-## 8. 保存来源与附件
+## 8. 保存来源凭证和原配附件
 
 发票、鉴定证书、来源记录（Provenance）、原配附件和进出口文件有助于解释物品历史。记录缺失情况，不为提高售价编造完整来源。
 
-**在美国发现艺术品被盗。** 按[美国联邦调查局（FBI）的艺术品失窃指引](https://www.fbi.gov/investigate/transnational-organized-crime/art-crime)，立即联系当地警方，保护现场，别让人挪动物件。记录最后一次见到作品的时间和此后现场发生的事，把作品照片、特征描述和相关文件交给警方。
+**在美国发现艺术品被盗。** 按[美国联邦调查局（FBI）的艺术品失窃指引](https://www.fbi.gov/investigate/transnational-organized-crime/art-crime)，立即联系当地警方，保护现场，避免移动现场物品。记录最后一次见到作品的时间和此后现场发生的事，把作品照片、特征描述和相关文件交给警方。
 
 在[美国被盗艺术品数据库（National Stolen Art File）](https://artcrimes.fbi.gov/)可以查找执法机构报送的失窃记录。查询无结果时，仍要核对来源和流转凭证。
 
@@ -80,7 +80,7 @@
 
 保存维修机构、日期、项目、替换零件、保修和前后照片。未来转售或理赔时，能够区分原始状态与后续改动。
 
-**本项目实务建议：** 维修档案是来源与流转记录 / 物品状态记录的一部分；具体品牌是否要求授权维修、维修是否影响质保或转售，回到制造商和交易平台规则。
+**本项目实务建议：** 查阅制造商和交易平台的规定，确认是否必须交给授权维修点处理，以及维修会不会影响保修或转售。
 
 ---
 
@@ -88,29 +88,29 @@
 
 拍摄外观与识别标记，取得详细收件凭证，问清运输保障、维修授权、旧件归还和无法修复的处理。稀有物品的更换、抛光或修复先确认对价值的可能影响。
 
-**本项目实务建议：** 送修前的物品状态记录与书面收件凭证用于减少交接争议；维修授权、运输责任和质保以实际维修中心或承运人条款为准。
+**本项目实务建议：** 维修授权、运输责任和质保以实际维修中心或承运人条款为准。
 
 ---
 
-**物品送到另一国维修，收回来才算交接完成**
+**跨境送修后，收回物品时怎样验收？**
 
-发出前记录型号、序列号、外观、附件和故障，取得维修方收件地址、估价／检测费、可做范围、未经同意不得追加的项目及退回方式。向保险方和实际承运人分别核对运输及维修期间的保障，按下文海关要求确认申报，不把“旧物送修”自行写成免税理由。
+发出前记录型号、序列号、外观、附件和故障，取得维修方收件地址、估价或检测费、可维修的范围、未经同意不得追加的项目及退回方式。向保险方和实际承运人分别核对运输及维修期间的保障，按下文海关要求确认申报，不把“旧物送修”自行写成免税理由。
 
-发出后保存运单与维修方签收，等待检测报价再按约批准；换件、延期或转交其他维修点时要求新的书面说明。返程前取得维修项目与费用、替换零件及运输文件，交收件人核对申报资料。收到后检查身份、配件和状态，保留开箱记录；有损坏或差异按实际合同／保险通知期限提出，不只凭物流显示送达就关闭任务。
+发出后保存运单和维修方的签收记录。收到检测报价后再按约定批准维修。换件、延期或转交其他维修点时，请对方重新出具书面说明。寄回前，取得维修明细、费用、替换零件清单和运输文件，交收件人核对申报资料。收货时核对型号、序列号、配件和物品状态，保留开箱记录。发现损坏或不符时，在合同或保单规定的期限内通知相应机构。
 
 ## 11. 运输申报价值不等于足额保险
 
-向承运人和保险人分别核对责任上限、物品除外、包装、签收、途中保障和索赔期限。发货前明确由谁承担风险、保存什么证据；追踪显示“已送达”不能解决全部争议。
+向承运人和保险人分别核对责任上限、哪些物品不在保障范围内、包装、签收、途中保障和索赔期限。发货前明确由谁承担风险、保存什么证据；追踪显示“已送达”不能解决全部争议。
 
-**操作原则：** 使用实际承运人的官方申报价值、禁运物品或索赔页面核对，而不是第三方攻略；同时向自己的保险公司书面确认运输保障。不同承运人的“申报价值”不应自动理解为独立保险。可先从 [USPS：邮寄保险与附加服务](https://www.usps.com/ship/insurance-extra-services.htm)理解“邮政责任 / 额外保障”和独立保险不是同一概念；FedEx / UPS 等则必须看各自当前条款。
+**核对承运条款：** 查阅承运人公布的申报价值、禁运物品及索赔规定，并向自己的保险公司索取运输保障的书面确认。申报价值本身不等于另行投保。通过邮局寄送时，可查阅[美国邮政署（USPS）：邮寄保险与附加服务](https://www.usps.com/ship/insurance-extra-services.htm)。使用 FedEx、UPS 等其他承运人时，须查各自的现行条款。
 
 ---
 
-## 12. 旅行存放按实际条件选择
+## 12. 旅行时如何保管贵重物品
 
 酒店保险箱、前台寄存或随身携带都不是绝对安全。结合物品大小、行程、保单要求和可接受损失决定是否携带，保存寄存凭证，避免实时公开存放位置。
 
-**本项目实务建议：** 不存在统一的“最佳存放方式”；先核对保险公司的旅行或异地存放条款、酒店书面保管条件和当地风险，再决定是否携带。
+**本项目实务建议：** 出发前还要核对保单的旅行或异地存放条款、酒店的书面保管条件和当地风险。
 
 ---
 
@@ -118,7 +118,7 @@
 
 贵重小件若能合法、安全随身携带，通常更容易自行看管；但仍需遵守安检与航空公司要求。必须托运时，核对承运及保险保障，拍照并保存交接凭证。
 
-**美国安检入口：** [TSA：安检可携带物品查询](https://www.tsa.gov/travel/security-screening/whatcanibring/all)；航空公司对托运行李中贵重物品的责任限制另查实际承运航空公司的当前运输合同。
+**美国安检入口：** [美国运输安全管理局（TSA）：安检可携带物品查询](https://www.tsa.gov/travel/security-screening/whatcanibring/all)；航空公司对托运行李中贵重物品的责任限制另查实际承运航空公司的当前运输合同。
 
 ---
 
@@ -126,15 +126,15 @@
 
 **证据等级：A · 优先级：P2**
 
-美国海关的个人物品登记表（Form 4457）可用于符合条件、有序列号或其他永久独特标记的外国来源物品。法规要求向海关人员出示物品与未签名表格办理核验；不是自行填表就完成登记。出发前向办理口岸确认安排。
+美国海关与边境保护局（CBP）的个人物品登记表（Form 4457）适用于符合条件且有序列号或其他永久性识别标记的外国来源物品。按规定，出发前须携物品和未签名的表格到海关办事处，由海关人员核对并签署。
 
-**直接办理 / 原文：** [CBP：Form 4457 官方 landing page](https://www.cbp.gov/document/forms/form-4457-certificate-registration-personal-effects-taken-abroad?language_content_entity=en)（页面内提供当前 PDF） · [CBP：离美前办理个人物品登记](https://www.help.cbp.gov/s/article/Article1833) · [个人物品出境登记法规（19 CFR 148.1）](https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-A/section-148.1)。当前 CBP 说明要求出发前把物品带到美国海关办事处，由官员核对并签署；表格本身不是自行下载、填完就生效。办理前向实际美国海关口岸确认地点、时间和是否需预约。
+**直接办理 / 原文：** [CBP：个人物品登记表（Form 4457）下载页](https://www.cbp.gov/document/forms/form-4457-certificate-registration-personal-effects-taken-abroad?language_content_entity=en)（页面内提供当前 PDF） · [CBP：离美前办理个人物品登记](https://www.help.cbp.gov/s/article/Article1833) · [个人物品出境登记法规（19 CFR 148.1）](https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-A/section-148.1)。办理前向实际美国海关口岸确认地点、时间和是否需预约。
 
 ---
 
-## 15. 境外维修另看海关处理
+## 15. 境外维修或改装后如何向海关申报
 
-原有物品在境外维修或改装，不能仅凭旧购买证明排除税务问题。第148.31条对维修改装与旅途中使用磨损附带维修作了区分。保存工单和费用，向海关说明，不自行推定全部免税。
+原有物品在境外维修或改装，不能仅凭旧购买证明排除税务问题。第148.31条区分一般维修或改装与旅途中因使用磨损而附带进行的维修。保存工单和费用，向海关说明，不自行推定全部免税。
 
 **官方原文：** [境外维修与改装申报法规（19 CFR 148.31）](https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D/section-148.31) · [CBP：海关税费说明](https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information)。
 
@@ -154,27 +154,27 @@
 
 申报与是否缴税是两件事。CBP 于 2026-02-27 更新的消费者指引说明，返美的美国居民的个人免税额度 **多数情况为 800 美元**，但根据访问地区等因素也可能是 200 或 1,600 美元。常见 800 美元免税额度还要求物品用于本人 / 家庭或赠礼、随本人携带、已向 CBP 申报，通常境外停留至少 48 小时，并且过去 30 天未使用全部或部分免税额度；墨西哥、美属维尔京群岛等存在特定例外。
 
-所以不要把“$800”背成无条件规则，更不要把“低于 $800”理解为不用申报。境外购买、获赠、修理 / 改装和需要申报的受限制物品，都先如实说明，由 CBP 判断具体免税额度与关税。
+即使总价低于 $800，也要按要求如实申报境外购买、获赠、修理或改装的物品，以及须申报的受限制物品。具体免税额度和关税由 CBP 判断。
 
 **继续看：** [CBP：个人免税额度指引（2026-02-27更新）](https://www.help.cbp.gov/s/article/Article-1402?language=en_US) · [CBP：海关税费说明](https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information) · [个人入境物品海关法规（19 CFR Part 148）](https://www.ecfr.gov/current/title-19/chapter-I/part-148)。
 
 ---
 
-## 18. 酒类携带逐项确认
+## 18. 携带酒类入境前要核对哪些规定
 
 出发前向美国海关、入境州酒类主管机构及航空公司核对年龄、数量、税费、个人或商业用途、携带与运输要求。
 
-CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使用且不违反入境州法律时，**一升酒类饮品通常可包含在个人免税额度内**。超过这一免税数量并不自动等于禁止携带：额外酒类可能需要缴海关关税与国内税；联邦层面并没有为所有自用酒类设一个统一绝对数量上限，但异常大量可能使 CBP 判断为商业用途，并触发许可或正式报关等要求。州法还可能比联邦规则更严格。
+根据 CBP 现行指引，返美居民年满 21 岁、所带酒类仅供本人使用且不违反入境州法律时，**一升酒类饮品通常可包含在个人免税额度内**。超过这一免税数量并不自动等于禁止携带：额外酒类可能需要缴海关关税与国内税；联邦层面并没有为所有自用酒类设一个统一绝对数量上限，但携带量异常大时，CBP 可能认定为商业用途，要求提供许可证或办理正式报关手续。州法还可能比联邦规则更严格。
 
-因此本章不把“一升”写成携带总量上限，也不提供通用于所有口岸的酒类数量表。中国出入境、航空运输与目的地规则也需另外核对。
+中国出入境、航空运输和目的地的要求须分别核对。
 
-**美国入口：** [CBP：携带自用酒类入境美国](https://www.help.cbp.gov/s/article/Article-1395?language=en_US) · [CBP：自用酒类进口要求](https://www.help.cbp.gov/s/article/Article-1403?language=en_US) · [CBP：海关税费说明](https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information)。州 ABC 规则仍需另查。
+**美国入口：** [CBP：携带自用酒类入境美国](https://www.help.cbp.gov/s/article/Article-1395?language=en_US) · [CBP：自用酒类进口要求](https://www.help.cbp.gov/s/article/Article-1403?language=en_US) · [CBP：海关税费说明](https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information)。另查入境州的酒类管制（ABC）规定。
 
 ---
 
 ## 19. 酒类收藏保留储存记录
 
-按具体酒类的保存要求管理温度、光照、振动和环境，记录购入与转移历史。设置适合储存设施的故障提醒和断电处置，不把标签完整当作储存状态可靠的证明。
+按具体酒类的保存要求管理温度、光照、振动和环境，记录购入与转移历史。为储存设施设置故障提醒，安排断电时的应对措施，不把标签完整当作储存状态可靠的证明。
 
 **本项目实务建议：** 葡萄酒等收藏没有一套适用于所有产品和设施的政府储存参数；以生产商或专业储存设施的书面要求、设备说明和实际保险条件为准。
 
@@ -188,11 +188,11 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 ---
 
-## 21. 艺术品重视状态与搬运
+## 21. 记录艺术品状态，安排包装和搬运
 
 记录作品、尺寸、来源、状态、装裱、安装和运输历史。脆弱、体积大或价值重大的作品，可请熟悉该类作品的搬运或保护人员评估；先确定包装、环境和交接责任。
 
-**保存参考：** [史密森尼美国艺术博物馆：藏品养护与专业修复](https://americanart.si.edu/research/my-art/care)提供藏品保存的一般入口；高价值作品的包装、安装和运输仍应由熟悉该媒介的专业人员按具体物品状态 处理。
+**保存参考：** [史密森尼美国艺术博物馆：藏品养护与专业修复](https://americanart.si.edu/research/my-art/care)介绍藏品保存的一般方法；高价值作品的包装、安装和运输仍应由熟悉该媒介的专业人员根据作品现状安排。
 
 ---
 
@@ -200,7 +200,7 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 独立查看卖方历史、鉴定范围、退货条件、付款保护和所有权说明。所谓鉴定保障覆盖什么、谁受理争议，应有明确文件；异常低价不能代替核验。
 
-**消费者入口：** [FTC：网上购物](https://consumer.ftc.gov/articles/online-shopping) · [联邦贸易委员会诈骗举报（FTC ReportFraud）](https://reportfraud.ftc.gov/)；涉及奢侈品真伪还应查品牌、平台或独立鉴定服务的书面保证与争议处理条款。
+**消费者入口：** [美国联邦贸易委员会（FTC）：网上购物](https://consumer.ftc.gov/articles/online-shopping) · [联邦贸易委员会诈骗举报（FTC ReportFraud）](https://reportfraud.ftc.gov/)；涉及奢侈品真伪还应查品牌、平台或独立鉴定服务的书面保证与争议处理条款。
 
 ---
 
@@ -208,7 +208,7 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 疑似侵权、来源不明或可能涉及受保护材料的物品，先核对交易及进出口限制，再决定是否购买或携带。
 
-**查限制：** [CBP：禁止与限制入境物品](https://www.help.cbp.gov/s/article/Article-1931?language=en_US) · [CBP：商标限制的个人自用例外](https://www.help.cbp.gov/s/article/Article1858?language=en_US) · [U.S. Fish & Wildlife Service：象牙规定常见问题](https://www.fws.gov/frequently-asked-questions-about-elephant-ivory)。受保护动物材料、象牙、皮革、珊瑚等不能按普通奢侈品规则推断。
+**查限制：** [CBP：禁止与限制入境物品](https://www.help.cbp.gov/s/article/Article-1931?language=en_US) · [CBP：商标限制的个人自用例外](https://www.help.cbp.gov/s/article/Article1858?language=en_US) · [美国鱼类及野生动物管理局（U.S. Fish & Wildlife Service）：象牙规定常见问题](https://www.fws.gov/frequently-asked-questions-about-elephant-ivory)。受保护动物材料、象牙、皮革、珊瑚等不能按普通奢侈品规则推断。
 
 ---
 
@@ -216,7 +216,7 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 分享收藏时遮去序列号、地址、保单与钥匙信息。旅行结束后再发布行程照片，是可选择的简单做法；不要同时公开空房时间与完整收藏位置。
 
-**安全参考：** [FTC：保护个人信息与数据](https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers)；“延迟发布旅行照片”属于本项目降低实时暴露的可选做法。
+**安全参考：** [FTC：保护个人信息与数据](https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers)。
 
 ---
 
@@ -228,19 +228,19 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 ---
 
-## 26. 安排合法的备用访问
+## 26. 本人无法取用藏品时，谁有权代办
 
-指定人员需要知道记录在哪里、何时有权访问、如何取得帮助。密码与钥匙的获取能力不等于法律权限；与[失能及遗产规划](10-Estate-Planning与失能.md)一同安排。
+指定人员需要知道记录在哪里、何时有权访问、如何取得帮助。知道密码或拿到钥匙，并不意味着有权取用物品；与[失能及遗产规划](10-Estate-Planning与失能.md)一同安排。
 
-**权限参考：** [CFPB：授权委托书是什么](https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/) · [CFPB：代他人管理财务](https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/)。
+**权限参考：** [美国消费者金融保护局（CFPB）：授权委托书是什么](https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/) · [CFPB：代他人管理财务](https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/)。
 
 ---
 
-## 27. 紧急原件不要只有难取的一份
+## 27. 急需的证件和原件放在保管箱里，家人能否取到
 
 护照、遗嘱原件或紧急资金若仅存于本人控制的银行保管箱，失能或死亡后可能不便及时取得。向银行与律师核对访问手续，安排合法可用的替代路径，不默认家属持钥匙就能开箱。
 
-**本项目实务建议：** 银行保管箱的访问权取决于州法、账户合同和授权文件；不要把“有钥匙”当成法律权限。失能授权参考 [CFPB：授权委托书是什么](https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/)。
+**本项目实务建议：** 银行保管箱的访问权取决于州法、账户合同和授权文件。失能授权参考 [CFPB：授权委托书是什么](https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/)。
 
 ---
 
@@ -256,15 +256,15 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 向经销商或拍卖行索取费用明细，区分卖方佣金、买方佣金、运输、保险、摄影、撤拍及税费。明确哪些从自己的款项扣除，比较净收入与到账时间，而不是只比较落槌价。
 
-**本项目实务建议：** 比较出售收入应使用实际卖方协议或寄售条款计算净到账，不用公开落槌价推断自己的到账金额。税务处理按资产和持有情况另行核对。
+**本项目实务建议：** 按卖方协议或寄售条款计算实际到账金额。税务处理按资产和持有情况另行核对。
 
 ---
 
-## 30. 遗产安排包含实物
+## 30. 把实物收藏纳入遗产安排
 
 让合法执行人能够找到清单、来源文件和专业联系人，说明重要纪念物品的分配意愿。涉及多人继承时，提前考虑估价与公平分配方法，并让律师确认表达意愿的文件是否有效。
 
-**继续看：** [NIH MedlinePlus：重要事务整理清单](https://magazine.medlineplus.gov/multimedia/getting-your-affairs-in-order-checklist) · [遗属、遗产执行人与管理人税务指南（IRS Publication 559）](https://www.irs.gov/publications/p559)；物品分配效力仍按州法和遗产规划文件确认。
+**继续看：** [美国国立卫生研究院（NIH）MedlinePlus：重要事务整理清单](https://magazine.medlineplus.gov/multimedia/getting-your-affairs-in-order-checklist) · [遗属、遗产执行人与管理人税务指南（IRS Publication 559）](https://www.irs.gov/publications/p559)；物品分配效力仍按州法和遗产规划文件确认。
 
 ---
 
@@ -272,7 +272,7 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 记录日期、物品、双方及是否真正转移所有权，移交必要凭证并调整保险。重大或跨境赠与的申报、计税基础及继承影响，请税务与法律专业人士分别核对。
 
-**税务入口：** [IRS：赠与税常见问题](https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes) · [IRS：遗产税与赠与税](https://www.irs.gov/businesses/small-businesses-self-employed/estate-and-gift-taxes) · [遗属、遗产执行人与管理人税务指南（IRS Publication 559）](https://www.irs.gov/publications/p559)（继承与 estate administration）。
+**税务入口：** [IRS：赠与税常见问题](https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes) · [IRS：遗产税与赠与税](https://www.irs.gov/businesses/small-businesses-self-employed/estate-and-gift-taxes) · [遗属、遗产执行人与管理人税务指南（IRS Publication 559）](https://www.irs.gov/publications/p559)（继承与遗产管理）。
 
 ---
 
@@ -280,7 +280,7 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 借给朋友、交给商家寄售或送展，可能改变保管人与风险条件。书面约定期限、状态、运输和损坏处理，并让保险人确认对应情形。
 
-**本项目实务建议：** 出借、寄售或展览会改变占有和风险分担；先取得书面协议，再向保险公司确认异地、运输或寄售保障。州保险监管入口见 [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)。
+**本项目实务建议：** 核对保单是否涵盖异地存放、运输和寄售期间的风险。州保险监管入口见 [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)。
 
 ---
 
@@ -296,23 +296,23 @@ CBP 当前指引的一般返美居民规则是：年满 21 岁、仅供个人使
 
 ---
 
-## 34. 年度复查与事件更新
+## 34. 每年及物品变动时更新清单
 
 - [ ] 核对物品实际状态、清单与凭证。
 - [ ] 检查保额、保障范围及是否需要重估。
 - [ ] 安排必要维修与储存设施检查。
 - [ ] 更新新购、出售、赠与和异地存放记录。
-- [ ] 确认合法备用访问与继承安排。
+- [ ] 已确认本人无法处理时谁有权取用物品，并核对继承安排。
 
 购买、搬家或借出重大物品时及时更新，不必等到年底。
 
-**复查参考：** [NAIC：家庭财物清单](https://content.naic.org/consumer/home-inventory)；保险变更或新增物品后同时向实际保险公司 核对列明限额或估价要求。
+**复查参考：** [NAIC：家庭财物清单](https://content.naic.org/consumer/home-inventory)；保险变更或新增物品后向保险公司核对逐件列明的限额及估价要求。
 
 ---
 
-## 35. 管理做到能证明、能交接
+## 35. 怎样证明物品归属并安排交接
 
-先做好私人清单、来源备份、实际保险核对与合法访问，再按收藏规模增加服务。目的在于减少无法说明和无法交接的问题，不是把兴趣收藏变成不断增加的管理负担。
+可以先列一份私人清单，备份来源凭证，核对保险范围和取用权限。收藏规模扩大后，再考虑是否需要估价、专业保管或其他服务。
 
 **延伸阅读：** [方法论](../METHODOLOGY.md)与[年度复查](32-年度Household-Review.md)。
 

@@ -1,6 +1,6 @@
 # 网络与身份安全事件清单
 
-适用于设备丢失、邮箱入侵、号码被转移、账户接管、身份盗用及转账诈骗。先通过独立取得的官方入口控制正在发生的损失，再恢复与留证。详见[第15章](../book/15-网络安全与身份盗窃.md)和[第16章](../book/16-银行信用卡消费者纠纷与诈骗.md)。
+适用于设备丢失、邮箱入侵、号码被转移、账户接管、身份盗用及转账诈骗。先通过独立取得的官方入口控制正在发生的损失，再恢复账户并保存证据。详见[第15章](../book/15-网络安全与身份盗窃.md)和[第16章](../book/16-银行信用卡消费者纠纷与诈骗.md)。
 
 > 公开版本仅为空白模板。实际资料请保存在受保护的私人位置。下列顺序是整理建议；具体期限以法律、合同、计划文件及机构通知为准。
 
@@ -12,47 +12,47 @@
 - [ ] 联系运营商保护号码与电话卡，核对暂停服务是否影响后续恢复。
 - [ ] 检查主要邮箱、密码管理器、金融账户和手机钱包的登录状态。
 - [ ] 必要时按厂商说明远程抹除，先评估备份与证据；不要因陌生“找回手机”消息交出密码。
-- [ ] 恢复新设备和认证方式，撤销旧设备会话，按情况报警或联系保险。
+- [ ] 在新设备上恢复数据和身份验证，退出旧设备上的登录会话，视情况报警或联系保险公司。
 
-**直接入口：** [Apple：iPhone或iPad遗失、被盗后的处理](https://support.apple.com/en-us/120837) · [Google：设备查找中心](https://support.google.com/android/answer/6160491) · [FTC：手机卡转移诈骗](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself)。
+**直接入口：** [Apple：iPhone或iPad遗失、被盗后的处理](https://support.apple.com/en-us/120837) · [Google：设备查找中心](https://support.google.com/android/answer/6160491) · [美国联邦贸易委员会（FTC）：手机卡转移诈骗](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself)。
 
 ## 主要邮箱被入侵
 
-- [ ] 在可信设备改密码并启用合适的多因素认证，撤销陌生会话。
+- [ ] 在可信设备上修改密码，启用合适的多因素认证（multi-factor authentication，MFA），终止无法识别的登录会话。
 - [ ] 检查恢复邮箱／电话、转发规则、过滤规则、应用专用密码及已连接应用。
-- [ ] 检查已发送、已删除邮件及被触发的账户重置。
+- [ ] 检查已发送、已删除邮件及账户重置记录。
 - [ ] 通知受影响的金融等机构，核对异常操作；保存邮件与安全通知。
 
 ## 号码疑似被转移
 
-突然无信号、收到不认识的号码迁移通知或验证码异常时：
+手机突然失去信号、收到本人未申请的号码转移通知或验证码异常时，可按以下步骤处理。
 
 - [ ] 从其他通信渠道联系运营商反欺诈部门，核对号码状态。
-- [ ] 保护主要邮箱和金融账户，告知可能存在号码接管。
-- [ ] 恢复号码后更新运营商安全码与可用的转出锁。
+- [ ] 保护主要邮箱和金融账户，告知相关服务商自己的号码可能已被他人接管。
+- [ ] 恢复号码后更新运营商安全码，并在运营商提供号码转出锁定功能时更新相关设置。
 - [ ] 检查依赖短信的恢复路径，保留案件号。
 
 ## 信用与身份盗用
 
 - [ ] 通过[身份盗用举报与恢复（IdentityTheft.gov）](https://www.identitytheft.gov/)制定恢复步骤。
-- [ ] 分别处理三家信用机构的信用冻结；在线或电话申请时，记录提交时间，并确认信用机构是否在通常的**1个营业日内**完成冻结。
-- [ ] 需要临时解冻时，只对实际会查报告的信用机构操作；在线或电话解冻通常应在**1小时内**生效，办完后重新冻结。
+- [ ] 分别处理三家信用报告机构的信用冻结（credit freeze）；在线或电话申请时，记录提交时间，并确认信用机构是否在通常的**1个营业日内**完成冻结。
+- [ ] 需要临时解冻时，先确认对方会向哪家机构查询信用报告，只向该机构申请解冻；在线或电话解冻通常应在**1小时内**生效，办完后重新冻结。
 - [ ] 如怀疑身份盗用，可另加初始欺诈警报（Initial Fraud Alert，通常**1年**）；已有身份盗用报告的受害者可评估延长欺诈警报（Extended Fraud Alert，通常**7年**）。
 - [ ] 通过AnnualCreditReport.com核对三家全国性信用机构的报告，并对冒名账户提出异议；当前每家报告最多可**每周免费取得一次**。信用报告不等于信用分数，不需要购买付费监测才能取得法定免费报告。
-- [ ] 报告错误同时向信用报告机构（CRA）和信息提供方提交具体异议并保存证据。信用报告机构一般**30天**调查，特定情形可到**45天**，完成后通常**5个营业日**内通知结果；不要因为正在等信息提供方回信就错过向信用报告机构提出异议。
-- [ ] 如果准备向消费者金融保护局（CFPB）投诉“信用报告不准确或不完整”，先确认已经直接向信用报告机构提出异议；通常等异议处理结束或已经过去**45天**再走该投诉入口。
-- [ ] 涉及税务身份风险时核对身份保护个人识别码（IP PIN）安排；如已加入，使用**提交当年**的有效识别码，包括当年提交的往年或修正联邦税表。持续加入者每年取得新码；一次性加入者年末自动退出。
+- [ ] 发现报告有误时，同时向信用报告机构（credit reporting agency，CRA）和信息提供方提交具体异议并保存证据。信用报告机构的调查期一般为**30天**，特定情形下可延至**45天**，完成后通常**5个营业日**内通知结果；不要因为正在等信息提供方回信就错过向信用报告机构提出异议。
+- [ ] 如果准备向美国消费者金融保护局（CFPB）投诉“信用报告不准确或不完整”，先确认已经直接向信用报告机构提出异议；通常等异议处理结束或已经过去**45天**再通过该渠道投诉。
+- [ ] 涉及税务身份风险时核对身份保护码（IP PIN）安排；如已加入，使用**提交当年**的有效识别码，包括当年提交的往年或修正联邦税表。持续加入者每年取得新码；一次性加入者年末自动退出。
 - [ ] 保存每家机构的案件号、材料清单与截止日。
 
-**直接入口：** [FTC：信用冻结与欺诈警示](https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts) · [FTC：信用冻结与解除的时限](https://consumer.ftc.gov/articles/understanding-your-credit) · [Equifax：信用冻结](https://www.equifax.com/personal/credit-report-services/credit-freeze/) · [Experian：信用冻结](https://www.experian.com/freeze/center.html) · [TransUnion：信用冻结](https://www.transunion.com/credit-freeze) · [身份盗用举报与恢复（IdentityTheft.gov）](https://www.identitytheft.gov/) · [免费信用报告官方入口（AnnualCreditReport.com）](https://www.annualcreditreport.com/index.action) · [境外访问失败后的电话／邮寄申请](../book/15-网络安全与身份盗窃.md#7-冻结与欺诈警示的办理方式不同) · [CFPB：信用报告错误的争议处理（2026年9月2日复核）](https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/) · [CFPB 投诉首页](https://www.consumerfinance.gov/complaint/) · [信用报告投诉的前置条件](https://files.consumerfinance.gov/f/documents/cfpb_spring-2026-semi-annual-report.pdf_202610.pdf#page=7) · [IRS：申请身份保护码](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin) · [IRS：身份保护码常见问题](https://www.irs.gov/identity-theft-fraud-scams/frequently-asked-questions-about-the-identity-protection-personal-identification-number-ip-pin)。
+**直接入口：** [FTC：信用冻结与欺诈警示](https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts) · [FTC：信用冻结与解除的时限](https://consumer.ftc.gov/articles/understanding-your-credit) · [Equifax：信用冻结](https://www.equifax.com/personal/credit-report-services/credit-freeze/) · [Experian：信用冻结](https://www.experian.com/freeze/center.html) · [TransUnion：信用冻结](https://www.transunion.com/credit-freeze) · [身份盗用举报与恢复（IdentityTheft.gov）](https://www.identitytheft.gov/) · [免费信用报告官方入口（AnnualCreditReport.com）](https://www.annualcreditreport.com/index.action) · [境外访问失败后的电话／邮寄申请](../book/15-网络安全与身份盗窃.md#7-冻结与欺诈警示的办理方式不同) · [CFPB：信用报告错误的争议处理（2026年9月2日复核）](https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/) · [CFPB 投诉首页](https://www.consumerfinance.gov/complaint/) · [信用报告投诉的前置条件](https://files.consumerfinance.gov/f/documents/cfpb_spring-2026-semi-annual-report.pdf_202610.pdf#page=7) · [美国国税局（IRS）：申请身份保护码](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin) · [IRS：身份保护码常见问题](https://www.irs.gov/identity-theft-fraud-scams/frequently-asked-questions-about-the-identity-protection-personal-identification-number-ip-pin)。
 
 ## 银行或证券账户被接管
 
 - [ ] 用账单、官方应用或已知网址取得反欺诈电话，不使用可疑消息中的号码。
-- [ ] 要求保护访问、停止待处理交易或尝试追回款项；不能保证成功。
+- [ ] 请机构限制未经授权的访问、停止待处理的交易或尝试追回款项，结果无法保证。
 - [ ] 安全保存交易编号、收款信息及通知，索取书面争议受理凭证。
 - [ ] 更新凭证并撤销陌生设备，同时保护邮箱和手机号。
-- [ ] 重大损失按情况联系律师、执法及适用保险；不等待其他机构办结才联系银行。
+- [ ] 损失重大时，视情况联系律师、执法机构及相关保险公司；不等待其他机构办结才联系银行。
 
 **投诉 / 报案：** [CFPB：提交消费者投诉](https://www.consumerfinance.gov/complaint/) · [联邦贸易委员会诈骗举报（FTC ReportFraud）](https://reportfraud.ftc.gov/) · [联邦调查局网络犯罪举报（FBI IC3）](https://www.ic3.gov/)。
 
@@ -61,7 +61,7 @@
 - [ ] 立即联系汇出银行反欺诈部门，请求拦截或追索并协调收款银行。
 - [ ] 保存汇款确认、邮件原文与聊天记录。
 - [ ] 向[联邦调查局网络犯罪举报（FBI IC3）](https://www.ic3.gov/)报告，保留提交凭证。
-- [ ] 通知适用保险与专业人士，查明邮箱或流程是否被入侵。
+- [ ] 通知相关保险公司和专业人士，查明邮箱或汇款流程是否遭人入侵。
 
 银行有可用反欺诈入口时，不必等到次日营业；报告不能保证追回。
 
@@ -83,11 +83,11 @@
 - [ ] 按实际情况远程锁定或抹除，并确认备份。
 - [ ] 涉及雇主设备或资料时立即按雇主安全流程报告。
 - [ ] 检查磁盘加密状态、邮箱和密码管理器会话，保护关键账户。
-- [ ] 按需要报警或联系保险，保存设备与案件信息。
+- [ ] 按需要报警或联系保险公司，保存设备与案件信息。
 
-## 通信完全中断的备用路径
+## 通信中断时的备用联系方式与付款办法
 
-- [ ] 从不依赖丢失手机的安全位置取得运营商和金融机构官方号码。
+- [ ] 通过不依赖遗失手机的安全渠道，查到运营商和金融机构的官方电话号码。
 - [ ] 确认备用邮箱、安全密钥或恢复码能独立取得。
 - [ ] 准备不依赖手机钱包的付款方式，境外使用前核对可用性。
 - [ ] 让授权家人知道支援方式；不要通过陌生远程控制服务恢复账户。
@@ -100,14 +100,14 @@
 
 保存截图、邮件原文、交易编号、设备通知、提交确认和书面回复。商家、银行、监管或警方程序可能并行；不要默认一个投诉会暂停其他争议期限。
 
-## 恢复后复盘
+## 账户恢复后再检查什么
 
-- [ ] 确认损失控制与账户访问恢复，继续检查异常交易及冒名账户。
+- [ ] 确认损失已得到控制、账户已能正常访问，继续检查异常交易及冒名账户。
 - [ ] 修复受影响的恢复路径，评估通行密钥或安全密钥。
 - [ ] 调整提醒、停用不用的账户，并更新家人的合法应急访问安排。
 - [ ] 把实际有效的官方入口、所需材料与耗时写回私人操作说明。
 
-**恢复后加固：** [CISA：网络安全日常防护](https://www.cisa.gov/secure-our-world) · [CISA：启用多因素认证](https://www.cisa.gov/secure-our-world/turn-mfa) · [CISA：使用强密码](https://www.cisa.gov/secure-our-world/use-strong-passwords)。
+**恢复后加固：** [美国网络安全和基础设施安全局（CISA）：网络安全日常防护](https://www.cisa.gov/secure-our-world) · [CISA：启用多因素认证](https://www.cisa.gov/secure-our-world/turn-mfa) · [CISA：使用强密码](https://www.cisa.gov/secure-our-world/use-strong-passwords)。
 
 
 

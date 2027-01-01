@@ -187,6 +187,19 @@ nav#TOC { font-family:"Noto Sans CJK SC",sans-serif; }
 '''.strip() + "\n")
     if paged:
         with css.open("a") as stream:
+            # Pandoc wraps each task in a label. Keep the box beside the first
+            # line and the label on a single page, even at the printable edge.
+            stream.write("""
+@media print {
+  ul.task-list li > label, ul.task-list li > p > label {
+    display:block; position:relative; padding-left:2.05em;
+    break-inside:avoid; page-break-inside:avoid; margin:.3em 0;
+  }
+  ul.task-list li label input[type="checkbox"] {
+    position:absolute; left:0; top:.21em; width:1em; height:1em; margin:0;
+  }
+}
+""")
             stream.write('@page { size:A4; margin:18mm 17mm 19mm 17mm; @bottom-center { content:counter(page); font-size:9pt; color:#667; } }\n@media print { body { max-width:none; padding:0; } a { color:inherit; } tr { break-inside:avoid; } }\n')
     return css
 

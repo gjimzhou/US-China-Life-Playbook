@@ -1,32 +1,32 @@
 # 21 — 孩子、托育（Childcare）与家庭规划
 
-从报名到第一天接送和支持交接，见[具体流程](../checklists/school-activity-enrollment.md)。
+报名、首日接送和照护需求交接，见[托育办理流程](../checklists/school-activity-enrollment.md)。
 
-从怀孕到出院、产后帮助及返岗的具体交接，见[生育家庭准备](../checklists/pregnancy-family-preparation.md)。
+孕期、出院、产后照护和返岗前的分工，见[生育家庭准备](../checklists/pregnancy-family-preparation.md)。
 
 照护人临时请假、托育机构关门，或孩子突然生病时，谁能接手、谁能请假、谁有接送和医疗授权？先把这些安排说清，再按实际需要准备用品和服务。
 
-需要按步骤办理时，进入[辅助生殖与跨境收养：先确认路径，再安排两地事务](../checklists/fertility-adoption-planning.md)。
+考虑辅助生殖或跨境收养时，可参阅[辅助生殖与跨境收养：先确认路径，再安排两地事务](../checklists/fertility-adoption-planning.md)。
 
-## 1. 提前研究托育选择
+## 1. 提前了解托育选择
 
 在需要入托前了解托育中心、家庭托育、保姆、亲属照护及其他合法服务的名额、年龄要求、费用和时间。是否有候补名单、入托时间能否调整，直接向机构确认。
 
-先确定每日需要覆盖的时段、通勤和特殊照护需求，再比较方案，不把一种选择视为所有家庭的最优解。
+比较方案时，先看谁能在家长工作和通勤期间照看孩子，再核对能否满足孩子的特殊照护需求。
 
-**找托育入口：** [ChildCare.gov：选择托育服务的步骤](https://www.childcare.gov/consumer-education/find-and-choose-quality-child-care/simple-steps-for-finding-and-choosing-child-care)；从页面进入本人州 / 美国属地的服务机构查询、消费者教育与许可管理资源。
+**查找托育服务：** [ChildCare.gov：选择托育服务的步骤](https://www.childcare.gov/consumer-education/find-and-choose-quality-child-care/simple-steps-for-finding-and-choosing-child-care)。选择所在州或美国属地，即可查找当地服务机构、家长指南和许可管理部门。
 
-## 2. 执照与实际质量分别核对
+## 2. 分别核实托育资质与照护质量
 
-向州或地方托育主管机构查询该类服务是否需要许可、注册或符合豁免，以及具体经营者的状态。不要仅凭机构展示的证书照片判断仍有效。
+向州或地方托育主管机构确认这类服务是否需要许可或注册、哪些情形可以豁免，再核对经营者目前的资格。证书照片无法证明证书仍然有效。
 
-**直接查询：** [ChildCare.gov：儿童照护机构许可](https://www.childcare.gov/consumer-education/regulated-child-care/child-care-licensing) · [ChildCare.gov：托育服务如何监管](https://www.childcare.gov/consumer-education/regulated-child-care)。页面现可读取；它说明许可管理是最低健康与安全监管框架，但具体豁免许可的类别和主管机构仍由州 / 美国属地决定。
+**直接查询：** [ChildCare.gov：儿童照护机构许可](https://www.childcare.gov/consumer-education/regulated-child-care/child-care-licensing) · [ChildCare.gov：托育服务如何监管](https://www.childcare.gov/consumer-education/regulated-child-care)。许可制度规定了健康与安全的最低要求。哪些服务可以豁免、由谁监管，取决于所在州或美国属地的规定。
 
-## 3. 背景审查问清覆盖范围
+## 3. 哪些工作人员须接受背景审查
 
-询问适用背景审查要求、涉及哪些工作人员、如何处理临时人员及更新。不要把一个人的无犯罪记录照片等同于全部人员均符合当地要求。
+向机构询问哪些工作人员须接受背景审查、临时人员如何审查、审查记录何时更新。一个人的无犯罪记录证明无法说明所有工作人员均符合当地要求。
 
-对直接雇佣的保姆，还需核实工作推荐、照护技能和适用雇佣要求；收集个人信息及背景调查也应依法进行。
+对直接雇佣的保姆，还需核实以往雇主的推荐意见、照护技能和适用雇佣要求；收集个人信息及背景调查也应依法进行。
 
 **继续看：** [ChildCare.gov：托育人员背景调查](https://childcare.gov/consumer-education/regulated-child-care/staff-background-checks)；直接雇保姆不等于持牌儿童照护机构，家庭雇佣的税务与劳动规则另见第 39 章。
 
@@ -36,39 +36,39 @@
 
 不同地区公开记录的范围不同，未查到记录不一定代表从未出过问题。
 
-**查检查记录：** [ChildCare.gov：托育监管与检查记录](https://childcare.gov/consumer-education/regulated-child-care/monitoring-and-inspections)。该页说明各州 / 美国属地应在线提供持牌机构的监管或检查结果，并从州资源页进入实际记录。
+**查阅检查记录：** [ChildCare.gov：托育监管与检查记录](https://childcare.gov/consumer-education/regulated-child-care/monitoring-and-inspections)。该页说明各州和美国属地应在线提供持牌机构的监管或检查结果。可从当地资源页面查阅具体记录。
 
-## 5. 参观时问日常操作
+## 5. 参观时了解日常照护安排
 
-核对师生比例、人员稳定、病童政策、给药、过敏、睡眠安全、接送授权、出入管理、事故通知与疏散安排。要求看到适用的书面政策，并观察人员如何与孩子互动。
+询问每位照护人员负责几个孩子、人员变动是否频繁。了解孩子生病、用药或过敏时如何处理，并核对安全睡眠、接送授权、出入管理、事故通知与疏散安排。要求看到适用的书面政策，并观察人员如何与孩子互动。
 
 关注自己的孩子是否适应，包括语言、残障或特殊医疗需求。不要把课程名词当作安全管理的替代品。
 
-**参观前可用：** [ChildCare.gov：选择托育服务的步骤](https://www.childcare.gov/consumer-education/find-and-choose-quality-child-care/simple-steps-for-finding-and-choosing-child-care)，里面把许可状态、检查报告、质量评级、小时、费用与现场访问放在同一流程中。
+**参观前可用：** [ChildCare.gov：选择托育服务的步骤](https://www.childcare.gov/consumer-education/find-and-choose-quality-child-care/simple-steps-for-finding-and-choosing-child-care)，可按其中的步骤查阅许可状态、检查报告和质量评级，核对服务时间和费用，再安排实地参观。
 
 ## 6. 准备备用照护
 
-为孩子生病、机构关闭、保姆请假、恶劣天气和家长出差安排替代方法。确认备用服务是否接受病童、能否临时预约及谁负责接送。
+为孩子生病、机构关闭、保姆请假、恶劣天气和家长出差预备其他照护方案。确认备用服务是否接受病童、能否临时预约及谁负责接送。
 
-可以是家长分工、亲友或合适服务，但必须先征得对方同意；备用安排不能突破孩子的安全和照护需要。
+家长可以轮流请假，也可以事先征得亲友同意或另约照护服务。无论由谁接手，都要确保孩子安全，并满足其照护需求。
 
-**找备用照护：** [ChildCare.gov：寻找儿童照护服务](https://childcare.gov/state-resource-type/child-care-search) · [ChildCare.gov：儿童照护机构许可](https://www.childcare.gov/consumer-education/regulated-child-care/child-care-licensing)。临时 / 备用照护是否接病童、是否持有许可、能否当天安排仍直接问实际服务提供方。
+**找备用照护：** [ChildCare.gov：寻找儿童照护服务](https://childcare.gov/state-resource-type/child-care-search) · [ChildCare.gov：儿童照护机构许可](https://www.childcare.gov/consumer-education/regulated-child-care/child-care-licensing)。联系服务方时，还要确认其是否持有许可。
 
-## 7. 雇保姆也是雇佣问题
+## 7. 直接雇用保姆时有哪些雇主义务
 
-直接控制工作内容和做法的家庭雇佣，可能涉及雇员分类、工资税和劳动法。通过支付应用付款或合同写“独立承包人”，不能单独决定法律身份。
+如果家庭直接决定保姆做什么、怎么做，就要注意雇员身份认定、工资税和劳动法等问题。通过支付应用付款或合同写“独立承包人”，不能单独决定法律身份。
 
 联邦税务框架和表格入口列在下方，细节见[第 39 章](39-家庭雇员Nanny家政与Payroll.md)。先明确工作范围、休假、替班和付款记录。
 
-**表格入口：** [家庭雇员税务指南（IRS Publication 926）](https://www.irs.gov/publications/p926) · [IRS：家庭雇佣税附表（Schedule H）](https://www.irs.gov/forms-pubs/about-schedule-h-form-1040) · [就业资格核验表I-9办理资料](https://www.uscis.gov/i-9-central)。
+**表格入口：** [美国国税局（IRS）家庭雇员税务指南（Publication 926）](https://www.irs.gov/publications/p926) · [IRS：家庭雇佣税附表（Schedule H）](https://www.irs.gov/forms-pubs/about-schedule-h-form-1040) · [就业资格核验表（Form I-9）办理资料](https://www.uscis.gov/i-9-central)。
 
-## 8. 育儿休假分清保障来源
+## 8. 育儿休假期间的岗位保护和收入来源
 
-联邦家庭与医疗休假法（FMLA）对符合条件的员工提供适用的岗位保护及团体医保延续要求，但本身通常不保证带薪。州制度与雇主福利可能另外提供收入。
+联邦家庭与医疗休假法（FMLA）为符合条件的员工提供岗位保护，并要求按适用规定延续团体医保，但本身通常不保证带薪。州制度与雇主福利可能另外提供收入。
 
 资格、通知和证明材料见[第 22 章](22-工作失业与Employee-Benefits.md)，不要等返岗前才确认。
 
-**联邦入口：** [家庭与医疗休假法（FMLA）](https://www.dol.gov/agencies/whd/fmla) · [DOL：家庭与医疗休假资格](https://www.dol.gov/agencies/whd/fmla/am-i-eligible-FMLA-leave)。州带薪假和雇主福利另查。
+**联邦入口：** [家庭与医疗休假法（FMLA）](https://www.dol.gov/agencies/whd/fmla) · [美国劳工部（DOL）：家庭与医疗休假资格](https://www.dol.gov/agencies/whd/fmla/am-i-eligible-FMLA-leave)。州带薪假和雇主福利另查。
 
 ## 9. 出生前复核福利与费用
 
@@ -78,15 +78,15 @@
 
 **工作场所哺乳支持：** [DOL：工作场所吸乳安排](https://www.dol.gov/agencies/whd/pump-at-work) · [工作场所吸乳规则说明（资料页73）](https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers)。州法和雇主福利可能提供更高保护。
 
-## 10. 新生儿参保主动办理
+## 10. 新生儿参保要主动申请
 
-出生、收养或收养安置都可能触发特别参保，但 **雇主医保计划与医保市场（Marketplace） 的截止日期不一样**；不要假设医院登记出生后就自动完成保险手续。
+出生、收养或收养安置后，家庭成员可能有权在常规参保期以外申请参保。**雇主医保计划与医保市场（Marketplace）的申请期限不同**。在医院登记出生信息后，仍须确认新生儿的参保手续。
 
 截至 2026-09-21：
 
-- **雇主团体医保计划 / HIPAA：** 对出生、收养、收养安置，计划必须至少提供 **30 天** 特别参保申请窗口。若在窗口内提出适用申请，保障最迟应从 **出生、收养或安置当天**生效；员工本人、配偶和新孩子在符合计划资格的情况下都可能有特别参保权利。实际计划可以给更长窗口，所以仍看 SPD / 福利网站。
-- **医保市场（Marketplace）：** 出生、收养或寄养安置通常提供事件后 **60 天**的 SEP；即使到事件后才参保，保障可以从事件当天开始。HealthCare.gov 明确提醒新生儿应尽快报告并登记参保，不要把 60 天理解为“可以放心等两个月再处理”。
-- **医疗补助计划与儿童健康保险计划（Medicaid / CHIP）：** 可以全年申请；如果父母在出生时已有医疗补助（Medicaid），新生儿的具体自动保障 / 时长按州医疗补助规则与当前联邦保障要求核对。
+- **雇主团体医保计划。** 根据《健康保险流通与责任法》（HIPAA），孩子出生、被收养或接受收养安置时，计划必须给予至少 **30 天**的特别参保申请期。若在期限内提出适用申请，保障最迟应从 **出生、收养或安置当天**生效；员工本人、配偶和新加入家庭的孩子在符合计划资格的情况下都可能有特别参保权利。具体计划可能允许更长的申请期，详见计划概要说明（Summary Plan Description，SPD）或雇主福利网站。
+- **医保市场（Marketplace）：** 出生、收养或寄养安置后通常有 **60 天**的特别参保期（Special Enrollment Period，SEP）；即使到事件后才参保，保障可以从事件当天开始。HealthCare.gov 明确提醒新生儿应尽快报告并登记参保，不宜等到 60 天快满时才办理。
+- **医疗补助计划（Medicaid）与儿童健康保险计划（CHIP）：** 可以全年申请；如果父母在出生时已有医疗补助（Medicaid），应按所在州的医疗补助规则和现行联邦要求，核对新生儿能否自动获得保障、保障持续多久。
 
 把医院出生登记、社会安全福利、出生证明和保险登记当作不同手续，分别确认完成凭证。
 
@@ -94,27 +94,27 @@
 
 ## 11. 提前了解儿科服务
 
-询问是否接收新生儿、同日急病、夜间咨询、周末覆盖、保险网络及新生儿首次就诊如何安排。了解疫苗和发育随访方式，有特殊情况时与医疗团队预先协调。
+向儿科诊所确认是否接收新生儿、如何预约首次就诊、孩子突发疾病时能否当天就诊，以及夜间和周末如何咨询或就医。核对保险网络，了解疫苗接种和发育随访安排。有特殊需要时，预先与医疗团队协调。
 
-孩子急症的识别与处理由医护指导，不能以“等家庭儿科医生上班”替代及时求助。
+请医护人员说明怎样识别和处理急症。孩子出现急症时应及时求助，不要等儿科诊所开门。
 
-**找儿科医生 / 查资格：** 先用孩子实际保险计划的医生名录和当地医院／儿科诊所官方入口找候选，直接问是否接收新生儿与该具体计划，再向保险方核对网络；州医师执照从[FSMB：联系州医学委员会](https://www.fsmb.org/contact-a-state-medical-board/)核对。出生登记、SSN及中美旅行文件的实际交接见[新生儿家庭准备清单](../checklists/pregnancy-family-preparation.md#出院时把任务接清楚)。
+**找儿科医生 / 查资格：** 从孩子参保计划的医生名录、当地医院或儿科诊所官网查找医生。向诊所确认是否接受这份保险，再向保险公司核对医生是否在网络内。可通过[美国州医学委员会联合会（FSMB）目录](https://www.fsmb.org/contact-a-state-medical-board/)联系州医学委员会，核查医师执照。出生登记、申请社会保障号码（SSN）及办理中美旅行文件的步骤见[新生儿家庭准备清单](../checklists/pregnancy-family-preparation.md#出院时确认母婴各自的照护安排)。
 
 ## 12. 安全座椅按身高体重和说明书使用
 
-CDC 建议先使用后向座椅，直到达到该座椅后向身高或体重上限；之后使用适合的前向约束，再到增高垫，直至成人安全带正确贴合。13 岁前在后排正确约束。
+美国疾病控制与预防中心（CDC）建议，孩子乘车时应先使用后向式安全座椅，直至身高或体重达到该座椅后向使用的上限。之后改用合适的前向式安全座椅，再改用增高垫，直至成人安全带能正确贴合身体。孩子在 13 岁前应坐在后排，并正确使用适合的安全约束装置。
 
 年龄只是参考，还要看每辆车内安全带的贴合情况。
 
-**继续看 / 选座椅：** [CDC：儿童乘车安全](https://www.cdc.gov/child-passenger-safety/prevention/index.html) · [NHTSA：儿童安全座椅与增高座椅](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats)。州法最低要求与安全建议可能不同，两者都应核对。
+**继续看 / 选座椅：** [CDC：儿童乘车安全](https://www.cdc.gov/child-passenger-safety/prevention/index.html) · [美国国家公路交通安全管理局（NHTSA）：儿童安全座椅与增高座椅](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats)。州法最低要求与安全建议可能不同，两者都应核对。
 
-## 13. 不确定安装时寻求检查
+## 13. 不确定安全座椅是否装好时，去哪里检查
 
 按车辆和座椅说明书安装，查当地认证儿童乘车安全技术员（CPST）的检查服务、预约及费用。
 
 **安装检查入口：** [NHTSA：儿童安全座椅与增高座椅](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats) · [NHTSA：儿童道路交通安全](https://www.nhtsa.gov/car-seats-and-booster-seats/keep-kids-safe-road)。NHTSA 页面可继续进入安装检查站或技师查找工具。
 
-接送人也要知道正确使用方式。临时换车、租车或祖父母接送时重新检查，不认为安装过一次就永远适用。
+接送人也要知道正确使用方式。临时换车、租车或祖父母接送时都要重新检查。
 
 ## 14. 有孩子后复查法律与财务安排
 
@@ -122,79 +122,79 @@ CDC 建议先使用后向座椅，直到达到该座椅后向身高或体重上�
 
 不要未经分析就让未成年人直接承接复杂资产，具体结构见[第 10 章](10-Estate-Planning与失能.md)。
 
-**准备 / 找律师：** [NIH MedlinePlus：重要事务整理清单](https://magazine.medlineplus.gov/multimedia/getting-your-affairs-in-order-checklist) · [ABA：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。监护与未成年人资产管理依州法。
+**准备 / 找律师：** [美国国立卫生研究院（NIH）MedlinePlus：重要事务整理清单](https://magazine.medlineplus.gov/multimedia/getting-your-affairs-in-order-checklist) · [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。监护与未成年人资产管理依州法。
 
-## 15. 养育与管钱可以是不同职责
+## 15. 孩子的监护和财产管理可以分开安排
 
-讨论候选监护人和资产管理人的意愿、居住地、能力及备用人，了解法院及当地法律的作用。亲属口头答应不等于所有手续已经完成。
+可以分别考虑由谁照顾孩子、由谁管理孩子的财产。了解候选人及替补人选的意愿、居住地和履责能力。亲属口头答应后，还须核对州法、法院程序和遗产规划文件对安排效力的影响。
 
-跨国候选安排还要考虑孩子身份、旅行、学校和实际照护能力。
+候选人住在国外时，还要考虑孩子的身份、旅行和就学安排，以及对方能否实际承担照护责任。
 
-**本项目实务建议：** “谁养育孩子”和“谁管理孩子资产”可以分别设计，但法律效力由州法院 / 遗产规划文件决定；跨国候选再结合 [State Department：跨境儿童事务](https://travel.state.gov/content/travel/en/International-Parental-Child-Abduction.html)与目的地身份 / 旅行要求专项核对。
+**本项目实务建议：** 涉及跨国照护时，可参阅[美国国务院：跨境儿童事务](https://travel.state.gov/content/travel/en/International-Parental-Child-Abduction.html)，另查目的地的身份和旅行要求。
 
-## 16. 祖父母协助也要有边界
+## 16. 与祖父母商量照护时间和分工
 
-共同讨论时间、休息、交通、就医、育儿安全与决定方式。确认身份和旅行安排能否支持计划，不把探亲默认视为无限期、全天候照护。
+先和祖父母商量能帮多久、每天何时休息，怎样安排出行和就医，如何保障孩子安全，以及遇事由谁决定。再核对其身份和旅行安排是否允许按计划停留。
 
-对喂养、睡眠和纪律存在分歧时，提前与儿科医生或合适人员讨论，不把代际冲突留到疲惫的夜间处理。
+对喂养、睡眠和纪律存在分歧时，提前与儿科医生或合适人员讨论，以免夜间照护时临时争执。
 
-**本项目实务建议：** 祖父母协助属于家庭协作，不存在全国统一“应帮多少”的标准；安全座椅、医疗和接送仍按 [NHTSA：儿童安全座椅与增高座椅](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats)及机构授权要求执行。
+**本项目实务建议：** 祖父母接送孩子时，安全座椅的使用可参考[NHTSA：儿童安全座椅与增高座椅](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats)。就医和接送还须遵守相关机构的授权要求。
 
 ## 17. 双语目标按家庭实际安排
 
-如果希望孩子维持两种语言，可安排日常交流、阅读、亲友互动与适合的活动。结合孩子需要和家庭时间逐步调整，不把某一种语言分工作为必达标准。
+如果希望孩子维持两种语言，可安排日常交流、阅读、亲友互动与适合的活动。结合孩子需要和家庭时间逐步调整，不必固定由哪位家长说哪种语言。
 
-语言或发育有疑虑时咨询专业人士，不凭单次表现或其他孩子的进度作判断。
 
-**继续看：** [ASHA：学习多种语言](https://www.asha.org/public/speech/development/learning-more-than-one-language/) · [CDC：儿童发育里程碑](https://www.cdc.gov/act-early/milestones/index.html)。双语本身不应被简单当作发育问题；有疑虑时看整体发育并咨询儿科 / 言语语言专业人士。
 
-## 18. 住房决定前确认学校分配
+**继续看：** [美国言语语言听力协会（ASHA）：学习多种语言](https://www.asha.org/public/speech/development/learning-more-than-one-language/) · [CDC：儿童发育里程碑](https://www.cdc.gov/act-early/milestones/index.html)。不要仅凭双语环境、一次表现或与其他孩子的比较判断孩子有发育问题。有疑虑时，请儿科医生或言语语言专业人士结合孩子的整体发育情况评估。
+
+## 18. 选房前按地址查对应学校
 
 向学区或招生机构核对具体地址、年级、入学资格、边界、交通与课后照护。邮政编码、房产广告和往届入学经历不能保证当前学位分配。
 
-**找官方学区入口：** [NCES：查询公立学区](https://nces.ed.gov/ccd/districtsearch/)可用于找到学区；具体按地址划分学校、入学或参保登记和边界仍以该学区当前官网为准。
+**找官方学区入口：** [美国教育统计中心（NCES）：查询公立学区](https://nces.ed.gov/ccd/districtsearch/)。地址对应哪所学校、如何办理入学登记、招生范围如何划分，以学区官网的最新信息为准。
 
 保存官方答复，重大购房决定仍需了解边界或项目可能变化。
 
-## 19. 比较学校看适配与支持
+## 19. 比较学校能否满足孩子的需要
 
-### 孩子入学后出现问题，要从“事实—书面请求—复盘”进入
+### 入学后遇到困难，如何向学校提出请求
 
-学习困难与家校沟通的准备见[本章第24节](#24-学龄期问题从具体事实--书面下一步开始)，评估与支持规则见第25节。
+学习困难与家校沟通的准备见[本章第24节](#24-孩子在校遇到困难时记录情况并书面联系学校)，评估与支持规则见第25节。
 
-把教育方式、学习支持、通勤、家校沟通、课外安排、费用及招生流程放在一起比较。排名不替代孩子体验和支持需求。
+把教育方式、学习支持、通勤、家校沟通、课外安排、费用及招生流程放在一起比较。还要看孩子在校的感受和学校能否提供所需支持，不能只看排名。
 
 问清额外费用、退出或退费条款及长期预算，避免只看第一年学费。
 
-**找学校 / 支持入口：** [美国教育统计中心：学校查询](https://nces.ed.gov/globallocator/) · [U.S. Department of Education：残障儿童教育法（IDEA）](https://sites.ed.gov/idea/) · [第504条禁止歧视规则（34 CFR 104.4）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-A/section-104.4)。具体招生、支持服务与费用以学校 / 学区材料为准。
+**找学校 / 支持入口：** [美国教育统计中心：学校查询](https://nces.ed.gov/globallocator/) · [美国教育部：残障儿童教育法（IDEA）](https://sites.ed.gov/idea/) · [《康复法》第504条禁止歧视规则（34 CFR 104.4）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-A/section-104.4)。具体招生、支持服务与费用以学校 / 学区材料为准。
 
-**IDEA 总入口打不开、又不知道找谁时：** 可以使用[家长信息与资源中心（CPIR）目录](https://www.parentcenterhub.org/find-your-center/)按州寻找家长培训与信息中心。CPIR 是教育部资助的家长资源项目，不是学校审批机关。目录地图无法使用时，可用该页公布的联系方式询问服务所在地的中心。联系前整理孩子年级、所在州/学区、已经提出的请求、学校回复及下一次会议日期，询问本地程序、语言协助和如何准备会议；中心提供信息或培训，不等于替学校作出资格决定。具体评估请求仍发给学校/学区，并保存收件和回复记录。
+**无法打开 IDEA 主页时：** 可以使用[家长信息与资源中心（CPIR）目录](https://www.parentcenterhub.org/find-your-center/)按州寻找家长培训与信息中心。CPIR 是美国教育部资助的家长资源项目。目录地图无法使用时，可用该页公布的联系方式询问服务所在地的中心。联系前整理孩子年级、所在州/学区、已经提出的请求、学校回复及下一次会议日期，询问本地程序、语言协助和如何准备会议。中心提供信息和培训，无权替学校决定孩子是否符合资格。具体评估请求仍发给学校/学区，并保存收件和回复记录。
 
-**孩子刚从中国转来。** 先向新学校索取学区特殊教育负责人的正式联系渠道，问中文评估和在校表现记录交给谁、哪些页需要翻译。若校方只发来打不开的网址，请其直接提供适用程序文件及接收书面请求的地址。保存递交日期和校方回执，另看[第504节请求的英文问法](../checklists/school-support.md#第504节section-504不等于轻量版个别化教育计划iep)。
+**孩子刚从中国转来。** 先向新学校索取学区特殊教育负责人的正式联系渠道，问中文评估和在校表现记录交给谁、哪些页需要翻译。若校方只发来打不开的网址，请其直接提供适用程序文件及接收书面请求的地址。保存递交日期和校方回执，另看[第504条请求的英文问法](../checklists/school-support.md#第504节支持与个别化教育计划有何区别)。
 
-## 20. 托育预算算上间断与附加成本
+## 20. 托育预算还要包括临时照护和附加费用
 
-除常规学费或工资外，计算备用照护、假期、夏令营、接送、雇佣税费和临时延时。明确哪些支出不可随时取消。
+除常规学费或工资外，计算备用照护、假期、夏令营、接送、雇佣税费和临时延长托育时间的费用。明确哪些支出不可随时取消。
 
-用可持续的安排覆盖实际工作时间，而不是默认家长能无限补上所有缺口。
+把托育时段和家长的工作时间逐日对照，看看哪些时段仍需另找人照护。
 
-**2026 受抚养人照护税务规则不要继续沿用旧的 $5,000 FSA 记忆。** 从 2026 税年起，雇主受抚养人照护援助计划（常见包括受抚养人照护灵活支出账户（DCFSA））的联邦不计入总收入的额度上限提高到 **$7,500**；夫妻分别报税为 **$3,750**。雇主自己的计划可以设更低上限，而且劳动所得、非歧视测试与高薪雇员规则仍可能限制最终可排除金额。
+**从 2026 税年起，照护福利免计入收入的上限有变。** 雇主的受抚养人照护援助计划包括常见的受抚养人照护灵活支出账户（DCFSA）。按联邦税法，这类福利可不计入总收入的金额上限从 $5,000 提高到 **$7,500**，夫妻分别报税时为 **$3,750**。雇主的计划可以采用更低的上限。劳动所得、非歧视测试与高薪雇员规则也可能限制实际可免计入收入的金额。
 
-儿童及受抚养人照护税收抵免是另一套机制。2026 年可用于计算税收抵免的符合工作相关条件的费用金额上限仍为 **$3,000（1位符合条件的被照护人）/ $6,000（2 位或以上）**，但最高抵免比例从 35% 提高到 **50%**；实际比例取决于 AGI 和其他资格。通过 DCFSA / 雇主照护福利已经免税或报销的同一费用，不能再简单重复拿去算税收抵免；最终用 Form 2441 协调两者。
+儿童及受抚养人照护税收抵免另有规定。2026 年，与工作相关且符合抵免条件的照护费用，计算抵免时的上限仍为 **$3,000（1 位符合条件的被照护人）/ $6,000（2 位或以上）**，但最高抵免比例从 35% 提高到 **50%**；实际比例取决于调整后总收入（AGI）和其他资格。已通过 DCFSA 或其他雇主照护福利免税或报销的费用，不能直接重复计入抵免。请用儿童及受抚养人照护费用税表（Form 2441）一并核算。
 
 **费用 / 税务入口：** [ChildCare.gov：各州儿童照护资源](https://childcare.gov/state-resources-home) · [雇主附加福利税务指南（2026年，IRS Publication 15-B）](https://www.irs.gov/publications/p15b) · [IRS：2026年工资税表说明更正：照护福利免计入收入额度](https://www.irs.gov/forms-pubs/correction-to-the-dependent-care-benefits-exclusion-amount-in-the-2026-general-instructions-for-forms-w-2-and-w-3) · [预扣税与预估税指南（IRS Publication 505）](https://www.irs.gov/publications/p505) · [IRS：儿童及受抚养人照护费用税表（Form 2441）](https://www.irs.gov/forms-pubs/about-form-2441) · [家庭雇员税务指南（IRS Publication 926）](https://www.irs.gov/publications/p926)（直接雇家庭雇员时）。
 
-截至 2026-09-21，[儿童及受抚养人照护费用指南（Publication 503）](https://www.irs.gov/publications/p503) 当前正文仍是 **2025 版本**，其中 $5,000 / $2,500 照护福利免计入收入额度是 2025 数字，不应用来覆盖上述 2026 新上限。
+截至 2026-09-21，[儿童及受抚养人照护费用指南（Publication 503）](https://www.irs.gov/publications/p503) 正文仍是 **2025 版本**，其中 $5,000 / $2,500 照护福利免计入收入额度是 2025 数字，不适用于上述 2026 年新上限。
 
 **孩子回中国住几个月，美国托育名额怎样处理？**
 
-出发前把预计离开和返回日期发给园方招生或账务负责人，请对方就三种选择书面报价：保留原班名额、暂停后进入候补、退园后重新报名。逐项记退园通知最迟日期、保位费、押金抵扣、最后一次自动扣款及可确认的复园日。若孩子返美会升入下一年龄班，问新班是否另有候补。
+出发前把预计离开和返回日期发给园方招生或账务负责人，请对方就三种选择书面报价：保留原班名额、暂停后进入候补、退园后重新报名。分别记下最晚何时通知退园、保位费是多少、押金如何抵扣、何时停止自动扣款，以及园方能确认的返园日期。若孩子返美会升入下一年龄班，问新班是否另有候补。
 
-把两端安排放在同一日历上。中国照护人记录孩子作息及需要带回美国的资料；美国家长按园方清单确认返园所需健康记录、接送授权和接收日期。返程推迟时在约定日前联系园方重算保位费用，询问能保到哪一天，并书面决定是否继续付费。
+把中美两地的安排放在同一日历上。在中国照顾孩子的人记录孩子作息及需要带回美国的资料；负责联系美国园方的家长按园方清单确认返园所需健康记录、接送授权和接收日期。返程推迟时在约定日前联系园方重算保位费用，询问能保到哪一天，并书面决定是否继续付费。
 
 选择退园的，核对最后一张账单、退款和自动扣款终止；选择保位的，拿到班级、首日和费用确认。只有候补号时另排返岗前的备用照护，待园方确认开学日再取消。
 
-## 21. 共享日历记录共同责任
+## 21. 用共享日历安排接送与照护
 
 放入学校关闭、接送、医疗、照护排班、家长出差和关键报名期限。为每项注明负责人和替补，不把所有提醒默认发给同一个人。
 
@@ -214,29 +214,29 @@ CDC 建议先使用后向座椅，直到达到该座椅后向身高或体重上�
 
 向服务机构提供所需资料时，核对收集目的和安全渠道；随着孩子成长让其参与隐私决定。
 
-**隐私参考：** [FTC：儿童上网安全](https://consumer.ftc.gov/identity-theft-and-online-security/protecting-kids-online) · [CISA：网络安全日常防护](https://www.cisa.gov/secure-our-world)。
+**隐私参考：** [美国联邦贸易委员会（FTC）：儿童上网安全](https://consumer.ftc.gov/identity-theft-and-online-security/protecting-kids-online) · [美国网络安全与基础设施安全局（CISA）：网络安全日常防护](https://www.cisa.gov/secure-our-world)。
 
-## 24. 学龄期问题从“具体事实 + 书面下一步”开始
+## 24. 孩子在校遇到困难时，记录情况并书面联系学校
 
-孩子出现持续学习、行为、出勤或适应问题时，先收集课程、时间、作业／考试、教师观察、家庭观察和已尝试支持，再向教师、辅导员或学生服务部门书面说明担忧。会议后留下简短纪要：讨论了什么、谁负责下一步、何时复盘。
+孩子在学习、行为、出勤或适应学校生活方面持续遇到困难时，先记下出现问题的课程和时间，整理作业、试卷、教师与家人的观察记录，列出已尝试的帮助措施。再向教师、辅导员或学生服务部门书面说明情况。会后简要记录讨论结果、下一步由谁负责、何时再看进展。
 
-入学或转学时不要只转成绩单；已有 IEP、第504条支持计划、评估、治疗或病历资料和重要沟通也应按需要交接，并确认新学校实际收到。完整路径见[学龄期教育与支持清单](../checklists/school-support.md)。
+入学或转学时不要只转成绩单；已有的个别化教育计划（Individualized Education Program，IEP）、第504条支持计划、评估、治疗或病历资料和重要沟通也应按需要交接，并确认新学校实际收到。完整路径见[学龄期教育与支持清单](../checklists/school-support.md)。
 
-## 25. IDEA 与 Section 504 是两条不同路径
+## 25. 《残障儿童教育法》（IDEA）与《康复法》第504条的评估程序有何不同
 
 在 IDEA 下，家长或公共机构都可以发起初次评估请求。联邦规则通常要求在取得家长同意后 **60 天内**完成初次评估；如果州另有自己的时间表，则按州时间表，并存在规则列出的例外。首次转介或家长评估申请等情形还会触发程序保障通知。
 
-第504条不是“轻量版 IEP”。第504条评估与安置规则要求综合多种资料、记录并认真考虑评估信息，由了解孩子、资料含义和安置选项的人员共同决定；不能把一个诊断名称当作已经确定服务。
+第504条规定了独立的评估与安置程序。评估人员要综合多种资料，记录并认真考虑评估信息。了解孩子情况、资料含义与安置选项的人员要共同作出决定。仅凭诊断名称无法确定孩子会获得哪些服务。
 
-**官方原文：** [eCFR：34 CFR 300.301](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/subject-group-ECFRcdd53b28839f370/section-300.301) · [eCFR：34 CFR 300.504](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-E/section-300.504) · [eCFR：34 CFR 300.502](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-E/section-300.502) · [第504条评估与安置规则（34 CFR 104.35）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-D/section-104.35)。
+**官方原文：** [美国联邦法规电子版（eCFR）：初次评估（34 CFR 300.301）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/subject-group-ECFRcdd53b28839f370/section-300.301) · [程序保障通知（34 CFR 300.504）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-E/section-300.504) · [独立教育评估（34 CFR 300.502）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-E/section-300.502) · [第504条评估与安置规则（34 CFR 104.35）](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104/subpart-D/section-104.35)。
 
 ## 26. 家庭规划也包括怀孕、妊娠丢失和生产
 
-验孕阳性后要尽快建立产科入口、核对长期用药、保险医疗网络与分娩机构和工作福利；孕期或生产后一年内出现严重或异常症状时，要主动告诉医疗人员“正在怀孕／过去一年内怀孕过”。
+验孕结果呈阳性后，应尽快联系产科，核对长期用药、医保网络、分娩机构与工作福利；孕期或生产后一年内出现严重或异常症状时，要主动告诉医疗人员“正在怀孕／过去一年内怀孕过”。
 
-怀疑流产时，出血、腹痛或组织排出需要由产科判断；不能靠一次家庭验孕或症状自行确认是否已经流产。生产后也不能只关注婴儿，母体的出血、呼吸、血压、感染和心理状态仍需要持续后续跟进。
+怀疑流产时，出血、腹痛或组织排出需要由产科判断；不能靠一次家庭验孕或症状自行确认是否已经流产。生产后也不能只关注婴儿，还要持续关注产妇的出血情况、呼吸、血压、感染迹象和心理状态。
 
-**完整清单：** [怀孕、妊娠丢失与生产](../checklists/pregnancy-birth-loss.md) · [CDC Hear Her：孕产妇紧急警示症状](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [ACOG：早期妊娠丢失](https://www.acog.org/womens-health/faqs/early-pregnancy-loss)。
+**完整清单：** [怀孕、妊娠丢失与生产](../checklists/pregnancy-birth-loss.md) · [CDC Hear Her：孕产妇紧急警示症状](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [美国妇产科医师学会（ACOG）：早期妊娠丢失](https://www.acog.org/womens-health/faqs/early-pregnancy-loss)。
 
 ## 27. 行动清单与核验范围
 
@@ -244,7 +244,7 @@ CDC 建议先使用后向座椅，直到达到该座椅后向身高或体重上�
 - [ ] 备用照护与接送授权可执行。
 - [ ] 休假、参保和福利期限有负责人。
 - [ ] 儿科、安全座椅、监护与财务安排已讨论。
-- [ ] 学校、预算、共享日历与儿童隐私相互配合。
+- [ ] 已核对学校安排和照护预算，并约定共享日历中可以填写哪些儿童信息。
 
 **入口汇总：** [美国政府托育服务资料（ChildCare.gov）](https://www.childcare.gov/) · [家庭与医疗休假法（FMLA）](https://www.dol.gov/agencies/whd/fmla) · [HealthCare.gov：特别参保期](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/) · [NHTSA：儿童安全座椅与增高座椅](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats) · [美国教育统计中心（NCES）](https://nces.ed.gov/) · [CDC：儿童发育里程碑](https://www.cdc.gov/act-early/milestones/index.html)。
 

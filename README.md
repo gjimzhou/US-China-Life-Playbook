@@ -11,8 +11,8 @@
 
 | 你想做什么 | 从这里开始 |
 | --- | --- |
-| 需要第一步和交接话术 | [六条跨境办事路线](checklists/action-plans.md) · [v2.0 使用与升级说明](docs/releases/v2.0.md) |
-| 处理两地的急事 | [父母在中国住院](checklists/parents-emergency.md#今天住院时如何分工) · [账户受限](checklists/bank-account-restriction.md) · [旅行中断](checklists/travel-disruption.md) |
+| 想知道先办什么、怎样开口问 | [六条跨境办事路线](checklists/action-plans.md) · [v2.0 使用与升级说明](docs/releases/v2.0.md) |
+| 处理两地的急事 | [父母在中国住院](checklists/parents-emergency.md#住院当天家属如何分工) · [账户受限](checklists/bank-account-restriction.md) · [旅行中断](checklists/travel-disruption.md) |
 | 准备长期往返 | [两地生活](checklists/two-country-living.md) · [父母赴美探亲](checklists/parents-us-visit.md) · [换手机或号码](checklists/device-number-transition.md) |
 | 报告错误或修订正文 | [反馈入口](https://github.com/gjimzhou/US-China-Life-Playbook/issues/new/choose) · [贡献指南](CONTRIBUTING.md) · [来源规范](references/source-policy.md) |
 | 接手维护或开发 | [仓库地图](docs/README.md) · [日常维护](docs/maintenance/README.md) · [本地验证与发布](docs/maintenance/development.md) |
@@ -21,7 +21,7 @@
 
 ## 网页阅读
 
-网站提供全文搜索、主题目录、场景路线、收藏与阅读进度、可勾选清单、阅读设置、备份和选章离线阅读。收藏与勾选保存在当前浏览器。RSS 已开放；邮件订阅、评论和点赞尚未启用。
+网站提供全文搜索、主题目录、场景路线、收藏与阅读进度、可勾选清单、阅读设置、备份和选章离线阅读。收藏与勾选保存在当前浏览器。可通过更新订阅源（RSS）接收新内容。邮件订阅、评论和点赞尚未启用。
 
 [打开网站](https://gjimzhou.github.io/US-China-Life-Playbook/) · [RSS / 更新](https://gjimzhou.github.io/US-China-Life-Playbook/#view=updates) · [离线下载](DOWNLOADS.md) · [阅读工具说明](docs/reader/reading-tools.md)
 
@@ -39,7 +39,7 @@
 
 ## 全部章节
 
-完整内容目录已独立为 **[CONTENTS.md](CONTENTS.md#全部章节)**，按七个主题分组。正文继续保存在 `book/`，原有章节链接保持稳定。
+完整内容目录已独立为 **[全书目录（CONTENTS.md）](CONTENTS.md#全部章节)**，按七个主题分组。正文继续保存在 `book/`，原有章节链接保持稳定。
 
 ### 第一部分：生存、健康与医疗
 
@@ -57,9 +57,9 @@
 
 [查看本部分章节](CONTENTS.md#第四部分宠物父母与家庭)
 
-### 第五部分：工作、家庭运营与社会关系
+### 第五部分：工作、家庭事务与社会关系
 
-[查看本部分章节](CONTENTS.md#第五部分工作家庭运营与社会关系)
+[查看本部分章节](CONTENTS.md#第五部分工作家庭事务与社会关系)
 
 ### 第六部分：婚姻、流动与紧急应对
 
@@ -71,7 +71,7 @@
 
 ## 可执行清单
 
-[按场景浏览全部清单](CONTENTS.md#可执行清单) · [生活事件索引](checklists/life-events-index.md)。清单原文位于 `checklists/`；空白模板可下载到私人系统填写。
+[按场景浏览全部清单](CONTENTS.md#可执行清单) · [生活事件索引](checklists/life-events-index.md)。清单原文位于 `checklists/`；请在个人设备上填写空白模板并妥善保存。
 
 ## 阅读须知与免责声明
 
@@ -79,13 +79,13 @@
 
 ## 如何判断优先级与可信度
 
-[方法论](METHODOLOGY.md)区分证据、优先级、后果、成本与适用地区。P0–P3 是准备优先级，不是紧急等级，也不合成为“人生分数”。
+[方法论](METHODOLOGY.md)区分证据、优先级、后果、成本与适用地区。P0–P3 是准备优先级，不是紧急等级，不能据此推断法定期限。
 
 ## 核心原则
 
-先处理高后果风险，必要时找合格专业人士；用清单、资料索引和定期复查减少遗漏。中美两地规则分别确认，再安排衔接。
+先处理一旦发生就可能造成严重损失的风险，必要时找合格专业人士；用清单、资料索引和定期复查减少遗漏。中美两地规则分别确认，再安排衔接。
 
-## 家庭最小基础配置
+## 家庭日常安排从哪里开始
 
 从[前30天准备](checklists/first-30-days.md)、[紧急信息表](checklists/emergency-sheet.md)与[年度复查](checklists/annual-review.md)中挑选适用事项。具体联系方式和资料位置保存在私人副本中。
 
@@ -103,7 +103,7 @@
 
 ## 项目状态
 
-当前目录有 40 章正文、62 页清单与事件导航。网站和个人下载随主分支更新，引用固定快照请选[正式版本](https://github.com/gjimzhou/US-China-Life-Playbook/releases/latest)。[复核记录入口](maintenance/reviews/README.md)解释最近尝试、完整核验和未决问题的区别。
+当前目录有 40 章正文、62 页清单与事件导航。网站和下载页随主分支更新，已保存到本地的文件不会自动更新，引用固定快照请选[正式版本](https://github.com/gjimzhou/US-China-Life-Playbook/releases/latest)。[复核记录入口](maintenance/reviews/README.md)解释最近尝试、完整核验和未决问题的区别。
 
 [变更日志](CHANGELOG.md) · [读者更新](https://gjimzhou.github.io/US-China-Life-Playbook/#view=updates) · [维护队列](https://github.com/gjimzhou/US-China-Life-Playbook/issues/7) · [构建与部署](https://github.com/gjimzhou/US-China-Life-Playbook/actions/workflows/pages.yml)
 
