@@ -50,12 +50,12 @@
 
 - 不提供短信验证码；
 - 不先向陌生人转不可追回款项；
-- 要求能证明宠物在对方手里的新照片／细节；
+- 请对方说出寻宠启事和照片中没公开的特征。若对方只发回你原来的照片，哪怕换过背景，也先别付款；
 - 见面取宠物时选择安全地点，必要时让收容所、兽医或警方协助。
 
 如果对方自称医院或收容所，使用自己从其官网找到的电话回拨核实，不依赖来电号码、对方发来的付款链接或一张照片。
 
-**识别具体骗局：** [美国联邦贸易委员会（FTC）：以寻宠为由索取验证码](https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it) · [美国联邦调查局（FBI）：冒充动物服务机构索要急诊费](https://www.fbi.gov/contact-us/field-offices/elpaso/news/fbi-tech-tuesday-beware-of-lost-pet-scams)。
+**识别具体骗局：** [美国联邦贸易委员会（FTC）：以寻宠为由索取验证码](https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it) · [美国联邦调查局（FBI）：冒充动物服务机构索要急诊费](https://www.fbi.gov/contact-us/field-offices/albuquerque/news/fbi-tech-tuesday-beware-of-lost-pet-scams)。
 
 **主人在境外，宠物由别人照看**
 
