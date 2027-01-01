@@ -6,10 +6,15 @@ import tempfile
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
-from check_external_links import check_url, classify_destination, write_report, write_json_report, MARKDOWN_LINK
+from check_external_links import check_url, classify_destination, write_report, write_json_report, MARKDOWN_LINK, ROOT, source_files
 
 
 class ExternalLinks(unittest.TestCase):
+    def test_all_reader_documents_included(self):
+        catalog = json.loads((ROOT / "site/content-ids.json").read_text(encoding="utf-8"))
+        sources = {p.relative_to(ROOT).as_posix() for p in source_files()}
+        self.assertEqual(set(catalog) - sources, set(), "Reader pages missing from the link report")
+
     @patch('check_external_links.urllib.request.urlopen')
     def test_unicode_url_preserves_existing_escapes_and_query(self, urlopen):
         response = MagicMock()
