@@ -39,7 +39,7 @@
 
 ## 传票／证据传唤（Subpoena）
 
-证据传唤（Subpoena）可能要求出庭作证、在庭外宣誓作证或提供文件。它与陪审义务不同。
+证据传唤（Subpoena）可能要求出庭作证、在庭外宣誓作证或提供文件。它与陪审义务不同。联邦民事案件可查[《联邦民事诉讼规则》第 45 条](https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf)，其中也包括提交电子资料及提出异议的规定。
 
 - [ ] 收到证据传唤后及时处理。
 - [ ] 看清签发法院／审裁机构、案件、日期、地点和要求提供的文件。
@@ -65,3 +65,5 @@
 - 保存提交确认／出席证明／法院提交回执。
 
 最后编辑：2026-09-22。联邦陪审服务入口依据美国联邦法院；州陪审服务、证据传唤和民事程序的期限及异议方式依签发法院和适用法处理。
+
+2027-01-01 补核。核对联邦陪审资格、[法院人员的答疑范围](https://www.flmd.uscourts.gov/faqs/can-court-give-me-legal-advice)与[冒充陪审机关索款的警示](https://www.wyd.uscourts.gov/jury-scam-information)。

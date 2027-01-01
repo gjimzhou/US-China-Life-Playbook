@@ -166,7 +166,7 @@ FSA 的余额结转、宽限期、费用发生期限和提交报销期限取决�
 
 竞业限制条款是否有效，须查适用的州法和最新裁判，并结合协议原文和实际情况判断。
 
-**查找律师和州政府资料：** [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/) · [USA.gov：州政府入口](https://www.usa.gov/state-governments)。
+**查找律师和州政府资料：** [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/) · [USA.gov：州政府入口](https://www.usa.gov/state-governments)。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 ## 18. 人事部门与个人律师的角色不同
 

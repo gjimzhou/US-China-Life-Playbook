@@ -17,7 +17,7 @@
 - [ ] 保留当年及前两年的在美天数记录，交给税务专业人士时同时说明身份、工作、住所与例外情况。
 - [ ] 确定下一次复查日期；遇到延期、住院、雇主变化或家人分开出行时提前复查。
 
-美国实质居留测试涉及当年与前两年的加权天数及例外，不是“今年不到183天就一定没有美国税务问题”。本表只收集事实，不能直接当作税务计算器。规则见[美国国税局（IRS）：实质居留测试](https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test)；美国公民、绿卡持有人及两国／州层面的具体判断另见[跨境税务主章](../book/38-中美跨境税与Work-from-Abroad.md)。
+美国实质居留测试一般要求当年在美至少 31 天，并且当年与前两年的可计入天数按规定加权后合计至少 183 天，另有不计入的日期及例外，不是“今年不到183天就一定没有美国税务问题”。本表只收集事实，不能直接当作税务计算器。规则见[美国国税局（IRS）：实质居留测试](https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test)；美国公民、绿卡持有人及两国／州层面的具体判断另见[跨境税务主章](../book/38-中美跨境税与Work-from-Abroad.md)。
 
 ## 订票前先查入境、工作和保障条件
 
@@ -60,7 +60,7 @@
 |---|---|---|
 | 离开3至30天 | 从[邮件暂存（USPS Hold Mail）](https://www.usps.com/manage/hold-mail.htm)办理暂存；在线申请先完成账户和身份核验，保存确认与取件／恢复投递安排 | 暂存期间若有期限文件，仍需另安排获取内容；不能只等回家拆信 |
 | 超过30天 | 不用一次暂存覆盖全程；先安排可信收件人，或向[USPS转递服务](https://www.usps.com/manage/forward.htm)核对目的地址、邮件类别及身份核验后办理合适方案 | 不是所有邮件都能转递，敏感文件可能被发件方限制；逐一联系重要发件机构 |
-| 打算将邮件转到境外 | 出发前去邮局按USPS说明办理境外迁址／转递核验，并问清实际目的地和邮件适用范围 | 已在境外且无法完成核验时，联系重要发件方安排合法可用的收件方式，不假填地址 |
+| 打算将邮件转到境外 | 迁居境外时，离美前须到邮局核验身份并提交改址申请，并问清实际目的地和邮件适用范围 | 人已在境外无法到场核验，不能通过 USPS 提交该改址申请时，联系重要发件方安排合法可用的收件方式，不假填地址 |
 | 留的是中国住所 | 向物业、实际快递及重要发件机构分别问代收、保管期限、身份核验和退件处理 | 不假定物业负责拆信或有覆盖全部邮件的统一跨境转递 |
 
 [邮件预览（USPS Informed Delivery）](https://facts.usps.com/informed-delivery-100000-customers/)可预览符合条件信件的外部地址面，**看见信封图不等于看见通知正文**。它只能帮助发现待查信件，不能替代当地取件和本人阅读。
@@ -92,7 +92,7 @@
 >
 > **英文：** I will arrive from [country] on [date] and need follow-up for [condition]. I have [records] and enough medication under my current instructions until [date]. Are you accepting patients for this? What is the earliest appointment, which records or translations do you need, how should I send them securely, and whom should I contact if I run short of medication or my condition changes before the visit?
 
-把答复写进下面这张表。**诊所愿意接诊、保险确认网络和费用、医生决定是否开方要分别落实。** 有国外处方不等于当地药房会配药，也不等于当地医生会照原方案开药。
+把答复写进下面这张表。**诊所愿意接诊、保险确认网络和费用、医生决定是否开方要分别落实。** 有国外处方不等于当地药房会配药（可参看[密苏里州药事指南的境外处方条款](https://pr.mo.gov/boards/pharmacy/practiceguide.pdf#page=71)），也不等于当地医生会照原方案开药。
 
 | 接续事项 | 实际答复与证据 | 尚缺什么、谁补、何时问 |
 |---|---|---|
@@ -106,7 +106,7 @@
 | 材料 | 中国一侧先找 | 美国一侧先找 | 发送前检查 |
 |---|---|---|---|
 | 就诊／出院摘要、检验报告 | 医院官方应用、病案科；未归档部分问临床科室 | 患者门户；缺项联系病历部门（Medical Records／Health Information Management） | 姓名、日期、页码、检验单位和参考范围是否完整 |
-| 计算机断层扫描（CT）、磁共振成像（MRI）等影像 | 放射科的影像服务窗口或医院指定入口 | 放射科影像库（Radiology／Image Library） | 报告之外是否有原始医学影像文件（DICOM格式）；接诊方能否打开 |
+| 计算机断层扫描（CT）、磁共振成像（MRI）等影像 | 放射科的影像服务窗口或医院指定入口 | 放射科影像库（Radiology／Image Library） | 报告之外是否有原始医学影像文件（如 DICOM 医学数字成像和通信格式）；接诊方能否打开 |
 | 当前用药与停药变化 | 原开药医生／药师，结合药品原包装 | 原开药医生／药房药物记录 | 通用名、剂型、规格、每次量、频率及停药项是否经确认 |
 | 尚未出结果 | 开单／治疗团队 | 开单／治疗团队 | 谁查看、预计日期、人在境外时怎样取得解释 |
 
@@ -126,7 +126,7 @@
 
 **中国到美国：** 从[美国食品药品监督管理局（FDA）个人进口说明](https://www.fda.gov/industry/import-basics/personal-importation)按旅客身份阅读。该页的“Foreign Nationals”特指**非美国公民且非美国永久居民**，其中有90天药量说明；持绿卡者不能直接套用这一段。未获美国批准的境外药品另有进口限制，受管制药物还涉及美国缉毒局（DEA）的规定；不能把“有处方／自用／不超过90天”单独当成所有药物都会获准的保证。
 
-**美国到中国：** 不把美国的90天说明当作中国额度。向实际入境口岸海关说明药名、成分、剂型、数量、用途、旅客情况及停留时间，问是否涉及限制、需哪些证明、如何申报；[海关携带物办事指南](https://online.customs.gov.cn/static/pages/guides/000629014001/000629014001.html)提供各直属海关咨询入口和12360。人在境外可从对应直属海关官网找可用联系方式，不假定短号码能直接拨通。冷藏注射剂、生物制品或管制属性不清时，单独写出具体产品，不能仅问“常用药能不能带”。
+**美国到中国：** 不把美国的90天说明当作中国额度。向实际入境口岸海关说明药名、成分、剂型、数量、用途、旅客情况及停留时间，问是否涉及限制、需哪些证明、如何申报；[海关出入境人员携带物检疫办事指南](https://online.customs.gov.cn/static/pages/guides/000629014001/000629014001.html)提供各直属海关咨询入口和12360。人在境外可从对应直属海关官网找可用联系方式，不假定短号码能直接拨通。冷藏注射剂、生物制品或管制属性不清时，单独写出具体产品，不能仅问“常用药能不能带”。
 
 **过境、包装与温控另外问：** 入境允许不等于过境与航空运输条件已解决。按[美国疾病控制与预防中心（CDC）携药旅行说明](https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine)保留标签与处方资料；将温控、随身携带及延误后的处理问题交药师和承运人确认。海关对是否允许进口的答复不能替代药师对储存和使用安全的判断。
 
@@ -149,7 +149,7 @@
 
 ### 假设现有药量不够用到下次复诊
 
-假设某人在中国完成一次复诊，打算回美国继续随访，按现医嘱计算现有药可用到11月12日，但美国诊所最早只能约到11月20日。**这八天如何继续用药？** 出发前把两个日期同时告诉原开药团队和美国诊所，取得可行的临床过渡安排，并逐药核对携带条件；若不能落实，就重新安排就诊或行程，不要为了延长用药天数自行减量。
+假设某人在中国完成一次复诊，打算回美国继续随访，按现医嘱计算现有药可用到11月12日，但美国诊所最早只能约到11月20日。**两个日期相隔 8 天，如何让用药接续得上？** 出发前把两个日期同时告诉原开药团队和美国诊所，取得可行的临床过渡安排，并逐药核对携带条件；若不能落实，就重新安排就诊或行程，不要为了延长用药天数自行减量。
 
 抵达后，请当地医生核对当前药单与国外新增／停用项目；将后续变更反馈给仍参与治疗的另一地团队。未出检查结果仍由原定的人跟进，不能因为换了国家就无人查看。
 
@@ -165,7 +165,7 @@
 >
 > 英文：I will be in [country] from [date] to [date] and need to keep this number for account verification texts. Please confirm line status, messaging and calling availability, roaming charges, extended-use restrictions, and whether I can replace the SIM or eSIM if I lose my phone abroad. How can you verify me if I cannot receive texts on this number? Please tell me where to apply, what documents I need, and how to contact you from abroad.
 
-**运营商实例：** [T-Mobile国际漫游说明](https://www.t-mobile.com/support/coverage/international-roaming-services)将“阻止全部国际漫游”和“阻止收费国际数据漫游”分开，前者会阻止漫游中的通话、短信和数据；页面也列明长期境外使用限制。它说明设置和套餐要分别核对，不能推导为所有美国卡在中国都能免费收验证码。中国运营商的资费、补卡及境外核验条件，需向本人线路的客服取得答复。
+**运营商实例：** [T-Mobile国际漫游说明](https://www.t-mobile.com/support/coverage/international-roaming-services)将“阻止全部国际漫游”和“阻止收费国际数据漫游”分开，前者会阻止该线路通过境外蜂窝漫游通话、收发短信和使用数据。符合条件时仍可通过无线局域网（Wi-Fi）通话和收发短信，可能另收费。页面也列明长期境外使用限制。它说明设置和套餐要分别核对，不能推导为所有美国卡在中国都能免费收验证码。中国运营商的资费、补卡及境外核验条件，需向本人线路的客服取得答复。
 
 **列出每个重要账户的验证方式，不记录密码。** 先列主要邮箱、银行／支付、运营商和近期要用的政务／医疗账户；每个账户只记录下面这些字段。尤其检查“邮箱恢复要旧手机、手机客服又要登录邮箱”的相互依赖。
 

@@ -1,0 +1,38 @@
+# 辅助生殖与跨境收养：先确认路径，再安排两地事务 · v2.1 核查
+
+[核查目录](README.md) · [原始行号对照](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md>) · [本版文件](<../../../checklists/fertility-adoption-planning.md>)
+
+2027 年 1 月 1 日（UTC） · 6 节，15 条记录，其中核实 11 条，修正或补充 2 条，部分核实 2 条。
+
+行号指核查前的原文。判定限于列出的事项，不能据此推断个人资格。多条同名来源对应不同条款或页面。
+
+| 序 | 原行 | 判定 | 核查事项 | 依据、条件及限制 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 3 | 核实 | 辅助生殖与跨境收养适用程序不同 | ASRM跨境医疗意见和中国办法第14条涉及知情同意，国务院列收养和移民各自条件。 | [asrm.org](<https://www.asrm.org/practice-guidance/ethics-opinions/cross-border-reproductive-care-an-ethics-committee-opinion-2022/>) · [nhc.gov.cn](<https://www.nhc.gov.cn/wjw/c100221/202201/e61040c5c38c4b4696cdb3ee68ee27e1/files/%E4%BA%BA%E7%B1%BB%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.pdf>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information/China.html>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process.html>) |
+| 2 | 7–9 | 核实 | 跨境治疗预先确认临床接续与资料传递 | ASRM跨境生殖医疗意见讨论治疗地责任和衔接风险，HHS支持本人获取医疗记录，资料清单为建议。 | [asrm.org](<https://www.asrm.org/practice-guidance/ethics-opinions/cross-border-reproductive-care-an-ethics-committee-opinion-2022/>) · [hhs.gov](<https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html>) |
+| 3 | 11 | 修正或补充 | 所在省卫生健康部门可核对机构准入 | 补入辽宁省官方公布页作为查找示例，名单的地域、时点与项目均有限，非背书。 | [wsjk.ln.gov.cn](<https://wsjk.ln.gov.cn/wsjk/index/gsgg/2026050716494022151/index.shtml>) · [wjw.jiangsu.gov.cn](<https://wjw.jiangsu.gov.cn/art/2026/2/4/art_49511_11725937.html>) · [nhc.gov.cn](<https://www.nhc.gov.cn/wjw/c100221/202201/e61040c5c38c4b4696cdb3ee68ee27e1/files/%E4%BA%BA%E7%B1%BB%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.pdf>) |
+| 4 | 11 | 核实 | 美国诊所成功率数据有滞后且不能视为个人概率 | CDC解读说明数据距治疗周期超过一年，病例构成及治疗方法可不同。 | [cdc.gov](<https://www.cdc.gov/art/success-rates/interpret.html>) |
+| 5 | 17–19 | 部分核实 | 远程治疗及两地分工、费用和保险 | ASRM说明异地照护与成本风险，具体接诊和保障只能分别问机构，正文已列为问题。 | [asrm.org](<https://www.asrm.org/practice-guidance/ethics-opinions/cross-border-reproductive-care-an-ethics-committee-opinion-2022/>) |
+| 6 | 20–21 | 核实 | 冷冻保存和处置须先查同意及法律 | ASRM实验室指导要求卵子和胚胎冻存前知情同意并记录处置选项，中国管理办法明确禁止医疗机构及医务人员实施代孕技术。 | [asrm.org](<https://www.asrm.org/practice-guidance/practice-committee-documents/comprehensive-guidance-for-human-embryology-andrology-and-endocrinology-laboratories-management-and-operations-a-committee-opinion-2022/>) · [asrm.org](<https://www.asrm.org/practice-guidance/ethics-opinions/cross-border-reproductive-care-an-ethics-committee-opinion-2022/>) · [nhc.gov.cn](<https://www.nhc.gov.cn/wjw/c100221/202201/e61040c5c38c4b4696cdb3ee68ee27e1/files/%E4%BA%BA%E7%B1%BB%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.pdf>) |
+| 7 | 23 | 核实 | 不用另一人处方药 | FDA药物安全说明明确不共用处方药。 | [fda.gov](<https://www.fda.gov/media/73758/download#page=8>) |
+| 8 | 23 | 部分核实 | 跨境转运需核对两端接收及合法性 | 专业资料说明实验室流程，不能由此确定任一运输合法。保留不自行安排的建议。 | [asrm.org](<https://www.asrm.org/practice-guidance/practice-committee-documents/comprehensive-guidance-for-human-embryology-andrology-and-endocrinology-laboratories-management-and-operations-a-committee-opinion-2022/>) · [asrm.org](<https://www.asrm.org/practice-guidance/ethics-opinions/cross-border-reproductive-care-an-ethics-committee-opinion-2022/>) |
+| 9 | 27–33 | 核实 | 临床同意、储存安排与付款不能相互替代 | 国家卫健委规定及ASRM专业意见，行程和取消费用属个别确认。 | [nhc.gov.cn](<https://www.nhc.gov.cn/wjw/c100221/202201/e61040c5c38c4b4696cdb3ee68ee27e1/files/%E4%BA%BA%E7%B1%BB%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.pdf>) · [asrm.org](<https://www.asrm.org/practice-guidance/ethics-opinions/cross-border-reproductive-care-an-ethics-committee-opinion-2022/>) · [asrm.org](<https://www.asrm.org/practice-guidance/practice-committee-documents/comprehensive-guidance-for-human-embryology-andrology-and-endocrinology-laboratories-management-and-operations-a-committee-opinion-2022/>) |
+| 10 | 37 | 修正或补充 | 中国一般跨国送养停止，亲属例外须明确 | 国务院中国页截至本轮仍标2026-05-28，Relative Adoption段与江门市民政答复均明确继子女和三代以内旁系同辈血亲的子女，适用海牙程序。 | [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information/China.html>) · [jiangmen.gov.cn](<https://www.jiangmen.gov.cn/gzhd/mz/content/post_3313129.html>) |
+| 11 | 39 | 核实 | 不能外推到所有国内收养或居住情形 | 国务院按国家发布范围和联系方式，国内与跨国路径应分别判断。 | [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information.html>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information/China.html>) |
+| 12 | 43–46 | 核实 | 主管机关、通常居所、国籍、亲属与案件情况 | 国务院列中央机关、收养人资格及儿童移民条件，USCIS说明不同移民程序。 | [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information/China.html>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process.html>) · [uscis.gov](<https://www.uscis.gov/adoption/immigration-through-adoption>) |
+| 13 | 47–48 | 核实 | 收养服务资质、费用及退款分项核对 | 国务院海牙收养家长指南列资质核查、费用和退款。翻译、认证等格式按接收方核对。 | [travel.state.gov](<https://travel.state.gov/content/dam/aa/pdfs/PAP_Guide_1.pdf#page=9>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process.html>) |
+| 14 | 49 | 核实 | 不能绕过收养及移民程序 | 国务院移民签证流程与USCIS资格要求，非正式抱养不能自行产生法律资格。 | [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process/immigrant-visa-process.html>) · [uscis.gov](<https://www.uscis.gov/adoption/immigration-through-adoption>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Intercountry-Adoption-Country-Information/China.html>) |
+| 15 | 51 | 核实 | 收养文件本身不保证入美和国籍 | 国务院关于签证和Child Citizenship Act的条件，部分儿童满足条件才会自动取得美国国籍。 | [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process/immigrant-visa-process.html>) · [travel.state.gov](<https://travel.state.gov/content/travel/en/Intercountry-Adoption/Adoption-Process/how-to-adopt/Obtaining%20Citizenship%20or%20Documenting%20Acquired%20Citizenship%20for%20Adopted%20Children.html>) · [uscis.gov](<https://www.uscis.gov/adoption/immigration-through-adoption>) |
+
+## 逐节对照
+
+下表覆盖本页所有小节。有单独依据的列出序号，其余按标题、说明、操作建议、记录表或导航标明用途。若用其中的建议推断具体法律、医疗或其他事实，该推断仍待核实。
+
+| 小节 | 原行 | 对应核查记录 |
+| --- | --- | ---: |
+| 开篇 | [1–4](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md#L1-L4>) | 1 |
+| 辅助生殖先联系哪家医疗机构 | [5–12](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md#L5-L12>) | 2、3、4 |
+| 治疗前书面确认两地分工 | [13–24](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md#L13-L24>) | 5、6、7、8 |
+| 咨询后如何安排治疗和行程 | [25–34](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md#L25-L34>) | 9 |
+| 先确认能否办理跨境收养 | [35–40](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md#L35-L40>) | 10、11 |
+| 第一次咨询怎样准备与分工 | [41–53](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/checklists/fertility-adoption-planning.md#L41-L53>) | 12、13、14、15 |

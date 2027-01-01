@@ -12,7 +12,7 @@
 - [ ] 决定是否改名及后续手续；跨境使用证明时核对附加证明书（Apostille）和翻译要求。
 - [ ] 如使用婚前协议，提前分别取得适当法律意见，留足披露和审阅时间。
 
-**结婚证明、法律咨询与跨境认证：** [USA.gov：结婚证明](https://www.usa.gov/marriage-certificate) · [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/) · [海牙国际私法会议（HCCH）：附加证明书公约](https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille)。
+**结婚证明、法律咨询与跨境认证：** [USA.gov：结婚证明](https://www.usa.gov/marriage-certificate) · [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/) · [海牙国际私法会议（HCCH）：附加证明书公约](https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille)。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 **在美国结婚，回中国办事要用婚姻证明**
 
@@ -70,7 +70,7 @@
 - [ ] 评估联邦与州申报方式、共同申报责任、多州居住及跨境影响。
 - [ ] 核对当年的预扣税、预缴税与往年记录，必要时咨询税务专业人士。
 
-**税务入口：** [IRS 工具：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [预扣税与预估税指南（IRS Publication 505）](https://www.irs.gov/publications/p505) · [IRS：无辜配偶税务救济](https://www.irs.gov/individuals/innocent-spouse-relief)。
+**税务入口：** [IRS 工具：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [预扣税与预估税指南（IRS Publication 505）](https://www.irs.gov/publications/p505) · [IRS：无辜配偶税务救济](https://www.irs.gov/individuals/innocent-spouse-relief)。 [国税局的适用条件](https://www.irs.gov/individuals/tax-withholding-estimator)要求有雇主发放的工资（W-2），或有联邦所得税预扣的养老金或年金。美国税务非居民不能使用该估算工具。
 
 ## 共同生活与亲友
 

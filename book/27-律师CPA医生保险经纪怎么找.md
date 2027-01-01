@@ -42,7 +42,7 @@
 
 **人在中国，如何就美国的法律事务预约首次咨询。** 从上方 USA.gov 选择法律服务公司（LSC）或法律援助网站（LawHelp），按案件发生地或受理法院所在州找服务。先问是否接此类事项、是否限制收入或居住地、能否远程核验身份。若不符合援助条件，请对方提供当地律师转介服务的名称。预约后再核对执业州和委托范围，单独记录法院规定的原截止日期。
 
-通过美国律师协会（ABA）的州与地方律师转介目录查找本地律师，再向该州负责律师执业管理的机构核对姓名、执业状态及可公开的纪律记录。律师协会会员身份、搜索广告和执照有效都不能单独证明该律师擅长你的问题。
+美国律师协会（ABA）的两份目录本次访问时都只显示故障公告。可先从上面的美国政府法律援助页查找当地服务，再向所在州的律师执业管理机构核对律师姓名、执业状态及公开的纪律记录。律师协会会员身份、搜索广告和执照有效都不能单独证明该律师擅长你的问题。
 
 **查资格：** [ABA：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/) · [ABA：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。
 
@@ -92,7 +92,7 @@
 
 重大交易或迁居前需要的预测、方案比较、预缴税和税务通知处理，不一定包含在年度报税费中。要求写清适用税年、涉及州或国家、关键假设、你需提供的资料和完成时间。不要等交易已完成才询问如何记录。
 
-**规划入口：** [预扣税与预估税指南（IRS Publication 505）](https://www.irs.gov/publications/p505) · [IRS 工具：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [IRS：跨境纳税人资料](https://www.irs.gov/individuals/international-taxpayers)。复杂交易仍需要专业人士把规则应用到具体事实。
+**规划入口：** [预扣税与预估税指南（IRS Publication 505）](https://www.irs.gov/publications/p505) · [IRS 工具：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [IRS：跨境纳税人资料](https://www.irs.gov/individuals/international-taxpayers)。复杂交易仍需要专业人士把规则应用到具体事实。 [国税局的适用条件](https://www.irs.gov/individuals/tax-withholding-estimator)要求有雇主发放的工资（W-2），或有联邦所得税预扣的养老金或年金。美国税务非居民不能使用该估算工具。
 
 ## 选择医生与安排就诊
 

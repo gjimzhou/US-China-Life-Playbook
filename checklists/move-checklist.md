@@ -12,7 +12,7 @@
 - [ ] 核对电梯、装卸区、停车、搬家许可及楼宇要求的保险证明。
 - [ ] 核验搬家公司、书面报价、物品责任与索赔程序，安排宠物和必要仓储。
 
-**搬家公司核验：** [美国联邦汽车运输安全管理局（FMCSA）：搬家消费者保护](https://www.fmcsa.dot.gov/protect-your-move) · [FMCSA：查询注册搬家公司](https://www.fmcsa.dot.gov/protect-your-move/search-mover)。州内搬家还要查本州监管机关。
+**美国跨州搬家公司核验：** [美国联邦汽车运输安全管理局（FMCSA）：搬家消费者保护](https://www.fmcsa.dot.gov/protect-your-move) · [FMCSA：查询注册搬家公司](https://www.fmcsa.dot.gov/protect-your-move/search-mover)。州内搬家请另查本州监管机关的登记和投诉渠道。
 
 ## 保险与公共服务
 
@@ -31,14 +31,14 @@
 
 **地址变更入口：** [美国邮政署（USPS）：正式申请邮件改址](https://moversguide.usps.com/) · [美国国税局（IRS）：更新税务地址](https://www.irs.gov/faqs/irs-procedures/address-changes/address-changes) · [美国公民及移民服务局（USCIS）：更新地址](https://www.uscis.gov/addresschange) · [USA.gov：州机动车办事入口](https://www.usa.gov/state-motor-vehicle-services)。
 
-**向移民局报告地址变更：** 除适用豁免外，依法需登记的在美外国人应在搬家后10日内报告；在线改址时填入每个待审申请的收据号。曾提交经济担保书（Form I-864）且担保协议仍有效的担保人，另须在30日内提交担保人地址变更通知（Form I-865）；永久居民担保人的10日报告义务同时保留。具体条件、特殊案件渠道与凭证要求见[第37章地址报告说明](../book/37-移民身份与文件维护.md#5-搬家后及时核对地址报告义务)。本段局部核验：2026-09-28；[依据记录](../maintenance/reviews/2026-09-28-immigration-address.md)。
+**向移民局报告地址变更：** 除适用豁免外，依法需登记的在美外国人应在搬家后10日内报告；使用移民局在线改址工具时填入每个待审申请的收据号。曾提交经济担保书（Form I-864）且担保协议仍有效的担保人，另须在30日内提交担保人地址变更通知（Form I-865）；永久居民担保人的10日报告义务同时保留。具体条件、特殊案件渠道与凭证要求见[第37章地址报告说明](../book/37-移民身份与文件维护.md#5-搬家后及时核对地址报告义务)。本段局部核验：2026-09-28；[依据记录](../maintenance/reviews/2026-09-28-immigration-address.md)。
 
 ## 医疗与照护衔接
 
 - [ ] 更新医保地址并核对医保服务网络，按需要寻找医生、牙医、药房与兽医。
-- [ ] **医保市场（Marketplace）保障：** 如果搬到新的邮编区／县、跨州，或符合其他主要居住地变更情形，立即检查是否符合特别参保条件。联邦医保市场当前通常要求搬家前60天内至少有**1天符合条件的医保保障**；从外国或美国领地搬入、联邦认可部落成员／阿拉斯加原住民索赔解决法（ANCSA）等有当前例外。只为治疗搬家或度假停留不算符合条件的搬家。
-- [ ] 符合条件的搬家后通常应在**60天内**完成医保市场计划选择；若要求核验，准备旧／新地址和原有保障证明。不要把“改了HealthCare.gov个人资料地址”当成已经选好新计划。
-- [ ] **跨州医保市场：** 搬到新州后，通常需要按新州要求创建或提交新的医保市场申请，而不是把旧州计划直接改地址继续使用。确认旧保障结束日期、新保障生效日期和首期保费，避免断保或重叠。
+- [ ] **医保市场（Marketplace）保障：** 搬到其他邮编区、县或州时，先查主要居住地变更是否让自己可以选择新的合格医保计划。仅为治疗或度假而暂住不符合这项条件。通常还要在搬家前60天内至少有**1天符合条件的医保保障**。按[特别参保规则](https://www.ecfr.gov/current/title-45/section-155.420)，以下情形可免除这项既往保障要求：在这60天内至少有1天居住在外国或美国领地；属于联邦认可部落的成员或《阿拉斯加原住民索赔解决法》（ANCSA）所涉公司的股东；在这60天内或最近一次参保期内，至少有1天住在医保市场没有合格计划可供选择的服务区。
+- [ ] 符合条件的搬家后通常应在**60天内**完成医保市场计划选择；若要求核验，按通知准备新旧住址、搬家日期及适用的既往保障或例外证明。不要把“改了HealthCare.gov个人资料地址”当成已经选好新计划。
+- [ ] **跨州医保市场：** 跨州迁居后，须按迁入州要求重新提交医保市场申请并选择新计划。确认旧保障结束日期、新保障生效日期和[首期保费缴纳要求](https://www.healthcare.gov/coverage-outside-open-enrollment/confirm-special-enrollment-period/)，避免断保或重叠。
 - [ ] 转移必要病历、处方与预约，避免搬家造成关键用药中断。
 
 **搬家后更新医保市场信息：** [HealthCare.gov：特别参保期](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/) · [HealthCare.gov：向医保市场报告搬家](https://www.healthcare.gov/reporting-changes/when-you-move/) · [美国医疗保险和医疗补助服务中心（CMS）：特别参保期工作参考（2026年3月）](https://www.cms.gov/files/document/special-enrollment-periods-march-2026.pdf)。
@@ -70,13 +70,13 @@
 - [ ] 核对州税居民身份、工资预扣、工作地点和迁居证据。
 - [ ] 请专业人士检查遗产与医疗指示文件、专业执照及医保适用性。
 
-**跨州核验：** [USA.gov：州政府入口](https://www.usa.gov/state-governments) · [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。
+**跨州核验：** [USA.gov：州政府入口](https://www.usa.gov/state-governments) · [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 ## 中美迁居或长期停留
 
 **海运家具先到，人还在另一边**
 
-凭提单号联系目的地承运人，分别问清关文件交给谁、何时开始计仓储费、送货能否改期。把免费期最后一天和改约截止时刻按目的地时区记进日历。请对方书面列出代收人需要出示的证件、授权格式和改址费用，再决定等本人还是请人代收。
+按[美国联邦海事委员会（FMC）的搬家提示](https://www.fmc.gov/about/bureaus-offices/consumer-affairs-dispute-resolution-services/moving-dos-and-donts/)核实清关责任。凭提单号联系目的地承运人，分别问清关文件交给谁、何时开始计仓储费、送货能否改期。把免费期最后一天和改约截止时刻按目的地时区记进日历。请对方书面列出代收人需要出示的证件、授权格式和改址费用，再决定等本人还是请人代收。
 
 代收人对照装箱单清点件数，先拍下箱号、封条和外包装的破损情况。少件时在签收记录上写明缺哪几箱，留一份副本并当天联系承运人确认索赔入口、时限和包装保留要求。
 
