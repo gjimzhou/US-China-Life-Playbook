@@ -25,6 +25,10 @@ class EditorialTests(unittest.TestCase):
                 self.assertNotRegex(line, r"现场人(?!员|身)|远程人(?!员)|完成信号|完成节点|全部搞定|重开订单", where)
                 previous = line
 
+    def test_route_advice_remains_labelled_in_search(self):
+        text = (ROOT / "checklists/action-plans.md").read_text(encoding="utf-8")
+        self.assertIn("> **内容性质：办事与交接建议。**", text.split("## ", 1)[0])
+
     def test_v2_review_inventory(self):
         """Historical snapshot. Later additions do not change the audit denominator."""
         report = (ROOT / "docs/audits/v2-full-language-2027-01-01.md").read_text(encoding="utf-8")
