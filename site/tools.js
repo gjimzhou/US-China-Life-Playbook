@@ -46,7 +46,7 @@ window.ReadingTools=(()=>{
  }
  function desk(out){
   Reader.trackView('desk');
-  out.append(n('h1','我的待办'),hint('仅汇总这个浏览器里已开始勾选的清单。共用设备时请留意屏幕和备份文件。请勿在站内记录个人资料。'));
+  out.append(n('h1','我的待办'),hint('这里列出你在这个浏览器里勾选过的清单。共用设备上的其他人也可能看到这些记录和备份。请勿填写个人资料。'));
   const controls=n('div');controls.className='desk-tools';
   const list=n('div');list.setAttribute('aria-live','polite');
   const show=n('input');show.type='checkbox';show.id='desk-all';
@@ -76,7 +76,7 @@ window.ReadingTools=(()=>{
     const title=unit?.title||doc.title;
     const meter=n('progress');meter.max=total;meter.value=done;meter.setAttribute('aria-label',title);
     const dest='#'+new URLSearchParams({doc:doc.path,section:first.id,...(done===total?{}:{pending:'1'})});
-    row.append(link(title,dest),meter,n('small','已勾选 '+done+' / '+total+(done===total?' · 可回看':' · 定位到下一项')));
+    row.append(link(title,dest),meter,n('small','已勾选 '+done+' / '+total+(done===total?' · 可回看':' · 继续下一项')));
     list.append(row);
    }
    list.append(link('浏览六条跨境办事路线','#doc=checklists%2Faction-plans.md'));

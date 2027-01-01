@@ -20,7 +20,7 @@
 
 摘要用于快速交接，不替代完整病历。真实资料只保存在私人系统，不填写到公开仓库。
 
-**病历获取入口：** [HHS：获取个人病历](https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html) · [HHS：病历查阅权](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html)。在美国，受 HIPAA 约束的机构通常需要提供规定范围内的病历访问与副本渠道；中国病历取得见第 05 章。
+**病历获取入口：** [美国卫生与公众服务部（HHS）的个人病历获取指南](https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html) · [HHS：病历查阅权](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html)。在美国，受《健康保险流通与责任法》（HIPAA）约束的机构通常需要提供规定范围内的病历访问与副本渠道；中国病历取得见第 05 章。
 
 ## 2. 用药清单必须可读、可复制
 
@@ -50,7 +50,7 @@
 
 **医院说先结清欠款才给病历。** 先问清是欠诊疗费，还是本次复制与邮寄的费用。按上方 HHS 个人病历说明，在适用 HIPAA 查阅权的范围内，不能仅因诊疗账单未付拒给本人副本。请对方把两项费用分列。仍拒绝时索取书面理由和隐私办公室的联系方式。可写 “Is this charge for copying my records or for past medical care? Please send the written reason if my access request is denied.”
 
-**规则与范围：** 对适用《健康保险流通与责任法案》（HIPAA）查阅权的机构，收到请求后通常应在 **30个日历日内**采取规定行动；这不是默认可以拖延30天。确实无法及时完成时，对同一请求只能延长一次、最多再加30天，并须在最初期限内书面说明原因和预计完成日期。适用州法可能要求更快。查阅权有法定例外，不能等同于任何内部文件都必须提供。
+**规则与范围：** 对适用 HIPAA 查阅权规定的机构，收到请求后通常应在 **30个日历日内**采取规定行动；这不是默认可以拖延30天。确实无法及时完成时，对同一请求只能延长一次、最多再加30天，并须在最初期限内书面说明原因和预计完成日期。适用州法可能要求更快。查阅权有法定例外，不能等同于任何内部文件都必须提供。
 
 本人按此查阅权申请副本，收费须在规定范围内、合理且按成本计算；不是机构叫作“病历费”就都合法。复印人工、所需介质、邮资及事先同意的摘要可能计费，检索、调取、身份核实和系统维护等成本不能直接转为此类收费。第三方自行索取、诉讼调证或其他授权路径不应未经核对就套用本人申请的规则。
 

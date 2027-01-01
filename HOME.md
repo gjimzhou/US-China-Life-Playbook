@@ -1,6 +1,6 @@
 # 中美双栖人生指南
 
-**现在就要办事？** [六条跨境办事路线](checklists/action-plans.md)把住院、探亲、失业、用药、换号和移民补件拆成可以逐项确认的动作，并附现场问法与完成标准。每次只选一条，勾选保存在自己的浏览器。
+家人住院，第一通电话打给谁？离职后，家里的医保还能用到哪一天？[六条跨境办事路线](checklists/action-plans.md)列出先要办的事，并附中英文问法。你可以逐项勾选，稍后在同一浏览器里打开“我的待办”接着办。
 
 典型双栖场景：[人在美国、父母在中国住院](checklists/parents-emergency.md#今天住院时如何分工) · [两地换医生与用药接续](checklists/two-country-living.md#医疗交接跟着人走) · [父母赴美探亲](checklists/parents-us-visit.md)。其他日常事项从[生活筹备地图](checklists/practical-life-map.md)进入。
 

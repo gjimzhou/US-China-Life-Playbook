@@ -123,13 +123,13 @@ FDIC 不承保共同基金等证券。证券投资者保护公司（SIPC）针�
 
 | 供款项目 | 2026 年 | 2027 年 |
 |---|---:|---:|
-| 401(k)、403(b)、政府 457 计划及联邦 TSP 的一般雇员递延供款 | 24,500 | 25,500 |
-| 上述多数计划当年年满 50 岁及以上的一般追加额度 | 8,000 | 8,500 |
+| 401(k)、403(b)、政府雇主的 457 计划和联邦政府节俭储蓄计划（Thrift Savings Plan，TSP）的雇员递延供款上限 | 24,500 | 25,500 |
+| 上述多数计划的一般追加额度（当年 50 岁及以上） | 8,000 | 8,500 |
 | 其中当年满 60、61、62 或 63 岁者适用的较高追加额度 | 11,250 | 11,750 |
 | 传统与罗斯个人退休账户（IRA）合计一般供款 | 7,500 | 7,500 |
 | IRA 年满 50 岁及以上的追加额度 | 1,100 | 1,100 |
 
-两档雇主计划追加额度择适用的一档，不叠加。先确认计划是否提供追加、本人资格和已扣金额。雇员递延、雇主供款及计划年度总额各有规则。IRA 能否扣除、能否直接向罗斯 IRA 供款还受收入等条件影响。2027 年的其他限制请按计划当年文件核对。
+雇主计划的两档追加额度只适用其中一档，不能相加。先向计划管理员确认计划是否允许追加、自己是否符合条件，再查已扣金额。雇员递延、雇主供款及计划年度总额各有规则。IRA 能否扣除、能否直接向罗斯 IRA 供款还受收入等条件影响。2027 年的其他限制请按计划当年文件核对。
 
 [美国国税局公布的两年供款限额及适用条件](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)（2026-11-12 公布，2027-01-01 核对表中项目）。
 
@@ -140,7 +140,7 @@ FDIC 不承保共同基金等证券。证券投资者保护公司（SIPC）针�
 - 年末年龄 **50+** 的一般追加供款上限为 **$8,000**；当年年龄 **60、61、62 或 63** 的多数适用 401(k) / 403(b) / 政府雇主的 457 / TSP 参与者可用更高的 **$11,250** 追加供款。
 - **2026 罗斯追加供款规则：** 如果上一年度从设立计划的雇主取得的工资超过 **$150,000**，且计划提供罗斯供款功能 / 追加供款，适用参与者的 2026 追加供款一般必须作为罗斯供款（Roth contributions）。这个 $150k 门槛与 高薪雇员（HCE）门槛、罗斯个人退休账户的修正后调整总收入渐退门槛不是同一个概念。
 - 传统及罗斯个人退休账户（Traditional IRA、Roth IRA） 的 2026 合计供款上限为 **$7,500**；年龄 50+ IRA 追加供款为 **$1,100**，所以一般合计 $8,600，仍不能超过适用符合条件的应税劳动报酬。传统个人退休账户（Traditional IRA） 税前扣除与罗斯个人退休账户（Roth IRA） 直接供款资格另受 修正后调整总收入（MAGI）及工作单位退休计划等规则影响。
-- SIMPLE、SEP、个人雇主的 401(k)、457(b) 特殊追加供款、403(b) 十五年规则以及同时参加多个互不关联雇主的计划时有另外合并与协调规则，不要只拿上面一张表硬套。
+- SIMPLE、SEP、个人雇主的 401(k)、457(b) 特殊追加供款、403(b) 十五年规则以及同时参加多个互不关联雇主的计划时有另外合并与协调规则，需要按具体计划分别核对。
 
 **退休 / HSA 继续看：** [IRS：2026年退休供款限额](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) · [IRS：各类退休计划通胀调整限额](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions) · [IRS：Catch-up contributions — 含 2026 Roth catch-up rule](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions) · [IRS：个人退休账户供款限额](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) · [DOL：退休计划](https://www.dol.gov/general/topic/retirement) · [健康储蓄及相关医疗账户税务指南（IRS Publication 969）](https://www.irs.gov/publications/p969)。具体计划资格、供款来源与雇主规则仍按当年计划文件核对。
 
