@@ -14,6 +14,8 @@
 - [ ] 理解不可退款部分、取消策略和旅行保障的生效条件。
 - [ ] 确认境外医疗、必要的医疗转运及租车保障，不能只看保险名称。
 
+先把出发地、中转口岸、下一站和日期写在一行。拟用中国内地过境免签时，先看[原路往返与去第三地的区别](../book/29-旅行长期停留与全球Mobility.md#4-转机地也要检查)。改签后还要重查客票、活动区域、边检和携药要求。
+
 **预订前核验：** [U.S. State Department：各国旅行信息](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages.html) · [美国护照办理](https://travel.state.gov/content/travel/en/passports.html) · [State Department：境外健康与就医](https://travel.state.gov/content/travel/en/international-travel/before-you-go/your-health-abroad.html)。
 
 ## 医疗与药物
@@ -24,6 +26,8 @@
 - [ ] 偏远行程确认医疗接应与转运入口及保险限制。
 
 **医疗 / 携药：** [CDC：旅行健康](https://wwwnc.cdc.gov/travel/) · [CDC：携药出境](https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine) · [TSA：药品安检规则](https://www.tsa.gov/travel/security-screening/whatcanibring/medical)。
+
+美国安检网页打不开时，[美国政府机构名录](https://www.usa.gov/agencies/transportation-security-administration)列有运输安全管理局（TSA）电话 1-866-289-9673。在美国可报出机场、物品、剂型和容量，询问如何申报和接受检查。境外打不通时，请在美家人代问一般规定，或向出发机场查询安检联络方式。记录答复和日期，药品能否入境还要按下面的步骤逐站确认。
 
 **中美往返经第三国中转，常用药怎样逐段核对**
 
@@ -45,13 +49,17 @@
 
 ## 出发前再次确认
 
+准备凭提前回美许可或临时保护身份旅行文件离开美国，有既往停留问题或不确定记录时，在订票前就请律师核对[离境可能对返美产生的影响](../book/37-移民身份与文件维护.md#12-不能按朋友经历推断离境后果)。
+
 - [ ] 机票姓名与证件一致，确认行李、接送和住宿地址。
 - [ ] 合法永久居民（绿卡持有人）如计划长期离境，分别确认：返美旅行证件、是否需要回美证、放弃永久居民身份的风险，以及对入籍连续居住和实际在美停留要求的影响；不要用“每6个月回来一次”替代分析。
-- [ ] 如果预计连续离美超过1年，出发前核对旅行文件申请（Form I-131）及回美证要求；不要假设人在国外后还能补办同样的申请流程。
+- [ ] 美国永久居民预计连续离美达到或超过一年时，离美前核对返美旅行证件。申请回美证（Form I-131）时本人须在美国，寄件前查当前地址。
 - [ ] 如未来计划入籍，任何单次超过6个月的离境都应记录支持连续居住的真实事实；离境1年或以上，另核对是否打断连续居住，以及本人是否属于可用Form N-470的特殊情形。
 - [ ] 核对天气与安全通知，保存必要离线路线。
 - [ ] 测试漫游或电话卡、账户认证及恢复在境外是否可用。
 - [ ] 安排住所、邮件、宠物及家人照护，确定谁能处理限期通知。
+
+[第 37 章的回美证寄件步骤](../book/37-移民身份与文件维护.md#13-永久居民长期出境前把三套规则分开)列出如何按申请用途查地址，以及旧址已经寄出时怎样跟进。临时离境恰好一年也要核对，依据见[美国联邦法规第 8 编第 211.1 条第 (a)(2) 项](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-211/section-211.1)。
 
 **绿卡 / 入籍入口：** [USCIS：永久居民国际旅行](https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident) · [USCIS：旅行文件申请（Form I-131）](https://www.uscis.gov/i-131) · [USCIS：连续居住与实际在境时间](https://www.uscis.gov/citizenship/continuous-residence-and-physical-presence-requirements-for-naturalization) · [USCIS：保留入籍连续居住资格申请（Form N-470）](https://www.uscis.gov/n-470)。
 
