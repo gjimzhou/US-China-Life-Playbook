@@ -8,17 +8,21 @@
 | `HOME.md` / `CONTENTS.md` | 网站阅读导览与完整主题目录 |
 | `book/` / `checklists/` | 正文与场景清单，保留稳定地址 |
 | `references/` | 来源规范、编辑状态与事实审查边界 |
-| `docs/reader/` / `maintenance/` / `audits/` / `releases/` | 读者工具、工程维护、审计、历史版本 |
+| `docs/reader/`、`docs/maintenance/` | 读者工具说明和[维护操作索引](README.md) |
+| `docs/audits/`、`docs/releases/` | 定期审计与固定版说明 |
+| `maintenance/` | 事实复核台账、来源监测配置与[依据记录](../../maintenance/reviews/README.md) |
+| `.github/` | Issue 与 PR 模板、测试、发布、依赖和监测工作流 |
 | `site/` | 阅读器、永久内容 ID、路由兼容和服务配置 |
 | `scripts/` | 构建、导出、链接与回归检查 |
 | `updates/` | 人工选择的新内容／重要修订，不从提交自动推送 |
-| `_site/` | 生成的部署产物，不直接编辑 |
+| `_site/`、`_export/`、`_maintenance/`、`_tools/` | 生成的站点、导出中间文件、报告和本地构建工具，不提交 |
 
 ## 本地检查
 
-Python 3.12+、Node 22、Java 21。安装 Pandoc 3.11 后，首次安装其余依赖：
+从包含完整历史的仓库根目录运行命令。历史链接检查要读取旧提交，浅克隆请先补齐历史。使用 Python 3.12、Node 22、Java 21 和 Pandoc 3.11。在 macOS 或 Linux 的终端中初始化依赖。维护日期按 UTC 处理，避免本地时区跨日时把当天的记录判为未来。
 
 ```sh
+export TZ=UTC
 python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -26,6 +30,8 @@ npm ci
 npx playwright install firefox
 python scripts/validate.py --quick
 ```
+
+仅核对文档入口、相对文件链接和当前目录数量可运行 `python -m unittest discover -s scripts -p "test_documentation.py"`。新增读者页时同步 `CONTENTS.md`、`README.md` 和 `HOME.md`，保留历史报告中的原始数字。
 
 完整检查：`python scripts/validate.py`。它执行单元测试、维护台账、网站、历史路由、浏览器回归、六种导出和 EPUBCheck；需要空闲的8765端口。`--quick`不包含浏览器和导出，不可作为发布验收。
 

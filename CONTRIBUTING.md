@@ -88,8 +88,10 @@
 
 一条内容的价值在于帮助读者少犯高后果错误、更快找到机构、知道何时寻求专业帮助，并把一次性知识转化为长期准备。
 
-最后编辑：2026-09-21
+**纠错只需要提供三件事。** 打开[反馈模板](https://github.com/gjimzhou/US-China-Life-Playbook/issues/new/choose)，写出页面及小节、具体问题、适用地区与日期并附原始来源。没有可靠结论时，直接说明待核实的内容即可。公开讨论中请使用虚构例子。
 
-读者功能与维护说明见 [reader-services.md](docs/reader-services.md)。修改标题或文件名时保留 `site/content-ids.json` 中的稳定ID；新增内容需分配新ID。只有面向读者的新内容或重要修订才加入 `updates/entries.json`，普通小修不发布订阅通知。
+**准备提交改动。** 从最新 main 创建独立分支。先对照[任务与文件](docs/maintenance/README.md)，按[开发说明](docs/maintenance/development.md)运行快速检查，在 PR 写明影响范围和仍未核实的部分。完整检查通过后再合并。提交前避免包含本地生成目录和个人资料。
+
+读者功能与维护说明见 [读者服务](docs/reader/reader-services.md)。修改标题或文件名时保留 `site/content-ids.json` 中的稳定ID；新增内容需分配新ID。只有面向读者的新内容或重要修订才加入 `updates/entries.json`，普通小修不发布订阅通知。
 
 提交 PR 前请阅读[授权范围与贡献条款](LICENSING.md)：贡献者保留权利，并允许本项目审核、修改、发布与生成官方离线版本；正文和代码分别适用其范围，第三方材料须标注许可。工程贡献从[维护者入口](AGENTS.md)开始，通过 Issue 和 PR 记录问题、修改与验证。

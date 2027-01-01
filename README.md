@@ -5,9 +5,18 @@
 [![版权 保留权利](https://img.shields.io/badge/版权-保留权利-blue)](COPYRIGHT.md)
 
 
-在美国生活，同时保持与中国的家庭和社会连接：遇到事情找谁、准备哪些材料、下一步怎么办。按需阅读，无须从头读完。
+写给在美国生活、也要照顾中国家人和处理两地事务的读者。先找到眼下要办的事，再查负责机构、所需材料和后续安排。
 
-**[打开阅读网站 →](https://gjimzhou.github.io/US-China-Life-Playbook/)** · [全书目录](CONTENTS.md) · [场景入口](checklists/life-events-index.md) · [PDF](https://gjimzhou.github.io/US-China-Life-Playbook/downloads/US-China-Life-Playbook.pdf) · [EPUB](https://gjimzhou.github.io/US-China-Life-Playbook/downloads/US-China-Life-Playbook.epub) · [全部下载](DOWNLOADS.md) · [维护文档](docs/README.md)
+**[打开阅读网站 →](https://gjimzhou.github.io/US-China-Life-Playbook/)** · [按生活事件查找](checklists/life-events-index.md) · [全书目录](CONTENTS.md) · [PDF](https://gjimzhou.github.io/US-China-Life-Playbook/downloads/US-China-Life-Playbook.pdf) · [EPUB](https://gjimzhou.github.io/US-China-Life-Playbook/downloads/US-China-Life-Playbook.epub) · [全部下载](DOWNLOADS.md)
+
+| 你想做什么 | 从这里开始 |
+| --- | --- |
+| 处理两地的急事 | [父母在中国住院](checklists/parents-emergency.md#今天住院时如何分工) · [账户受限](checklists/bank-account-restriction.md) · [旅行中断](checklists/travel-disruption.md) |
+| 准备长期往返 | [两地生活](checklists/two-country-living.md) · [父母赴美探亲](checklists/parents-us-visit.md) · [换手机或号码](checklists/device-number-transition.md) |
+| 报告错误或修订正文 | [反馈入口](https://github.com/gjimzhou/US-China-Life-Playbook/issues/new/choose) · [贡献指南](CONTRIBUTING.md) · [来源规范](references/source-policy.md) |
+| 接手维护或开发 | [仓库地图](docs/README.md) · [日常维护](docs/maintenance/README.md) · [本地验证与发布](docs/maintenance/development.md) |
+
+反馈内容会公开。只贴页面、小节和可公开查证的来源，请勿附证件、病历、账单或账号截图。
 
 ## 网页阅读
 
@@ -93,9 +102,9 @@
 
 ## 项目状态
 
-当前为持续更新的在线版：40 章正文、52 份清单与事件导航。功能上线不代表所有事实已获专业审定；已知问题与事实覆盖以[编辑进度](references/editorial-status.md)为准。
+当前目录有 40 章正文、61 页清单与事件导航。网站和个人下载随主分支更新，引用固定快照请选[正式版本](https://github.com/gjimzhou/US-China-Life-Playbook/releases/latest)。[复核记录入口](maintenance/reviews/README.md)解释最近尝试、完整核验和未决问题的区别。
 
-[变更日志](CHANGELOG.md) · [当前版本说明](docs/releases/v1.3.md) · [文档导航](docs/README.md) · [仓库结构与开发发布](docs/maintenance/development.md)。
+[变更日志](CHANGELOG.md) · [读者更新](https://gjimzhou.github.io/US-China-Life-Playbook/#view=updates) · [维护队列](https://github.com/gjimzhou/US-China-Life-Playbook/issues/7) · [构建与部署](https://github.com/gjimzhou/US-China-Life-Playbook/actions/workflows/pages.yml)
 
 ## 灵感来源与致谢
 

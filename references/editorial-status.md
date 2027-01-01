@@ -1,6 +1,6 @@
 # 编辑审查进度
 
-此表是维护任务清单，不是全书已获医学、法律或税务审定的声明。
+本页按日期保留编辑和审查记录。当前工作以[维护队列](https://github.com/gjimzhou/US-China-Life-Playbook/issues/7)和[逐项复核记录](../maintenance/reviews/README.md)为准。审查范围以每条记录为限。
 
 ## 当前维护入口
 
@@ -8,7 +8,7 @@
 
 2026-09-25文风修订：完整审阅第23、25、27章的表达与结构，统一写作规范，并处理其他章节的指定残留表达。逐小节范围、保留条件与验证见[中文表达与章节结构修订记录](../docs/audits/editorial-chinese-2026-09-25.md)。这次语言编辑不更新事实核验日期；其他章节的局部改动不计为整章重审。
 
-当前正式版本为[v1.2](../docs/releases/v1.2.md)。持续维护采用[固定工作流](https://github.com/gjimzhou/US-China-Life-Playbook/blob/main/docs/maintenance-workflow.md)和[范围台账](https://github.com/gjimzhou/US-China-Life-Playbook/blob/main/maintenance/review-registry.json)。以下按轮次保留历史记录；当时的数量和日期不是当前全站核验状态，当前文件数量以构建输出为准。
+查阅[最新正式版](https://github.com/gjimzhou/US-China-Life-Playbook/releases/latest)、[维护流程](../docs/maintenance/maintenance-workflow.md)与[范围台账](https://github.com/gjimzhou/US-China-Life-Playbook/blob/main/maintenance/review-registry.json)。下列历史数量、版本和日期对应各自批次，当前内容以[全书目录](../CONTENTS.md)为准。
 
 ## 已完成与边界
 
