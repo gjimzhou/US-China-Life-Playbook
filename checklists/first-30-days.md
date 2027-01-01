@@ -12,8 +12,8 @@
 
 ### 居家安全
 
-- [ ] 测试烟雾报警器，核对一氧化碳报警器的适用安装要求与工作状态。
-- [ ] 了解当地的急救、消防和报警电话；美国为 911，中国医疗急救为 120。
+- [ ] 测试烟雾报警器，安排此后每月测试，核对一氧化碳报警器的适用安装要求与工作状态。
+- [ ] 了解当地的急救、消防和报警电话；美国为 911，中国大陆医疗急救为 120。
 - [ ] 保存美国中毒咨询入口，了解附近医院急诊的位置。
 - [ ] 预约心肺复苏（CPR）、自动体外除颤器（AED）与急救培训。
 - [ ] 找到物业或房屋紧急维修服务的联系方式。
@@ -64,7 +64,7 @@
 
 详见[遗产与失能规划](../book/10-Estate-Planning与失能.md)。
 
-**授权说明与律师转介：** [美国国家医学图书馆：预先医疗意愿与医疗代理](https://medlineplus.gov/advancedirectives.html) · [美国消费者金融保护局（CFPB）：代他人管理财务](https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/) · [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)。
+**授权说明与律师转介：** [美国国家医学图书馆：预先医疗意愿与医疗代理](https://medlineplus.gov/advancedirectives.html) · [美国消费者金融保护局（CFPB）：代他人管理财务](https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/) · [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)。本次访问 ABA 目录时显示网站故障公告，也可从 [USA.gov 法律援助目录](https://www.usa.gov/legal-aid)查询。
 
 ## 第三周：医疗与两地办事渠道
 
@@ -94,7 +94,7 @@
 - [ ] 确认常用医院、医保及家人现场办事渠道。
 - [ ] 了解政务服务与消费者投诉的当地入口。
 
-12315 无法提交时，按[投诉对象、受理地和网页以外的提交渠道](../book/12-中国政府与办事入口.md#3-消费投诉与违法举报要分清)留存材料与收件证据；社保查不到时另看[查询后备路径](../book/12-中国政府与办事入口.md#13-社保医保与公积金逐项核对)。
+全国 12315 平台无法提交时，可按[市场监管总局规定第八条](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_e4d03a20c0fd49769e408c7bf3791ff5.html)查 12315 热线、公布的邮寄地址或受理窗口，再按[投诉对象、受理地和网页以外的提交渠道](../book/12-中国政府与办事入口.md#3-消费投诉与违法举报要分清)留存材料与收件证据；社保查不到时另看[查询后备路径](../book/12-中国政府与办事入口.md#13-社保医保与公积金逐项核对)。
 
 **中国政务与投诉渠道：** [国家政务服务平台](https://gjzwfw.www.gov.cn/) · [国家社会保险公共服务平台](https://si.12333.gov.cn/) · [国家医保服务平台](https://fuwu.nhsa.gov.cn/) · [全国 12315 平台](https://www.12315.cn/)。
 
@@ -136,7 +136,7 @@
 - [ ] 选择一项可持续参加的本地活动。
 - [ ] 恢复与重要亲友、同学或专业同行的联系。
 
-**财务 / 税务核验：** [美国联邦存款保险公司：存款保险估算工具（FDIC EDIE）](https://edie.fdic.gov/) · [IRS：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [美国金融犯罪执法网络：境外金融账户申报（FinCEN FBAR）](https://www.fincen.gov/report-foreign-bank-and-financial-accounts)。
+**财务 / 税务核验：** [美国联邦存款保险公司：存款保险估算工具（FDIC EDIE）](https://edie.fdic.gov/) · [IRS：预扣税估算工具](https://www.irs.gov/individuals/tax-withholding-estimator) · [美国金融犯罪执法网络：境外金融账户申报（FinCEN FBAR）](https://www.fincen.gov/report-foreign-bank-and-financial-accounts)。IRS 预扣税估算工具只适用于工资由雇主用 W-2 表申报，或领取的养老金、年金已预扣联邦所得税的人。按美国联邦所得税规则属于非居民的，不能使用这一工具。非居民雇员填写 W-4 时请另查 [IRS 第 1392 号通知](https://www.irs.gov/pub/irs-pdf/n1392.pdf)。
 
 ## 月末演练：家人能否找到资料并接手
 
@@ -156,3 +156,5 @@
 
 
 模板最后编辑：2026-09-21
+
+2027-01-01 补核。核对美国 911、[中国大陆 120](https://www.jinan.gov.cn/col/col118356/art/2026/art_0c3c7739bb5449858ae3354840994e9f.html)、报警器维护、信用冻结与市场监管投诉渠道。所链接的成人疫苗表标注 2025 年 7 月 2 日，接种前请向医疗人员确认当季建议。

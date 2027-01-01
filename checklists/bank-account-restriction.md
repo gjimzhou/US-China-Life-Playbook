@@ -27,7 +27,7 @@
 | 法院扣押或其他法律程序 | 索取银行收到的命令或通知信息，核对案号、机关与期限，及时找律师；不能只找客服催解冻 |
 | 银行决定关闭 | 关闭日期、剩余资金如何合法领取、未结交易、对账单取得方法，以及可用的复核渠道 |
 
-[美国货币监理署（OCC）的说明](https://www.helpwithmybank.gov/help-topics/fraud-scams/fraud/check-fraud/fraud-closed.html)提到诈骗或未清算票据可导致交易冻结或关户；本人账户受限的具体原因仍需向银行核实。[法院扣押涉及联邦福利款项](https://www.helpwithmybank.gov/help-topics/debt-credit-scores/debt-management/garnishments/garnish-frozen.html)可能有保护与异议程序，范围取决于资金和法律条件，按通知及时求助。
+[美国货币监理署（OCC）的说明](https://www.helpwithmybank.gov/help-topics/fraud-scams/fraud/check-fraud/fraud-closed.html)针对存入伪造或未清算票据的情形指出，银行通常可因欺诈活动冻结交易或关闭账户。未清算本身不能证明发生了欺诈。本人账户受限的具体原因仍需向银行核实。[法院扣押涉及联邦福利款项](https://www.helpwithmybank.gov/help-topics/debt-credit-scores/debt-management/garnishments/garnish-frozen.html)可能有保护与异议程序，范围取决于资金和法律条件，按通知及时求助。
 
 **若银行要求补资料：先取得缺项清单，再上传。** 按银行指示逐项准备当前证件、其认可的地址证明、相关交易凭证或资金来源资料；说明材料所反映的真实情况，不把邮件接收地址冒充居住地址，也不因为人在海外就自行选择某种税务身份表格。请银行指出具体表格及需澄清的字段，税务身份不确定时由合格税务专业人士判断。
 
@@ -78,3 +78,5 @@
 核验日期：2026-09-23。已核对OCC上述两类说明与CFPB投诉入口；本页不推定冻结原因、法定解除时限或个人豁免。
 
 境外账户受限流程整改：2026-10-22。限定复核CFPB投诉流程、OCC相关提示及监管查询入口；补件、远程核验和余额返还均需实际银行确认。[来源与虚构走查](../maintenance/reviews/2026-10-22-overseas-bank-restriction.md)。
+
+2027-01-01 补核。另核对[支票存款暂留](https://www.consumerfinance.gov/ask-cfpb/how-quickly-can-i-get-money-after-i-deposit-a-check-into-my-checking-account-what-is-a-deposit-hold-en-1023/)与[停止自动扣款的后果](https://www.consumerfinance.gov/ask-cfpb/how-do-i-stop-automatic-payments-from-my-bank-account-en-2023/)，区分银行限制与法院扣押。

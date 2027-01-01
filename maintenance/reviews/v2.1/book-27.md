@@ -1,0 +1,67 @@
+# 27 — 律师、注册会计师（CPA）、医生、保险经纪怎么找 · v2.1 核查
+
+[核查目录](README.md) · [原始行号对照](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md>) · [本版文件](<../../../book/27-律师CPA医生保险经纪怎么找.md>)
+
+2027 年 1 月 1 日（UTC） · 33 节，17 条记录，其中核实 14 条，修正或补充 1 条，部分核实 2 条。
+
+行号指核查前的原文。判定限于列出的事项，不能据此推断个人资格。多条同名来源对应不同条款或页面。
+
+| 序 | 原行 | 判定 | 核查事项 | 依据、条件及限制 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 35–37 | 核实 | 聘请律师 | 联邦贸易委员会列经办、费用、经验和书面约定，美国政府提供法律援助查找。 | [consumer.ftc.gov](<https://consumer.ftc.gov/articles/hiring-lawyer>) · [usa.gov](<https://www.usa.gov/legal-aid>) |
+| 2 | 43–47 | 部分核实 | 律师转介与资格核实 | 法律服务公司与LawHelp列在美国政府法律援助页。原协会目录访问异常，另列可用渠道。州执业资格和援助资格各查。 | [usa.gov](<https://www.usa.gov/legal-aid>) · [americanbar.org](<https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/>) · [americanbar.org](<https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/>) · [lsc.gov](<https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help>) |
+| 3 | 51–55 | 核实 | 律师收费 | 聘请律师指南列小时、定额、预付款和按结果计费等，按州与案件类型核定。 | [consumer.ftc.gov](<https://consumer.ftc.gov/articles/hiring-lawyer>) |
+| 4 | 67–69 | 核实 | 报税人资质 | 国税局列注册税务师、注册会计师及律师等类别，付费报税与代理权有别。 | [irs.gov](<https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications>) · [irs.gov](<https://www.irs.gov/tax-professionals/choosing-a-tax-professional>) |
+| 5 | 73–75 | 核实 | 会计师执照 | 全国州会计委员会协会列明发证单位为州委员会，可按州查网站。 | [nasba.org](<https://nasba.org/licensure/gettingacpalicense/>) · [nasba.org](<https://nasba.org/stateboards/>) |
+| 6 | 77–79 | 核实 | 名录和识别号 | 国税局名录只覆盖特定资质或项目，报税人识别号本身未证明执业能力。 | [irs.gov](<https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications>) · [irs.gov](<https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers>) |
+| 7 | 81 | 核实 | 数据库来源 | 协会说明数据来自参与地区的州委员会。无结果另向发证机关核实。 | [nasba.org](<https://nasba.org/blog/2026/03/12/all-about-cpaverify/>) · [nasba.org](<https://nasba.org/stateboards/>) |
+| 8 | 87–95 | 核实 | 申报与预缴 | 按国税局建议核对申报表及收款账户，预扣和预缴另算，委托范围另订。 | [irs.gov](<https://www.irs.gov/tax-professionals/choosing-a-tax-professional>) · [irs.gov](<https://www.irs.gov/publications/p505>) · [apps.irs.gov](<https://apps.irs.gov/app/tax-withholding-estimator>) |
+| 9 | 95 | 修正或补充 | 预扣估算器 | 有雇主工资或符合预扣条件的养老金等才可使用，税务非居民另查。 | [irs.gov](<https://www.irs.gov/individuals/tax-withholding-estimator>) |
+| 10 | 101–103 | 核实 | 医师资质 | 州医学委员会联合会提供各州目录。患者还须另核专科和医保网络。 | [fsmb.org](<https://www.fsmb.org/contact-a-state-medical-board/>) · [medicare.gov](<https://www.medicare.gov/care-compare/?providerType=Physician>) · [docinfo.org](<https://www.docinfo.org/>) · [medicare.gov](<https://www.medicare.gov/publications/10050-le-medicare-and-you.pdf#page=143>) |
+| 11 | 117–119 | 核实 | 癌症第二意见 | 美国国家癌症研究所建议与主治医生协调病历资料和时机，其他疾病另询专科。 | [cancer.gov](<https://www.cancer.gov/about-cancer/managing-care/services>) |
+| 12 | 125–139 | 核实 | 保险监管与投诉 | 按州核对执照、保单与投诉。具体代理关系、佣金和生效条件留待合同确认。 | [content.naic.org](<https://content.naic.org/state-insurance-departments>) · [nipr.com](<https://nipr.com/licensing-center>) · [content.naic.org](<https://content.naic.org/consumer>) · [content.naic.org](<https://content.naic.org/consumer/how-to-file-complaint>) |
+| 13 | 145–149 | 核实 | 投资人员披露 | 金融业监管局说明有些记录涉及未决或未经证实的指控。 | [finra.org](<https://www.finra.org/investors/investing/working-with-investment-professional/about-brokercheck>) · [investor.gov](<https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional>) · [brokercheck.finra.org](<https://brokercheck.finra.org/>) · [investor.gov](<https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/using-iapd>) |
+| 14 | 157–159 | 核实 | 许可和投诉 | 按地区找消费者保护或许可主管部门，个人安排不等于许可证。 | [usa.gov](<https://www.usa.gov/state-consumer>) · [usa.gov](<https://www.usa.gov/state-local-governments>) |
+| 15 | 171–173 | 核实 | 财务资料与汇款 | 资料最小化、核对临时收款指令和独立确认，分别参照账户安全和商业邮件冒名指引。 | [cisa.gov](<https://www.cisa.gov/secure-our-world>) · [ic3.gov](<https://www.ic3.gov/CrimeInfo/BEC>) |
+| 16 | 175–179 | 核实 | 委托更换 | 联邦贸易委员会聘请律师指南。替换手续依协议、法院和具体程序而定。 | [consumer.ftc.gov](<https://consumer.ftc.gov/articles/hiring-lawyer>) · [usa.gov](<https://www.usa.gov/legal-aid>) |
+| 17 | 193 | 部分核实 | 律师协会转介目录的可用性 | 本次访问原目录只显示网站故障公告。可先查美国政府法律援助页或法律服务公司。能否受理及执业状态仍须向当地机构确认。 | [usa.gov](<https://www.usa.gov/legal-aid>) · [lsc.gov](<https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help>) · [americanbar.org](<https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/>) |
+
+## 逐节对照
+
+下表覆盖本页所有小节。有单独依据的列出序号，其余按标题、说明、操作建议、记录表或导航标明用途。若用其中的建议推断具体法律、医疗或其他事实，该推断仍待核实。
+
+| 小节 | 原行 | 对应核查记录 |
+| --- | --- | ---: |
+| 开篇 | [1–6](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L1-L6>) | 开篇说明 |
+| 初次联系与委托准备 | [7–8](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L7-L8>) | 说明、建议或重复提醒 |
+| 先用一段话描述问题 | [9–12](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L9-L12>) | 说明、建议或重复提醒 |
+| 委托前核实候选人的资格 | [13–18](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L13-L18>) | 说明、建议或重复提醒 |
+| 初次咨询可以直接用这五个问题 | [19–30](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L19-L30>) | 说明、建议或重复提醒 |
+| 寻找和委托律师 | [31–32](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L31-L32>) | 说明、建议或重复提醒 |
+| 询问律师的相关经验、经办人员和服务内容 | [33–40](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L33-L40>) | 1 |
+| 律师转介目录是起点 | [41–48](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L41-L48>) | 2 |
+| 律师费用包括哪些项目 | [49–56](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L49-L56>) | 3 |
+| 按经办人的经验、时间和费用选择事务所 | [57–60](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L57-L60>) | 说明、建议或重复提醒 |
+| 税务服务 | [61–62](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L61-L62>) | 说明、建议或重复提醒 |
+| 根据收入类型和涉及地区选择税务专业人士 | [63–70](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L63-L70>) | 4 |
+| 不同税务资质分别向谁核实 | [71–84](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L71-L84>) | 5、6、7 |
+| 确认谁编制、谁复核、谁答疑 | [85–90](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L85-L90>) | 8 |
+| 税务规划与报税委托分开写 | [91–96](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L91-L96>) | 8、9 |
+| 选择医生与安排就诊 | [97–98](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L97-L98>) | 说明、建议或重复提醒 |
+| 先确认专科和接诊条件 | [99–104](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L99-L104>) | 10 |
+| 网络评价能说明哪些问题 | [105–108](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L105-L108>) | 说明、建议或重复提醒 |
+| 如何联系初级保健医生 | [109–114](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L109-L114>) | 说明、建议或重复提醒 |
+| 征求第二意见前，先确认可等待多久 | [115–120](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L115-L120>) | 11 |
+| 保险代理与经纪 | [121–122](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L121-L122>) | 说明、建议或重复提醒 |
+| 先说明风险，再了解保险产品 | [123–128](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L123-L128>) | 12 |
+| 独立经纪能比较哪些公司的产品 | [129–132](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L129-L132>) | 12 |
+| 请对方书面说明保障缺口与承保条件 | [133–140](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L133-L140>) | 12 |
+| 金融顾问与住房承包商 | [141–142](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L141-L142>) | 说明、建议或重复提醒 |
+| 核实金融从业人员、所属机构及披露记录 | [143–150](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L143-L150>) | 13 |
+| 问清收费、利益冲突和资产托管 | [151–154](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L151-L154>) | 说明、建议或重复提醒 |
+| 按所在地要求核查承包商资质 | [155–160](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L155-L160>) | 14 |
+| 费用、资料与后续联系 | [161–162](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L161-L162>) | 说明、建议或重复提醒 |
+| 比较总费用时先明确服务范围 | [163–168](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L163-L168>) | 说明、建议或重复提醒 |
+| 敏感材料通过核实的渠道传递 | [169–174](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L169-L174>) | 15 |
+| 联系不上经办人时，寻求协调或另行委托 | [175–180](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L175-L180>) | 16 |
+| 专业人士联系方式与服务约定 | [181–195](<https://github.com/gjimzhou/US-China-Life-Playbook/blob/838305e4b8fe3c82b0ffc13a77b3e570b00d08ff/book/27-%E5%BE%8B%E5%B8%88CPA%E5%8C%BB%E7%94%9F%E4%BF%9D%E9%99%A9%E7%BB%8F%E7%BA%AA%E6%80%8E%E4%B9%88%E6%89%BE.md#L181-L195>) | 17 |

@@ -11,7 +11,7 @@
 | 课外班、体育、音乐 | 实际运营机构 | 年龄／水平、课程内容、时段、地点、人数和退出条件 |
 | 夏令营或假期托管 | 营地／机构负责人 | 日期、每日起止、接送、住宿与照护、许可或监管入口 |
 
-不要只凭房产网站确定学区，也不要把某活动的名额当作学校已录取。向官方注册人员确认材料缺失时的替代办法，不自行放弃申请。美国司法部说明，孩子享有公立中小学教育权利，不因本人或父母／监护人的公民身份或移民身份而改变；具体遇到阻碍时保留答复并联系学区或合适的法律帮助。[司法部关于公立学校入学权利的说明](https://www.justice.gov/usao-nj/civil-rights-enforcement/public-education)
+不要只凭房产网站确定学区，也不要把某活动的名额当作学校已录取。向官方注册人员确认材料缺失时的替代办法，不自行放弃申请。美国司法部说明，孩子享有公立中小学教育权利，不因本人或父母／监护人的公民身份或移民身份而改变；具体遇到阻碍时保留答复并联系学区或合适的法律帮助。[司法部关于公立学校入学权利的说明](https://www.justice.gov/usao-nj/civil-rights-enforcement/public-education) · [美国教育部关于平等入学权的说明](https://www.ed.gov/laws-and-policy/civil-rights-laws/title-vi/title-vi-key-issues/equal-rights-public-education-regardless-of-immigrationcitizenship-status)
 
 ## 材料、提交和结果分开跟进
 

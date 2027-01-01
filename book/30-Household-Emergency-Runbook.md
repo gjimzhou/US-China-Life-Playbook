@@ -108,7 +108,7 @@
 
 确认谁负责处理、下一步做什么，按规定提交必要答复并保留凭证。投诉、协商或联系保险公司，未必会使诉讼期限暂停计算。
 
-**找律师：** [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/) · [ABA：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。
+**找律师：** [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/) · [ABA：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 ## 12. 政府或税务通知
 
@@ -128,7 +128,7 @@
 
 总目录打不开时，可[从目的地页面查询领区联系方式](29-旅行长期停留与全球Mobility.md#20-护照遗失按签发国流程补办)。
 
-**美国护照遗失：** [美国国务院：护照丢失或被盗](https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html) · [美国使领馆目录](https://www.usembassy.gov/)。其他国籍使用相应签发国使领馆。
+**美国护照遗失：** [美国国务院：护照丢失或被盗](https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html) · [美国使领馆目录](https://www.usembassy.gov/)。其他国籍使用相应签发国使领馆。
 
 [使领馆目录打不开时，查目的地联系方式和国务院紧急电话](29-旅行长期停留与全球Mobility.md#20-护照遗失按签发国流程补办)。
 
@@ -150,7 +150,7 @@
 
 ## 16. 家人身故
 
-死亡尚未确认或情况不明时，先联系当地急救或相应机构；已在医疗或临终照护中则按其说明办理。先照顾在世家人与动物、保护住所、联系必要亲属及适当专业人员。
+突然发现有人失去反应时，若在医院，立即呼叫在场医护人员。在家且已有临终照护预案的，按预案立即联系指定团队。其他情况下，若死亡未经确认，立即呼叫当地急救，按调度员指示行动。之后再安排家人和宠物照护，保护住所并通知必要人员。
 
 不要在悲痛或权限未明时急于转移资产、偿还他人声称应付的全部债务或关闭账户。后续见[身故后的实际操作](35-死亡后的实际操作与Estate-Administration.md)。
 
@@ -178,7 +178,7 @@
 
 ## 19. 区域灾害、停电停水或暂时不能回家
 
-先判断住宅是否仍然安全。查看当地应急管理部门、公共事业公司与楼宇正式通知；火灾、燃气、一氧化碳、结构危险、突发洪水或收到官方撤离指令时先离开危险区域。
+火灾、燃气泄漏、一氧化碳报警或建筑结构有危险时，先避险并联系当地紧急服务。遇到洪水，按当地应急部门指示撤离。**不要涉水或开车穿过积水。** 若洪水把人困在楼内，向高处转移并求救，避免进入封闭阁楼。查看[美国联邦应急管理署的洪水避险指引](https://www.ready.gov/floods)及当地应急通知。
 
 大面积停电、停水或几天无法回家时，先安排好用药、医疗设备、孩子和父母的照护、宠物安置及临时住所。再确认怎样联系家人、充电和付款，如何取得工作设备、联系房屋或车辆保险公司，以及谁有权进出楼宇。极端温度、电梯、医疗设备、空气质量等都可能改变是否适合继续留在家中。
 

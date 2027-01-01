@@ -10,9 +10,28 @@ def attach_review_summaries(root, docs):
     registry = json.loads((root / 'maintenance/review-registry.json').read_text())
     for doc in docs:
         entries = [e for e in registry['entries'] if e['path'] == doc['path']]
-        if not entries:
+        # The edition records and the ongoing maintenance schedule have different scopes.
+        lines = []
+        path = doc['path']
+        stem = path.split('/')[-1].removesuffix('.md')
+        if path.startswith('book/'):
+            slug = 'book-' + stem.split('-')[0]
+        elif path.startswith('checklists/'):
+            slug = 'list-' + stem
+        else:
+            slug = 'guide-' + stem
+        edition = 'maintenance/reviews/v2.1/' + slug + '.md'
+        if (root / edition).is_file():
+            # Read the published per-page counts, without maintaining a second registry.
+            overview = next(line for line in (root / edition).read_text(encoding='utf-8').splitlines()
+                            if line.startswith('2027 年 1 月 1 日（UTC） · '))
+            lines += ['**v2.1 事实核查**　' + overview, '',
+                      '[查看本页逐项依据、适用条件和未决事项](' + REPO + edition + ')。'
+                      '结论仅限记录中的具体事项，办理前请核对适用日期和个人条件。', '']
+        if not entries and not lines:
             continue
-        lines = [NOTICE, '']
+        if entries:
+            lines += ['**定期维护记录**', '', NOTICE, '']
         for e in entries:
             state = {'complete': '登记范围已完成核验', 'partial': '最近仅部分核验，仍有缺口'}.get(e.get('review_status'), '尚未记录核验结果')
             lines.append('- **' + e['scope'] + '**：' + state + '。')

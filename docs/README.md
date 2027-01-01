@@ -30,7 +30,7 @@
 
 持续更新的[网站下载清单](https://gjimzhou.github.io/US-China-Life-Playbook/downloads/manifest.json)记录实际源码提交。引用固定快照请使用 [Releases](https://github.com/gjimzhou/US-China-Life-Playbook/releases)，仓库当前版本见 [VERSION](../VERSION)。
 
-- [变更日志](../CHANGELOG.md) · [v2.0](releases/v2.0.md) · [v1.3](releases/v1.3.md) · [v1.2](releases/v1.2.md) · [v1.1](releases/v1.1.md) · [v1.0](releases/v1.0.md)
+- [变更日志](../CHANGELOG.md) · [v2.1](releases/v2.1.md) · [v2.0](releases/v2.0.md) · [v1.3](releases/v1.3.md) · [v1.2](releases/v1.2.md) · [v1.1](releases/v1.1.md) · [v1.0](releases/v1.0.md)
 - [审计索引](audits/README.md) · [历史改进方案](maintenance/improvement-plan-2026-09-27.md) · [后续取舍与验收](audits/improvement-plan-2026-09-28.md)
 - [版权与使用说明](../COPYRIGHT.md) · [授权与第三方材料](../LICENSING.md)
 

@@ -53,11 +53,11 @@
 - 保险经纪人：______
 - 银行或证券机构官方反欺诈电话：______
 
-**专业入口：** [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/) · [美国国税局（IRS）：选择税务专业人士](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) · [美国金融业监管局经纪人与券商资质查询（FINRA BrokerCheck）](https://brokercheck.finra.org/) · [美国证券交易委员会投资顾问资质查询（SEC IAPD）](https://adviserinfo.sec.gov/)。
+**专业入口：** [美国律师协会（ABA）：律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)（2027-01-01 复查时显示网站服务中断通知。低收入家庭寻找民事法律援助，也可查[法律服务公司（LSC）](https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help)） · [美国国税局（IRS）：选择税务专业人士](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) · [美国金融业监管局经纪人与券商资质查询（FINRA BrokerCheck）](https://brokercheck.finra.org/) · [美国证券交易委员会投资顾问资质查询（SEC IAPD）](https://adviserinfo.sec.gov/)。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 ## 中国现场支援
 
-- 医疗急救：**120**；当地其他紧急求助电话：______
+- 中国内地医疗急救：**120**；当地其他紧急求助电话：______
 - 主要与备用现场联系人：______
 - 医院、物业及家务联系人：______
 - 当地政务服务渠道：______
@@ -114,3 +114,5 @@
 
 
 模板校订：2026-09-21
+
+2027-01-01 补充核对：复查中美急救号码、医疗信息授权、专业人员查询和消费投诉入口。未实际提交任何表格。

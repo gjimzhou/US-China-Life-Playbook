@@ -11,7 +11,7 @@
 
 | 你想做什么 | 从这里开始 |
 | --- | --- |
-| 想知道先办什么、怎样开口问 | [六条跨境办事路线](checklists/action-plans.md) · [v2.0 使用与升级说明](docs/releases/v2.0.md) |
+| 想知道先办什么、怎样开口问 | [六条跨境办事路线](checklists/action-plans.md) · [v2.1 修订与查证说明](docs/releases/v2.1.md) · [v2.0 使用与升级说明](docs/releases/v2.0.md) |
 | 处理两地的急事 | [父母在中国住院](checklists/parents-emergency.md#住院当天家属如何分工) · [账户受限](checklists/bank-account-restriction.md) · [旅行中断](checklists/travel-disruption.md) |
 | 准备长期往返 | [两地生活](checklists/two-country-living.md) · [父母赴美探亲](checklists/parents-us-visit.md) · [换手机或号码](checklists/device-number-transition.md) |
 | 报告错误或修订正文 | [反馈入口](https://github.com/gjimzhou/US-China-Life-Playbook/issues/new/choose) · [贡献指南](CONTRIBUTING.md) · [来源规范](references/source-policy.md) |

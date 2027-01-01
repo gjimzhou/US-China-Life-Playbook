@@ -6,7 +6,7 @@
 
 ## 安全与紧急联络
 
-- [ ] 核对烟雾及适用的一氧化碳报警器测试、更换安排；按制造商要求持续维护。
+- [ ] 每月测试烟雾报警器，核对烟雾和一氧化碳报警器的更换与维护安排，按制造商说明操作。
 - [ ] 家人知道如何联系当地应急服务、如何逃生、应急物资放在哪里。
 - [ ] 核对急救培训与复训需要，更新家庭紧急信息表。
 - [ ] 确认宠物由谁照护、谁能临时代替，核对用品是否齐全、夜间能联系哪家兽医诊所。
@@ -18,9 +18,9 @@
 
 - [ ] 主要邮箱和金融账户的多因素认证可用；优先评估通行密钥或安全密钥等抗钓鱼方式。
 - [ ] 安全保管恢复码，确认备用的账户恢复方式不完全依赖同一手机或邮箱。
-- [ ] 根据家人的选择核对信用冻结（credit freeze）状态。通过 AnnualCreditReport.com 查看三家信用报告机构各自的报告，发现异常及时处理。目前每家机构最多每周提供一次免费报告，年度复查无须每周查询。
-- [ ] 核对美国国税局（IRS）账户与当年身份保护码（Identity Protection PIN，IP PIN）：持续加入者每年取得新码；一次性加入者年末自动退出，下一年需要时重新加入。当年提交往年或修正联邦税表，也使用提交当年的有效识别码。
-- [ ] 核对美国社会保障局（SSA）个人账户（my Social Security）的上一年收入记录。发现漏记或错误尽早更正；普通情况下不要拖过该税年结束后**3年、3个月、15天**的更正期限，超过后只剩法定例外。
+- [ ] 根据家人的选择核对信用冻结（credit freeze）状态。通过 AnnualCreditReport.com 查看三家信用报告机构各自的报告，发现异常及时处理。通过该网站，每周可向每家机构免费查询一次，无须每周都查。遇到因信用报告而被拒贷等情形，另查 [FTC 说明的额外免费查询条件](https://consumer.ftc.gov/articles/free-credit-reports)。
+- [ ] 核对美国国税局（IRS）账户与当年身份保护码（Identity Protection PIN，IP PIN）：持续加入者每年取得新码；一次性加入者年末自动退出，下一年需要时重新加入。当年提交往年或修正联邦税表，也使用提交当年的有效识别码。IRS 公告提示，在线 IP PIN 系统计划维护至 2027 年 1 月中旬，实际恢复时间请查[系统公告](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin)。
+- [ ] 美国社会保障局（SSA）建议在 8 月登录个人账户（my Social Security），核对上一年的收入记录。发现漏记或错误时，尽早申请更正。工资记录一般须在实际发薪的纳税年度结束后 **3 年 3 个月 15 天**内更正。超过期限后，只有符合法定例外的情形才能更正。
 - [ ] 检查密码管理器的合法应急访问安排与已授权设备。
 
 **安全防护与记录查询：** [美国网络安全和基础设施安全局（CISA）：网络安全日常防护](https://www.cisa.gov/secure-our-world) · [免费信用报告官方入口（AnnualCreditReport.com）](https://www.annualcreditreport.com/index.action) · [境外访问失败后的电话／邮寄申请](../book/15-网络安全与身份盗窃.md#7-冻结与欺诈警示的办理方式不同) · [身份盗用举报与恢复（IdentityTheft.gov）](https://www.identitytheft.gov/) · [IRS：申请身份保护码](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin) · [IRS：身份保护码常见问题](https://www.irs.gov/identity-theft-fraud-scams/frequently-asked-questions-about-the-identity-protection-personal-identification-number-ip-pin) · [SSA：核对收入记录](https://www.ssa.gov/prepare/review-record-earnings) · [SSA：更正收入记录](https://www.ssa.gov/faqs/en/questions/KA-02603.html)。
@@ -53,7 +53,7 @@
 - [ ] 如果本人是原账户持有人，且适用首次最低提取可延至次年4月1日的规则，请决定当年提取还是延期。延期后，首笔提取和次年12月31日到期的第二笔提取可能在同一自然年内完成。继承账户的受益人分配不能直接套用此期限，须按上一项单独核对。
 - [ ] 对照付款确认、机构入账和报税表，不只看银行已扣款。
 
-**税务记录与存款保障查询：** [国税局个人账户（IRS Online Account）](https://www.irs.gov/payments/online-account-for-individuals) · [IRS：获取税务记录](https://www.irs.gov/individuals/get-transcript) · [IRS：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [IRS：最低提取要求](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) · [IRS：退休账户受益人规则](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-beneficiary) · [美国联邦存款保险公司（FDIC）存款保险估算工具（EDIE）](https://edie.fdic.gov/)。
+**税务记录与存款保障查询：** [国税局个人账户（IRS Online Account）](https://www.irs.gov/payments/online-account-for-individuals) · [IRS：获取税务记录](https://www.irs.gov/individuals/get-transcript) · [IRS：预扣税估算工具](https://www.irs.gov/individuals/tax-withholding-estimator) · [IRS：最低提取要求](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) · [IRS：退休账户受益人规则](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-beneficiary) · [美国联邦存款保险公司（FDIC）存款保险估算工具（EDIE）](https://edie.fdic.gov/)。IRS 预扣税估算工具只适用于工资由雇主用 W-2 表申报，或领取的养老金、年金已预扣联邦所得税的人。按美国联邦所得税规则属于非居民的，不能使用这一工具。
 
 ## 缴款与申报对账表
 
@@ -77,7 +77,7 @@
 - [ ] 确认附近急诊科和紧急门诊的位置。情况危急时，立即求助，不要等到查清是否在医保网络内才就医。
 - [ ] 家庭成员接近65岁时，提前核对美国联邦医疗保险（Medicare）的首次参保期和现有雇主医保，确认特别参保期是否适用。
 
-如果只记得“在国内打过”，先请原接种点补开疫苗品种和接种日期记录。把凭证交给下一家诊所或药房，问清哪些剂次可以计入、还缺哪些材料、何时需要复查。遇到[当季接种表日期不一致](../book/02-预防医学.md#3-疫苗计划需要连同注释一起看)时，请接种方核对适用的表和脚注，不要仅凭表头自行安排补种。
+如果只记得“在国内打过”，先请原接种点补开疫苗品种和接种日期记录。把凭证交给下一家诊所或药房，问清哪些剂次可以计入、还缺哪些材料、何时需要复查。美国疾控中心有关[境外接种记录的说明](https://www.cdc.gov/vaccines/hcp/imz-best-practices/special-situations.html)还要求留意接种年龄与剂次间隔。遇到[当季接种表日期不一致](../book/02-预防医学.md#3-疫苗计划需要连同注释一起看)时，请接种方核对适用的表和脚注，不要仅凭表头自行安排补种。
 
 **预防服务、病历与参保说明：** [美国预防服务工作组（USPSTF）：A与B等级的预防服务建议](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations) · [美国疾病控制与预防中心（CDC）：成人疫苗接种安排](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html) · [美国卫生与公众服务部（HHS）：获取个人病历](https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html) · [Medicare：医保保障何时生效](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start)。
 
@@ -92,7 +92,7 @@
 
 - [ ] 确认国税局、社会安全局和州车辆管理机构账户可用。
 - [ ] 检查护照、驾照、移民身份及工作文件期限和待办。
-- [ ] 如果会乘美国境内商业航班，确认常用州驾照或身份证件是否符合联邦身份证件标准（REAL ID）。不符合时，确认仍持有有效护照、护照卡、全球入境计划（Global Entry）证件等运输安全管理局（TSA）可接受的替代证件。
+- [ ] 年满 18 岁、计划搭乘美国境内商业航班的旅客，确认常用州驾照或身份证件是否符合联邦身份证件标准（REAL ID）。不符合时，确认仍持有有效护照、美国护照卡、全球入境计划（Global Entry）证件等运输安全管理局（TSA）可接受的替代证件。
 - [ ] 地址变化分别核对各机构要求，不能只做邮政转寄。
 
 **政府账户与证件查询：** [美国政府办事入口（USA.gov）](https://www.usa.gov/) · [社会安全个人账户（my Social Security）](https://www.ssa.gov/myaccount/) · [移民局在线账户（myUSCIS）](https://my.uscis.gov/) · [美国护照办理](https://travel.state.gov/content/travel/en/passports.html) · [TSA：机场安检身份证件标准（REAL ID）](https://www.tsa.gov/real-id) · [TSA：机场安检可接受证件](https://www.tsa.gov/travel/security-screening/identification)。
@@ -125,3 +125,5 @@
 模板校订与动态规则核验：2026-09-21
 
 2026-10-23定点复核：[IRS首次与后续RMD期限](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds)与[受益人分配因素](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-beneficiary)。本次只澄清原账户持有人和继承账户的适用边界，不重核整份年度清单。
+
+2027-01-01 补核。补查 IP PIN 系统维护、SSA 收入记录、年度最低提取及乘机证件。所链接的成人疫苗表标注 2025 年 7 月 2 日，请接种机构确认当前适用建议。

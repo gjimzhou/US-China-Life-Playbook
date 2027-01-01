@@ -5,11 +5,11 @@
 
 ## 分别确认学校、医疗和财务权限
 
-**规则说明：** 美国教育部说明，《家庭教育权利与隐私法》（Family Educational Rights and Privacy Act，FERPA）规定的相关权利，在学生年满18岁或进入高等教育机构时转移给学生。后者不受年龄限制。家长能否查看教育记录，还要看学生是否同意或法律是否另有例外；不能把学校规则套用到医疗病历。
+**规则说明：** 美国教育部说明，《家庭教育权利与隐私法》（Family Educational Rights and Privacy Act，FERPA）通常适用于[获得美国教育部主管项目资助的教育机构](https://studentprivacy.ed.gov/faq/which-educational-agencies-or-institutions-does-ferpa-apply)。学生年满 18 岁或开始在高等教育机构就读时，相关权利转移给学生。高等教育阶段不受年龄限制。未满 18 岁同时在高中和大学就读时，家长仍保有[针对高中教育记录的相应权利](https://studentprivacy.ed.gov/faq/if-student-under-18-enrolled-both-high-school-and-local-college-do-parents-have-right-inspect)。家长能否查看教育记录，还要看学生是否同意或法律是否另有例外。校外就诊的病历披露另按适用的医疗隐私规定办理。
 
 **查依据：** [教育部：学生教育记录隐私](https://studentprivacy.ed.gov/ferpa) · [符合资格的学生定义](https://studentprivacy.ed.gov/content/eligible-student)。
 
-医疗决策和病历访问依适用法律与授权范围处理。向医疗机构询问如何登记本人指定的联系人、授权披露医疗资料和办理代理手续。子女成年后，家长原有的代理账号能否继续使用，也要向医疗机构确认。见[美国卫生与公众服务部（HHS）：医疗资料代理人](https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html)。
+医疗决策和病历访问依适用法律与授权范围处理。据[美国卫生与公众服务部（HHS）关于校内诊所的说明](https://www.hhs.gov/hipaa/for-professionals/faq/does-ferpa-or-hipaa-apply-to-records-on-students-at-health-clinics/index.html)，适用 FERPA 的高校所办诊所保存的学生记录，通常属于 FERPA 所称的教育记录或治疗记录，不适用《健康保险可携性与责任法》（HIPAA）隐私规则。向医疗机构询问如何登记本人指定的联系人、授权披露医疗资料和办理代理手续。子女成年后，家长原有的代理账号能否继续使用，也要向医疗机构确认。见[美国卫生与公众服务部（HHS）：医疗资料代理人](https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html)。
 
 **学生在美国、父母在中国时，如何办理授权**
 
@@ -39,3 +39,5 @@
 最后编辑与局部核验：2026-09-23。当时教育部仅取得官方搜索信息，HHS个人代表说明已读取。具体州成年年龄、学校例外与医疗文件效力需分别确认。
 
 2026-10-23定点复核：已读取教育部FERPA问答原文，确认18岁或进入高等教育机构时权利转移的范围；新增实际授权交接，不刷新其他州法和医疗文件效力。
+
+2027-01-01 补核。补查同时就读高中和大学时的权限及校内诊所记录适用规则。

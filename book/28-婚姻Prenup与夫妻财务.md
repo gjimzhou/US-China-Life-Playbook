@@ -14,7 +14,7 @@
 
 核对税务申报、工资预扣、雇主福利、医疗和其他保险、退休受益人、遗产文件、银行权限及紧急联系人。逐项记录生效日期与接收确认。参见[结婚清单](../checklists/marriage-checklist.md)，不要把举行婚礼当成所有机构已获通知。
 
-**结婚后常用入口：** [美国国税局（IRS）：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [HealthCare.gov：特别参保期](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/) · [美国劳工部（DOL）：医保特别参保常见问题](https://www.dol.gov/node/25144) · [DOL：退休计划与雇员保障法常见问题](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/retirement-plans-and-erisa)。
+**结婚后常用入口：** [美国国税局（IRS）：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator) · [HealthCare.gov：特别参保期](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/) · [美国劳工部（DOL）：医保特别参保常见问题](https://www.dol.gov/node/25144) · [DOL：退休计划与雇员保障法常见问题](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/retirement-plans-and-erisa)。 [国税局的适用条件](https://www.irs.gov/individuals/tax-withholding-estimator)要求有雇主发放的工资（W-2），或有联邦所得税预扣的养老金或年金。美国税务非居民不能使用该估算工具。
 
 **结婚后，先按参保渠道确认期限。**
 

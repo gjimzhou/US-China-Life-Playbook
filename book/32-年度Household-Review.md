@@ -58,7 +58,7 @@
 
 银行扣款、税务账户入账和报税表采用的金额要相互对应；不一致时留原始凭证并找专业人士查明。见[第14章](14-美国税务与State-Residency.md)。
 
-**查税务记录与预扣额：** [国税局个人账户（IRS Online Account）](https://www.irs.gov/payments/online-account-for-individuals) · [IRS：获取税务记录](https://www.irs.gov/individuals/get-transcript) · [IRS 工具：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator)。
+**查税务记录与预扣额：** [国税局个人账户（IRS Online Account）](https://www.irs.gov/payments/online-account-for-individuals) · [IRS：获取税务记录](https://www.irs.gov/individuals/get-transcript) · [IRS 工具：预扣税估算工具](https://apps.irs.gov/app/tax-withholding-estimator)。 [国税局的适用条件](https://www.irs.gov/individuals/tax-withholding-estimator)要求有雇主发放的工资（W-2），或有联邦所得税预扣的养老金或年金。美国税务非居民不能使用该估算工具。
 
 ## 10. 医疗与连续照护
 

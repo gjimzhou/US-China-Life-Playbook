@@ -20,7 +20,7 @@
 
 [CFPB：哪些申请信息触发贷款估算书义务](https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/)列出姓名、收入、用于查询信用记录的社会保障号码、房屋地址、估值和拟借金额六项信息。对于适用贷款，贷款方收到这六项信息后，通常须在三个营业日内发出贷款估算书（Loan Estimate）。**贷款方不得把提交购房合同、收入证明或其他核实材料作为出具贷款估算书的前提。**
 
-比较各家的贷款估算书后，如果决定继续向某家贷款方申请，要及时通知对方。CFPB 说明，自贷款方交付或邮寄贷款估算书后，若申请人在 10 个营业日内没有表明继续申请的意愿，贷款方可能重新估算，或以资料不全为由关闭申请。报价和锁定利率的有效期另查文件。
+比较各家的贷款估算书后，如果决定继续向某家贷款方申请，要及时通知对方。CFPB 说明，自贷款方交付或邮寄贷款估算书后，若申请人在 10 个营业日内（贷款方给出更长期限的，按该期限）没有表明继续申请的意愿，贷款方可能重新估算，或以资料不全为由关闭申请。报价和锁定利率的有效期另查文件。
 
 **工具：** [CFPB：哪些申请信息触发贷款估算书义务](https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/) · [CFPB：申请住房抵押贷款的步骤](https://www.consumerfinance.gov/ask-cfpb/what-do-i-have-to-do-to-apply-for-a-mortgage-loan-en-144/) · [CFPB：贷款估算书详解](https://www.consumerfinance.gov/owning-a-home/loan-estimate/) · [CFPB：索取并审阅多家贷款估算书](https://www.consumerfinance.gov/owning-a-home/compare/request-and-review-multiple-loan-estimates/) · [CFPB：比较并协商贷款方案](https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/)。
 
@@ -30,7 +30,7 @@
 
 ## 4. 交割披露书应在何时收到
 
-对多数适用房贷，消费者应在贷款合同成立前至少三个营业日**收到**交割披露书，不能只看贷款方何时发送。营业日、送达与变更后的等待期有具体规则，向贷款方确认。[CFPB表格说明](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/)及[第1026.19条](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/)提供依据。
+对多数适用房贷，消费者应在贷款合同成立前至少三个营业日**收到**交割披露书，不能只看贷款方何时发送。营业日、送达与变更后的等待期有具体规则，向贷款方确认。[CFPB表格说明](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/)及[第1026.19条](https://www.ecfr.gov/current/title-12/section-1026.19)提供依据。
 
 逐项对比借款额、利率、月供、费用、税费预缴和交割需付现金；差异先问清再签，不把所有变更都视为必须重新等三天。
 
@@ -42,12 +42,12 @@
 
 - **购房抵押贷款：** CFPB 当前明确说明，一旦签署购房贷款的交割文件，**没有一般性的联邦三营业日撤销权**。
 - **交割前的审阅期：** 对多数适用购房抵押贷款，消费者应在贷款成立或交割前至少 3 个营业日**收到**交割披露书，以便提前审阅。这段时间不计作交割后的冷静期。
-- **部分再融资或房屋净值贷款交易：** 多数非购房用途抵押贷款才可能有联邦三营业日撤销权。该期限计时通常从三个事件中**最后发生的一个**之后开始：完成交易、收到《诚实贷款法》要求的重要披露、收到规定的撤销权通知。为撤销权计日时，星期六通常算营业日，星期日和联邦法定假日不算。
+- **部分再融资或房屋净值贷款交易。** 以主要住所担保的某些非购房贷款适用三营业日撤销权。同一债权人办理的再融资可能适用豁免，但超出规则所列原债务及相关费用的新增借款部分仍可能享有撤销权。开放式房屋净值信贷另查[第 1026.15 条](https://www.ecfr.gov/current/title-12/section-1026.15)。适用时，先比较交易成立、收到法定重要披露和收到撤销权通知这三个日期，从**最晚一项完成后**开始计日。星期六通常计入，星期日和联邦法定假日不计入。
 - 对适用撤销权的交易，取消必须按要求**书面通知**贷款债权人。仅打电话表示反悔，不足以行使法定撤销权。
 
-如果再融资或房屋净值贷款方未按规定披露信息或提供撤销权通知，某些情形下撤销权期限可能延长，最长可达 3 年。遇到这种情况，请立即找律师评估。
+对适用第 1026.23 条的交易，未收到规定的撤销权通知或重要披露时，撤销期可能延长。通常到交易成立满三年、本人转让房产中的全部权益或房产售出时届满，**以最早发生的为准**。另有法定例外。发现文件缺失时，请立即找律师核对期限。
 
-**直接核对：** [CFPB：购房与再融资的撤销权区别](https://www.consumerfinance.gov/ask-cfpb/how-long-do-i-have-to-rescind-when-does-the-right-of-rescission-start-en-187/) · [CFPB：第二抵押贷款与再融资撤销权](https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/) · [贷款撤销权规则（Regulation Z §1026.23）](https://www.consumerfinance.gov/rules-policy/regulations/1026/23/)。
+**直接核对：** [CFPB：购房与再融资的撤销权区别](https://www.consumerfinance.gov/ask-cfpb/how-long-do-i-have-to-rescind-when-does-the-right-of-rescission-start-en-187/) · [CFPB：第二抵押贷款与再融资撤销权](https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/) · [贷款撤销权规则（Regulation Z §1026.23）](https://www.ecfr.gov/current/title-12/section-1026.23)。
 
 ## 6. 提前阅读借款和产权文件
 
@@ -73,9 +73,9 @@
 
 对**以住宅第一顺位留置权（first lien on a dwelling）担保的信用申请**，平等信贷机会实施规则（Regulation B）当前要求贷款债权人免费向申请人提供为该申请编制的估价报告和其他书面估值；按[联邦法规第 1002.14 条第（a）款](https://www.law.cornell.edu/cfr/text/12/1002.14)，贷款方一般须在估值完成后及时提供，或在封闭式贷款合同成立、开放式信贷账户开立前至少 **3 个营业日**提供，以较早者为准。除传统人工估价外，某些自动估值模型出具的报告或经纪人价格意见等书面估值也可能适用。
 
-申请人在部分情形可以放弃提前 3 个营业日收到估值副本的要求，但即使放弃，最迟也须在交割或开立账户时提供副本；某些高价抵押贷款又有不能放弃的额外规则。允许放弃提前收件要求时，贷款方一般须至少提前 3 个营业日取得申请人同意。若此前已按时提供副本，新版只更正文字或录入错误，取得同意的时间另有例外。
+在允许放弃提前收件的情况下，贷款方一般须至少提前 3 个营业日取得申请人同意。此前已按时交付、新版仅更正文字或录入错误时，取得同意的时间另有例外。放弃提前收件后，最迟也须在封闭式贷款合同成立或开放式信贷账户开立时交付。交易未成立或账户未开立的，须在贷款方确定该结果后 30 天内交付。申请被拒、撤回或材料不全也可能适用。**副本免费，估价服务本身仍可能收费。** [部分利率较高的抵押贷款另有规定](https://www.law.cornell.edu/cfr/text/12/1026.35)，不要假定能放弃提前收件。
 
-**继续看：** [HUD：购房指南](https://www.hud.gov/topics/buying_a_home) · [CFPB：什么是房屋估价](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-appraisal-en-167/) · [估价与估值副本提供规则（CFPB Regulation B §1002.14）](https://www.consumerfinance.gov/rules-policy/regulations/1002/14/)。
+**继续看：** [HUD：购房指南](https://www.hud.gov/topics/buying_a_home) · [CFPB：什么是房屋估价](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-appraisal-en-167/) · [估价与估值副本提供规则（第 1002.14 条）](https://www.ecfr.gov/current/title-12/section-1002.14)。
 
 ## 10. 先看检查报告没有涵盖哪些部分
 
@@ -123,7 +123,7 @@
 
 请保险人士解释公共部分、室内装修、改善工程、总保单免赔额及损失分摊（Loss assessment）分别如何处理。业主单元保单（常见类型为 HO-6）未必能补足总保单未涵盖的全部风险，需读实际条款。
 
-**保险入口：** [美国全国保险专员协会（NAIC）：房屋保险](https://content.naic.org/consumer/homeowners-insurance.htm) · [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)。建筑主保单与 HO-6 的边界以两份实际保单条款为准。
+**保险入口：** [美国全国保险专员协会（NAIC）：房屋保险](https://content.naic.org/consumer/homeowners-insurance.htm) · [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)。核对两份保单时，还要一起查州法和公寓管理文件。可参考[马里兰州保险监管部门的公寓保险问答](https://insurance.maryland.gov/Consumer/Pages/condo/faqs.aspx)，其他州另查当地规定。
 
 ## 16. 洪水与其他进水风险分别问
 
@@ -141,7 +141,7 @@
 
 共同购房者与当地律师讨论份额、生存者权利、遗产安排和既有婚姻协议。房契、借款人身份和出资比例分别确认，不让表格默认选项替代决定。
 
-**找当地律师：** [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。产权持有形式、生存者承继安排与婚姻财产后果依州法。
+**找当地律师：** [美国律师协会（ABA）：州律师协会与律师查询](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/)。产权持有形式、生存者承继安排与婚姻财产后果依州法。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 ## 19. 首付款来源如实保留记录
 
@@ -171,7 +171,7 @@
 
 浮动利率房贷（ARM）需看初始期间、调整指标、加点、频率和上限；即使贷款利率固定，房产税、保费和维护费用也可能变动。测试收入下降或费用上升时能否承担，避免把未来再融资当成唯一退路。
 
-**继续看：** [CFPB：浮动利率住房贷款](https://www.consumerfinance.gov/ask-cfpb/what-is-an-adjustable-rate-mortgage-en-99/) · [CFPB：比较住房贷款利率](https://www.consumerfinance.gov/owning-a-home/explore-rates/)。
+**继续看：** [CFPB：浮动利率住房贷款](https://www.consumerfinance.gov/owning-a-home/loan-options/) · [CFPB：比较住房贷款利率](https://www.consumerfinance.gov/owning-a-home/explore-rates/)。
 
 ## 24. 预算包括入住后的全部现金支出
 
@@ -202,7 +202,7 @@
 1. 向新旧服务商确认生效日、旧方停止／新方开始收款的日期、新贷款编号和下一期应付金额。把双方的查询编号与美国当地截止时间记在同一张表；在中国无法登录新服务商的网站时，从已核实的电话或书面渠道取得可用付款办法，不能等登录恢复才处理到期款。
 2. 分清是由银行按你的账单支付指令（bill pay）汇款，还是服务商自动扣款。前者向银行改收款对象；后者问新旧服务商授权是否转移、哪一次扣款由谁执行。查看已安排但尚未执行的付款，确认后再设置下一笔，避免两家重复扣款，也不要无替代安排就全部关闭。
 3. 首次付款后，同时查看银行扣款记录和新服务商的贷款入账记录；再对比本金、利息、托管余额和最近税费／保险支付。余额不一致，把旧明细和凭证交双方查，不凭银行扣款就认定贷款已记账。
-4. 若款项已付给旧服务商，先追踪转交或退款。适用规则下，转移生效起 **60天内**，旧方在到期日或适用宽限期内收到的付款，不得被作为迟付处理；这项规定保护的是按时向旧服务商付款的借款人，**不是可以停付60天**。若仍有漏记或迟付费，按双方指定渠道提交信息请求／错误通知，保留送达证明；临近下一期时另取得付款安排，不把投诉当作暂停还款许可。
+4. 若款项已付给旧服务商，先追踪转交或退款。适用规则下，转移生效起 **60 天内**，旧方在到期日或适用宽限期内收到的付款不得按迟付处理。仍须按期还款。遇到漏记或迟付费，请向有关服务商书面提交[错误通知](https://www.ecfr.gov/current/title-12/section-1024.35)或[信息请求](https://www.ecfr.gov/current/title-12/section-1024.36)，写明姓名、可识别贷款的资料、具体错误或要查的信息。对方指定了专用地址的，按指定地址寄送并保留凭证。不能只在付款单上写附言。
 
 确认新服务商已收到首期款项，后续只有一种付款安排生效，托管余额也已核对。差额未解决时，保留案号并记下下次跟进日期。重复扣款要等退款到账再结案。向银行问清汇款或邮寄的费用和时间，各机构的到账期限可能不同。
 

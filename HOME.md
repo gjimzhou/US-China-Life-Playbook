@@ -4,7 +4,7 @@
 
 往返两地常遇到的问题：[人在美国、父母在中国住院](checklists/parents-emergency.md#住院当天家属如何分工) · [两地换医生与用药接续](checklists/two-country-living.md#两地就医怎样交接病历和药物) · [父母赴美探亲](checklists/parents-us-visit.md)。其他日常事项从[生活筹备地图](checklists/practical-life-map.md)进入。
 
-**持续更新的在线阅读版（v2.0）。** 当前目录有 40 章正文、62 页清单与事件导航。在线内容会继续修订，已发布的下载快照保持原样。查阅[固定版本与附件](https://github.com/gjimzhou/US-China-Life-Playbook/releases)时请留意发布日期和适用范围。
+**持续更新的在线阅读版（v2.1）。** 当前目录有 40 章正文、62 页清单与事件导航。在线内容会继续修订，已发布的下载快照保持原样。每页展开“核验范围与记录”可查本版逐项依据，也可以直接查阅[全书核查目录](maintenance/reviews/v2.1/README.md)和[仍需确认的事项](maintenance/reviews/v2.1/pending.md)。查阅[固定版本与附件](https://github.com/gjimzhou/US-China-Life-Playbook/releases)时请留意发布日期和适用范围。
 
 ## 使用指南前先看这六点
 

@@ -39,7 +39,7 @@ CDC提醒旅客同时核对目的地和中转地的药物规定。在美国可�
 4. **出发前核对实物。** 核对原标签、处方和许可文件上的姓名、规格、数量等信息是否一致，按实际安检与承运要求安排随身携带及冷藏／针具；储存和时差用药问医生或药师，不用论坛时刻表。副本留在可安全访问的位置，原件随实际要求携带。
 5. **改线就重新检查。** 航班变化增加新中转地、需出机场或延长停留时，重新核对该地规则和合法可用的药量。药物遗失、被扣或即将用尽时联系当地合资格医疗／药房及主管机关，保留处理记录；不要寄送未经确认可进口的补给。完成以每一段规则已确认、必要许可已取得、实际药物与后续供药安排均可用为准。
 
-**疫苗接种情况须另行核对：** 将旅行日期、年龄、既往接种记录和特殊健康情况交给临床团队评估。[CDC麻疹旅行页](https://www.cdc.gov/measles/travel/index.html)（2026-04-29）强调出境前核对免疫保护；尚未获得免疫保护的人即使离出发不足两周仍应尽快咨询，不要因为错过建议的时间就放弃咨询。婴儿、妊娠或免疫抑制等需个别评估，本页不提供个人补种处方。
+**疫苗接种情况须另行核对：** 将旅行日期、年龄、既往接种记录和特殊健康情况交给临床团队评估。[CDC麻疹旅行页](https://www.cdc.gov/measles/travel/index.html)（原记录为 2026-04-29，当前页面标注 2026-12-10）强调出境前核对免疫保护；尚未获得免疫保护的人即使离出发不足两周仍应尽快咨询，不要因为错过建议的时间就放弃咨询。[CDC 的临床问答](https://www.cdc.gov/measles/hcp/clinical-overview/questions.html)指出，孕妇及严重免疫功能低下者不应接种麻疹、腮腺炎和风疹联合疫苗（MMR），不满 6 个月的婴儿也不建议接种。其他情形仍需个别评估，本页不提供个人补种处方。
 
 ## 文件与资金
 
@@ -103,7 +103,7 @@ CDC提醒旅客同时核对目的地和中转地的药物规定。在美国可�
 - [ ] 如实申报应说明的物品与境外维修，不把免税待遇当作免申报。
 - [ ] 避免公开实时位置与具体收藏信息。
 
-**贵重物品 / 海关：** [美国海关与边境保护局（CBP）：个人物品登记表（Form 4457）](https://www.cbp.gov/document/forms/form-4457-certificate-registration-personal-effects-taken-abroad?language_content_entity=en) · [CBP：离美前办理个人物品登记](https://www.help.cbp.gov/s/article/Article1833) · [CBP：海关税费说明](https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information) · [TSA：安检可携带物品查询](https://www.tsa.gov/travel/security-screening/whatcanibring/all)。
+**贵重物品 / 海关：** [美国海关与边境保护局（CBP）：个人物品登记表（Form 4457）](https://www.cbp.gov/document/forms/form-4457-certificate-registration-personal-effects-taken-abroad?language_content_entity=en) · [CBP：离美前办理个人物品登记](https://www.help.cbp.gov/s/article/Article1833?language=en_US) · [CBP：海关税费说明](https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information) · [TSA：安检可携带物品查询](https://www.tsa.gov/travel/security-screening/whatcanibring/all)。
 
 ## 返程后
 

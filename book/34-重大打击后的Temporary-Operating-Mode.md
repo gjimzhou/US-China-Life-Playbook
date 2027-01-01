@@ -33,7 +33,7 @@
 
 商量哪些消息可以告诉谁、用什么渠道、多久更新一次。不必每天向所有亲友汇报，也不要让医疗团队反复向多个未获授权的人说明同一内容。
 
-医疗信息披露仍以患者同意、[HHS：医疗隐私法下的个人权利](https://www.hhs.gov/hipaa/for-individuals/guidance-materials-for-consumers/index.html)和机构规则为准。
+患者能表达意愿时，先确认本人是否同意家人参与。患者无法表达时，医护人员须依据专业判断，确认披露符合患者的最大利益，且只分享与对方参与照护直接有关的信息。详见[联邦医疗隐私规则第 164.510 条（b）款](https://www.law.cornell.edu/cfr/text/45/164.510)和[美国卫生与公众服务部的个人权利说明](https://www.hhs.gov/hipaa/for-individuals/guidance-materials-for-consumers/index.html)，并向机构核对具体程序。
 
 ### 写清谁愿意分担哪些事
 
@@ -53,13 +53,13 @@
 
 尽可能按时吃饭、休息和遵医嘱用药。需要调整用药或症状持续影响生活时，联系医生。可以请人送饭、接送或轮班，让照护者也有时间休息。
 
-**找支持：** [心理健康与成瘾治疗查询（SAMHSA）](https://findtreatment.gov/) · [美国988心理危机热线](https://988lifeline.org/)；有急性身体症状仍按 911 / 急诊流程处理。
+**找支持：** [心理健康与成瘾治疗查询（SAMHSA）](https://findtreatment.gov/) · [美国988心理危机热线](https://988lifeline.org/)。出现危及生命的身体症状，请立即呼叫当地急救。其他新发或加重的症状，按紧急程度及时联系医护人员或就医。可分别查看[成人急诊指引](https://medlineplus.gov/ency/patientinstructions/000593.htm)和[儿童急诊指引](https://medlineplus.gov/ency/patientinstructions/000594.htm)。
 
 ## 大额支出能否推迟
 
 治疗和住宿费用，以及为避免眼前损失必须支付的款项，可能需要立即处理。其他交易先确认期限，并问清能否撤回。即使请人帮助复核，也不让对方代替自己作未经授权的决定。
 
-不清楚谁有权处理时，可以向相关机构确认，或通过[美国律师协会（ABA）律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)找律师咨询。
+不清楚谁有权处理时，可以向相关机构确认，或通过[美国律师协会（ABA）律师转介目录](https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/)找律师咨询。 美国律师协会目录本次访问时未显示查询结果，可改从[美国政府的律师与法律援助目录](https://www.usa.gov/legal-aid)查找当地服务。
 
 ## 身故后先照顾在世的人
 
