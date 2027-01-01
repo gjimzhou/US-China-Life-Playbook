@@ -45,6 +45,18 @@ const services={analytics:{enabled:true,websiteId:'11111111-1111-4111-8111-11111
  await ap.evaluate(()=>location.hash='#view=updates&q=private@example.com');await ap.waitForFunction(()=>document.querySelector('#status').textContent==='订阅更新');
  await ap.goBack();await ap.waitForFunction(()=>document.querySelector('#status').textContent.startsWith('正文'));
  const payloads=await ap.evaluate(()=>window.sent);assert(!JSON.stringify(payloads).includes('private@'));assert(payloads.every(p=>p.referrer===''&&!p.url.includes('?')&&!p.url.includes('#')));assert.equal(await pv(),3);
+ // The four sensitive worksheets should leave automatic progress and page events untouched.
+ const privateDocs=['separation-family-safety','crime-victim','mental-health-care','pregnancy-birth-loss'];
+ for(const slug of privateDocs){
+  const doc=docs.find(x=>x.path==='checklists/'+slug+'.md');
+  await ap.evaluate(hash=>location.hash=hash,route(doc,doc.sections[1]));
+  await ap.waitForFunction(title=>document.getElementById('status').textContent.includes(title),doc.title);
+  await ap.locator('.private-notice').waitFor();
+  const previous=await ap.evaluate(k=>localStorage.getItem(k),key);
+  await ap.waitForTimeout(1050);
+  assert.equal(await ap.evaluate(k=>localStorage.getItem(k),key),previous);
+  assert(!(await ap.evaluate(()=>JSON.stringify(window.sent))).includes(doc.contentId));
+ }
  // Blocked tracker does not break reading; DNT prevents even requesting it.
  const fail=await browser.newContext();await fail.route('**/services.json',r=>r.fulfill({json:services}));await fail.route(services.analytics.scriptUrl,r=>r.abort());const fp=await fail.newPage();await fp.goto(base+'/'+route(d));await fp.locator('article').waitFor();
  const dc=await browser.newContext();await dc.addInitScript(()=>Object.defineProperty(navigator,'doNotTrack',{value:'1'}));await dc.route('**/services.json',r=>r.fulfill({json:services}));const dp=await dc.newPage();let tracked=false;dp.on('request',r=>{if(r.url()===services.analytics.scriptUrl)tracked=true});await dp.goto(base+'/'+route(d));await dp.locator('article').waitFor();assert.equal(tracked,false);

@@ -73,6 +73,8 @@
 
 ## 可执行清单
 
+- [六条跨境办事路线与双语问法](checklists/action-plans.md)
+
 - [第一次买车](checklists/first-car-purchase.md)
 - [孩子入学与活动报名](checklists/school-activity-enrollment.md)
 - [常规就医预约](checklists/routine-medical-appointment.md)

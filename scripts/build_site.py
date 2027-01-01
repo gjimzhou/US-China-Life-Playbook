@@ -2,6 +2,7 @@
 from pathlib import Path
 import json,re,shutil,hashlib
 from heading_anchors import heading_slug
+from action_guides import compile_guides
 from legacy_routes import legacy_routes
 from reader_features import attach_ids, attach_tasks, build_updates, validate_services
 ROOT=Path(__file__).resolve().parents[1]
@@ -70,10 +71,15 @@ data_digest=hashlib.sha256((OUT/'data.json').read_bytes()).hexdigest()[:16]
 data_asset=f'data.{data_digest}.json'
 (OUT/'data.json').rename(OUT/data_asset)
 app=(OUT/'app.js').read_text().replace("'data.json'",repr(data_asset))
+cards, bundles = compile_guides(ROOT, docs)
 (OUT/'app.js').write_text(app)
+for file in ('tools.js', 'offline.js'):
+    content = (OUT/file).read_text()
+    assert '/*ACTION_BUNDLES*/[]' in content
+    (OUT/file).write_text(content.replace('/*ACTION_BUNDLES*/[]', bundles))
 
 # Content hashes keep cached assets aligned with each deployed build.
-index=(OUT/'index.html').read_text()
+index=(OUT/'index.html').read_text().replace('<!--ACTION_CARDS-->', cards)
 for asset in ['app.js','theme.js','style.css','vendor/marked.js','reader.js','tools.js']:
     digest=hashlib.sha256((OUT/asset).read_bytes()).hexdigest()[:12]
     index=index.replace('"'+asset+'"','"'+asset+'?v='+digest+'"')

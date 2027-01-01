@@ -69,6 +69,52 @@ const base=process.env.PLAYBOOK_TEST_URL||'http://127.0.0.1:8765';
   await p.locator('.review-scope summary').click();
   assert.equal((await p.locator('.review-scope').innerText()).replace(/\s/g,''),(await np.locator('.review-scope').innerText()).replace(/\s/g,''));
  }
+ // v2: natural-language routes plus easily confused terms and competing risks.
+ const extra=[
+  ['老公用定位软件监视我','separation-family-safety'],['妈妈半夜去了急诊','parents-emergency'],
+  ['我刚被裁了医保怎么办','job-loss'],['医院的EOB和账单不同','04-'],
+  ['银行说我的卡被锁了','bank-account-restriction'],['我要换手机但旧号还在','device-number-transition'],
+  ['媽媽來美國探親能待幾天','parents-us-visit'],['航司延误后能不能退钱','travel-disruption'],
+  ['移民局让我补交材料','immigration-notice-rfe'],['国内存款要不要报给IRS','38-'],
+  ['I-94 能待多久','37-'],['狗狗去世了','pet-loss','death-administration'],
+  ['保险公司通知补件','07-','immigration-notice-rfe'],['转学需要补资料','school-support','immigration-notice-rfe'],
+  ['住酒店被多扣押金','subscriptions-large-purchases','rental-lifecycle'],['我爸突然昏迷已送医院','03-'],
+  ['妈妈说家里没药了要续处方','medication-access-problem'],['爸爸在家被监控还被打','separation-family-safety'],
+  ['收到学校的补件通知','school-support','immigration-notice-rfe'],['妈妈说眼前发黑失去意识','03-'],
+  ['護照遺失怎麼辦','lost-wallet-documents']
+ ];
+ for(const [q,yes,no] of extra){
+  await open('#'+new URLSearchParams({q}));
+  const matches=await p.locator('.event-suggestions a').evaluateAll(as=>as.map(a=>new URLSearchParams(a.hash.slice(1)).get('doc')));
+  assert(matches[0]?.includes('/'+yes),q);
+  if(no)assert(!matches.some(x=>x.includes(no)),q);
+ }
+ await open();
+ const cards=await p.locator('.route-card').evaluateAll(as=>as.map(a=>({href:a.href,section:a.dataset.readerSection})));
+ assert.equal(cards.length,6);
+ for(const card of cards){
+  await np.goto(card.href);
+  await np.locator('section[id="'+card.section+'"]').waitFor();
+ }
+ for(const width of [320,390,1440]){
+  await p.setViewportSize({width,height:900});
+  await open();await p.locator('.route-card').first().click();
+  await p.locator('.route-action').first().waitFor();
+  assert.equal(await p.locator('.route-action').count(),6);
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'worksheet overflow '+width);
+ }
+ const tasks=p.locator('article [data-task-id]');
+ assert.equal(await tasks.count(),18);
+ await tasks.first().check();
+ assert.equal(await p.locator('.route-action strong').first().innerText(),'本路线已勾选 1 / 3');
+ await p.locator('.route-action a[href="#view=desk"]').first().click();
+ await p.locator('.desk-row a').click();
+ await p.waitForFunction(()=>document.activeElement===document.querySelectorAll('article [data-task-id]')[1]);
+ assert(await tasks.first().isChecked());
+ await p.locator('.route-action a[href*="offline"]').first().click();
+ await p.waitForURL(/offline.html#care/);
+ await p.locator('#bundle-info li').first().waitFor();
+ assert.equal(await p.inputValue('#bundle-select'),'care');
  const legacy=await ctx.newPage();
  await legacy.addInitScript(()=>Object.defineProperty(AbortSignal,'timeout',{value:undefined}));
  await legacy.goto(base+'/#content');

@@ -41,5 +41,29 @@ await p.goto(base+'/read/'+d.contentId+'.html#'+s.contentId);await p.waitForFunc
 // Actual service worker/cache lifecycle with networking disabled, not mocked success.
 await p.goto(base+'/offline.html');await p.getByText('已载入线上章节列表',{exact:false}).waitFor();await p.locator('#offline-filter').fill('前 30 天');await p.getByRole('button',{name:'保存离线副本'}).click();await p.getByText('章节离线副本已保存。',{exact:false}).waitFor();assert.equal(await p.locator('#offline-saved .offline-row').count(),1);
 await c.setOffline(true);await p.reload();await p.getByRole('link',{name:'打开已保存章节'}).click();await p.locator('article').waitFor();await p.getByText('此章有离线副本',{exact:false}).waitFor();await p.goto(base+'/offline.html');await p.getByRole('button',{name:'删除副本'}).click();await p.getByText('已删除此章离线副本。').waitFor();assert.equal(await p.locator('#offline-saved .offline-row').count(),0);await c.setOffline(false);
+// Group download, including an interrupted attempt. Keep completed chapters and retry the missing one.
+const worksheet=docs.find(x=>x.path==='checklists/action-plans.md');
+const catalog=await p.evaluate(async()=>await (await fetch('offline-catalog.json')).json());
+catalog.find(x=>x.contentId===worksheet.contentId).revision='mismatched';
+await p.route('**/offline-catalog.json',route=>route.fulfill({json:catalog}));
+await p.goto(base+'/offline.html#care');await p.reload();
+await p.locator('#bundle-save:enabled').waitFor();
+const bundle=p.locator('#bundle-info li a'),pageCount=await bundle.count();
+assert(pageCount>=2);
+await p.locator('#bundle-save').click();
+await p.locator('#offline-status').filter({hasText:'仍有 1 页'}).waitFor();
+assert.equal(await p.locator('#offline-saved .offline-row').count(),pageCount-1);
+await p.unroute('**/offline-catalog.json');await p.reload();
+await p.locator('#bundle-save:enabled').waitFor();
+await p.locator('#bundle-save').click();
+await p.locator('#offline-status').filter({hasText:'本组已保存'}).waitFor();
+assert.equal(await p.locator('#offline-saved .offline-row').count(),pageCount);
+assert(await p.locator('#bundle-save').isDisabled());
+await c.setOffline(true);await p.reload();
+await p.locator('#offline-saved .offline-row a').first().waitFor();
+const pages=await p.locator('#offline-saved .offline-row a').evaluateAll(as=>as.map(a=>a.href));
+assert.equal(pages.length,pageCount);
+for(const url of pages){await p.goto(url);await p.locator('article').waitFor()}
+await c.setOffline(false);
 assert.deepEqual(errors,[]);await browser.close();console.log('PASS: checklist persistence/reset/storage errors; share fallback; backup validation/merge; settings; paths; responsive layouts; static no-JS pages; real offline cache save/read/delete.');
 })().catch(e=>{console.error(e);process.exit(1)});

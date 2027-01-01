@@ -1,8 +1,10 @@
 # 中美双栖人生指南
 
+**现在就要办事？** [六条跨境办事路线](checklists/action-plans.md)把住院、探亲、失业、用药、换号和移民补件拆成可以逐项确认的动作，并附现场问法与完成标准。每次只选一条，勾选保存在自己的浏览器。
+
 典型双栖场景：[人在美国、父母在中国住院](checklists/parents-emergency.md#今天住院时如何分工) · [两地换医生与用药接续](checklists/two-country-living.md#医疗交接跟着人走) · [父母赴美探亲](checklists/parents-us-visit.md)。其他日常事项从[生活筹备地图](checklists/practical-life-map.md)进入。
 
-**持续更新的在线阅读版（v1.3）。** 当前目录有 40 章正文、61 页清单与事件导航。版本号标识阅读快照。查阅[固定版本与附件](https://github.com/gjimzhou/US-China-Life-Playbook/releases)时请留意发布日期和适用范围。
+**持续更新的在线阅读版（v2.0）。** 当前目录有 40 章正文、62 页清单与事件导航。版本号标识阅读快照。查阅[固定版本与附件](https://github.com/gjimzhou/US-China-Life-Playbook/releases)时请留意发布日期和适用范围。
 
 生活在美国，同时与中国保持家庭和社会连接，往往需要学会两套不同的办事方式：看病找谁、保险怎么核对、文件怎样生效、父母突发状况时谁能到场。
 
