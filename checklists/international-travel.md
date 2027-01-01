@@ -85,6 +85,7 @@ CDC提醒旅客同时核对目的地和中转地的药物规定。在美国可�
 出发前按[使领馆目录后备查找步骤和紧急电话](../book/29-旅行长期停留与全球Mobility.md#20-护照遗失按签发国流程补办)保存适用领区的常规及紧急联系方式。
 
 **领事入口：** [智慧旅客登记计划（STEP）](https://step.state.gov/) · [美国使领馆目录](https://www.usembassy.gov/) · [美国国务院：国际旅行](https://travel.state.gov/content/travel/en/international-travel.html)。
+
 - [ ] 理解领事协助与医疗保险的作用不同，不假设领事馆承担全部费用。
 
 ## 前往中国旅行或长期停留

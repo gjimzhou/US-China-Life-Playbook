@@ -72,7 +72,7 @@ SSA 遗属福利可能适用于符合条件的配偶、前配偶、子女或受�
 
 **找遗漏保单：** [NAIC：人寿保险保单查找](https://eapps.naic.org/life-policy-locator/) · [NAIC：州保险监管部门目录](https://content.naic.org/state-insurance-departments)。通过工具查到保单后，仍须向保险公司确认能否理赔。
 
-**不知道保险公司，或查找工具打不开：** 先读[NAIC：保单查找操作说明](https://content.naic.org/article/learn-how-use-naic-life-insurance-policy-locator)，从说明页进入查找工具。准备申请人的姓名、邮寄地址、邮箱和与逝者的关系，以及死亡证明上的姓名、出生／死亡日期、社会保障号码（SSN）或个人纳税识别号码（ITIN）、退伍军人身份。资料只填入正式工具；遇到访问错误可通过该说明页列出的 help@naic.org 询问访问问题，不在普通求助邮件里附完整证件号码或死亡证明。
+**不知道保险公司，或查找工具打不开：** 先读[NAIC：保单查找操作说明](https://content.naic.org/article/learn-how-use-naic-life-insurance-policy-locator)，从说明页进入查找工具。准备申请人的姓名、邮寄地址、邮箱和与逝者的关系，以及死亡证明上的姓名、出生／死亡日期、社会保障号码（SSN）或个人纳税识别号码（ITIN）、退伍军人身份。资料只填入正式工具；遇到访问错误可通过该说明页列出的 <help@naic.org> 询问访问问题，不在普通求助邮件里附完整证件号码或死亡证明。
 
 **家属在境外登录不了。** 请有权查看资料的人从以往的保费扣款记录或年度通知中抄下公司名称、保单尾号和最后扣款月份。通过[州保险监管部门目录](https://content.naic.org/consumer/insurance-department-help)核对公司身份和联系渠道，再问公司如何从境外提交身故材料。若只有雇主福利记录，先请原单位确认团险承保方。分别记下查找请求号和正式理赔号。
 
